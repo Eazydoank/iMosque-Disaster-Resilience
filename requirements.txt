@@ -1,0 +1,15 @@
+
+pandas
+numpy
+geopandas
+pyarrow
+fastparquet
+pyspark
+neo4j
+networkx
+requests
+pyyaml
+matplotlib
+seaborn
+scikit-learn
+jupyter
