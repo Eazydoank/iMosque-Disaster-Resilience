@@ -1,0 +1,903 @@
+id,card,name,address,tipologi,provinsi_name,kabupaten_name,kecamatan_name,image
+365381,01.4.14.27.01.000048,AL FALAH,Gendoang Karanganyar Rt.09 Rw.01,Masjid Jami,Jawa Tengah,Kabupaten Pemalang,Moga,
+365380,01.4.14.27.09.000126,AL MULTAZAM,SITEMU Rt 006 Rw 001,Masjid Jami,Jawa Tengah,Kabupaten Pemalang,Taman,
+365379,01.4.13.03.06.000185,THORIQUSSAADAH,Kp. Kemang RT 001/002 Desa Kemang Kecamatan Bojongpicung,Masjid Jami,Jawa Barat,Kabupaten Cianjur,Bonjogpicung,masjid-image/13/166/2104/01.4.13.03.06.000185/20210309_163211.jpg
+365378,01.4.28.01.07.000108,AL - ISTIQFAR,Dusun IV Botuwombato Desa Dulamayo Utara,Masjid Jami,Gorontalo,Kabupaten Gorontalo,Telaga Biru,
+365377,01.4.31.07.01.000037,AL- BASMALAH,Jln. Trnas Sp 3 Ppopoco Desa Morodadi Kec. Morotai Selatan,Masjid Jami,Maluku Utara,Kabupaten Pulau Morotai,Morotai Selatan,
+365376,01.4.28.01.07.000107,AL MUNAWWARAH,jl. Puncak Bunia,Masjid Jami,Gorontalo,Kabupaten Gorontalo,Telaga Biru,
+365375,01.6.13.23.06.000100,BAITURROHIIM,"Jl. Turi III, RT 003 RW. 010",Masjid di Tempat Publik ,Jawa Barat,Kota Depok,Beji,
+365373,01.4.23.01.10.000012,BABUTTAUBAH,"DESA SUWETO RT, 009 KEC. MUARA SAMU",Masjid Jami,Kalimantan Timur,Kabupaten Paser,Muara Samu,
+365372,01.4.16.17.02.000104,NUR ROHIM,DUSUN CANGKRING MALANG RT.4RW3,Masjid Jami,Jawa Timur,Kabupaten Jombang,Gudo,
+365371,01.4.25.01.15.000046,NURUSSHOLIHIN,DESA GORI-GORI,Masjid Jami,Sulawesi Tengah,Kabupaten Banggai,Batui Selatan,
+365370,01.4.16.17.02.000103,NUR ROHMAN,Dsn.  CANGKRING MALANG PUCANGRO,Masjid Jami,Jawa Timur,Kabupaten Jombang,Gudo,
+365368,01.4.04.08.10.000080,AL-IKHLAS,Pondok 3,Masjid Jami,Riau,Kabupaten Siak,Kandis,
+365367,01.4.04.08.10.000079,NURUL HUDA,Dusun Lubuk Raya,Masjid Jami,Riau,Kabupaten Siak,Kandis,
+365366,01.4.04.08.10.000078,AN-NUR,Pondok 4 Jambai Makmur,Masjid Jami,Riau,Kabupaten Siak,Kandis,
+365365,01.4.21.07.09.000006,NURUL HUDA,Desa Suka Mulya,Masjid Jami,Kalimantan Tengah,Kabupaten Seruyan,Batu Ampar,masjid-image/21/328/4659/01.4.21.07.09.000006/poto masjid.pdf
+365364,01.4.21.05.01.000017,AR RAHIM,Jalan Etung RT.04 Desa Pepas Kec. Montallat Kab. Barito Utara Prov. Kalimantan Tengah,Masjid Jami,Kalimantan Tengah,Kabupaten Barito Utara,Montallat,
+365362,01.6.16.17.07.000110,BAITUSSALAM,GUWO 06/02 LATSARI,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Jombang,Mojowarno,
+365361,01.6.23.05.04.000185,AL-ISMAIL,"Jln. Soekarno Hatta RT. 25 Singa Gembara, Sangatta Utara",Masjid di Tempat Publik ,Kalimantan Timur,Kabupaten Kutai Timur,Sangatta Utara,masjid-image/64/6408/640804/01.7.64.08.04.000136/WhatsApp Image 2026-12-14 at 11.08.22.jpeg
+365360,01.6.08.01.08.000114,MASJID FISABILILLAH,"DUSUN PERMATA ASRI RT 06, MARGA AGUNG KECAMATAN JATI AGUNG, KABUPATEN LAMPUNG SELATAN",Masjid di Tempat Publik ,Lampung,Kabupaten Lampung Selatan,Jati Agung,masjid-image/18/1801/180113/01.7.18.01.13.000101/WhatsApp Image 2026-12-14 at 09.48.48.jpeg
+365359,01.6.13.05.16.000068,AS-SAMBAS,Kp. Lewad Rt. 01 Rw. 02 Ds. Caringin Kec. Karangtengah Kab. Garut,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Garut,Karangtengah,masjid-image/13/168/2177/01.6.13.05.16.000068/WhatsApp Image 2026-12-14 at 10.00.01.jpeg
+365358,01.4.31.10.01.000027,AL-IKHLAS,Desa Bobong Manga Satu,Masjid Jami,Maluku Utara,Kabupaten Pulau Taliabu,Taliabu Barat,
+365355,01.6.14.04.18.000100,AN NUR CAHAYA REMBULAN,Sidakangen RT 02 RW 02,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Banjarnegara,Kalibening,masjid-image/14/193/2723/01.6.14.04.18.000100/WhatsApp Image 2026-12-14 at 06.06.29.jpeg
+365352,01.6.26.06.02.000106,UKHUWATUL ISLAMIYAH,Ritaya Desa Bone Kec. Bajeng Kab. Gowa,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Gowa,Bajeng,
+365350,01.4.14.27.04.000111,AL  JABBAR,Dusun  Bungkus  Rt  001/ Rw  006  Desa  Majalangu,Masjid Jami,Jawa Tengah,Kabupaten Pemalang,Watukumpul,
+365349,01.3.30.09.02.000017,AN'NUR,Desa Wamsisi,Masjid Besar,Maluku,Kabupaten Buru Selatan,Waesama,
+365348,01.4.07.10.04.000104,Al-falah,Perumahan Bumi Mas 1,Masjid Jami,Bengkulu,Kota Bengkulu,Muara Bangka Hulu,
+365347,01.6.13.11.13.000152,DAARUL YUSUF,Dusun Karangsari RT 04 RW 04,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Pamulihan,masjid-image/13/174/2389/01.6.13.11.13.000152/WhatsApp Image 2026-12-10 at 14.20.58.jpeg
+365346,01.4.13.14.02.000035,MIFTAHUSSA'ADAH,Kp. Hegarmanah RT. 006 RW. 002 Desa Campaka Kecamatan Campaka Kabupaten Purwakarta,Masjid Jami,Jawa Barat,Kabupaten Purwakarta,Campaka,
+365345,01.6.13.11.13.000151,NURUL QUR'AN,Dusun Lebak cara RT 01 RW 04,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Pamulihan,masjid-image/13/174/2389/01.6.13.11.13.000151/WhatsApp Image 2026-12-10 at 14.20.58.jpeg
+365344,01.4.13.16.11.000048,AL-MUAWANAH,"KP. CAMBAY RT 001/001 DESA JATIBARU, KEC. CIKARANG TIMUR, KAB. BEKASI",Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cikarang Timur,masjid-image/13/179/2521/01.4.13.16.11.000048/FOTO MUAWANAH.jpeg
+365343,01.4.14.27.03.000138,BAITUSOBIRIN,Dukuh Sidodadi Rt 08 Rw 01 Desa kalisaleh,Masjid Jami,Jawa Tengah,Kabupaten Pemalang,Belik,
+365342,01.6.16.07.19.000105,NURUL HUDA,Dusun Pidek RT01 RW05 Desa Karangduren Kecamatan Pakisaji Kabupaten Malang,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Malang,Pakisaji,masjid-image/16/236/3420/01.6.16.07.19.000105/photo_2026-12-10_14-04-28.jpg
+365341,01.4.12.04.06.000119,AL IKHLAS,KP. KOSAMBI CAWANG RT. 003 RW. 001,Masjid Jami,Banten,Kabupaten Serang,Kragilan,masjid-image/12/159/1955/01.4.12.04.06.000119/WhatsApp Image 2026-12-10 at 13.46.37.jpeg
+365340,01.4.12.08.06.000074,NURUSSHOLIHIN,PERUM. GRIA JAKARTA JL. MENTENG RAYA RT.02/07,Masjid Jami,Banten,Kota Tangerang Selatan,Pamulang,
+365339,01.4.28.01.16.000031,AL-IKHLAS,Jln. sms adudu Nantu Dusun Diyanga,Masjid Jami,Gorontalo,Kabupaten Gorontalo,Asparaga,masjid-image/75/7501/750121/01.5.75.01.21.000030/WhatsApp Image 2026-12-10 at 13.41.21 (1).jpeg
+365337,01.4.13.20.23.000077,AL IKHLAS,RT 07 Komplek Mustika Permai RT 07 RW 06 Kelurahan Mekarjaya Kecamatan Rancasari,Masjid Jami,Jawa Barat,Kota Bandung,Rancasari,masjid-image/13/183/2584/01.4.13.20.23.000077/Masjid AL Ikhlas mekarjaya.jpeg
+365336,01.4.16.25.01.000072,ASY-SYAFI'IYYAH,rt.12 rw.03 kalanganyar sembunganyar dukun gresik,Masjid Jami,Jawa Timur,Kabupaten Gresik,Dukun,
+365335,01.4.28.01.07.000106,AL - GAFAR,Dusun I Bunia Desa Dulamayo Utara,Masjid Jami,Gorontalo,Kabupaten Gorontalo,Telaga Biru,
+365334,01.4.07.05.04.000032,BAITUL SAUDIN,DESA TELATAN,Masjid Jami,Bengkulu,Kabupaten Seluma,Semidang Alas,masjid-image/7/116/1440/01.4.07.05.04.000032/WhatsApp Image 2026-12-10 at 10.44.27.jpeg
+365333,01.4.13.23.08.000087,NURMAINNAH,"JL. NURMAINNAH, RT. 02/05 KEL. CILODONG KEC. CILODONG KOTA DEPOK",Masjid Jami,Jawa Barat,Kota Depok,Cilodong,
+365332,01.6.23.07.05.000173,AL MUHAJIRIN,Perum Balikpapan Regency Sektor 3 Tampak Siring Blok CE-6 Rt.42,Masjid di Tempat Publik ,Kalimantan Timur,Kota Balikpapan,Balikpapan Selatan,masjid-image/64/6471/647105/01.7.64.71.05.000171/ANWiy9TBgCro4pGyAM_mCxQW-and-3-more-joined.jpg
+365331,01.6.21.06.10.000036,AL HIDAYAH,RT. 03 RW. 01,Masjid di Tempat Publik ,Kalimantan Tengah,Kabupaten Katingan,Katingan Kuala,
+365329,01.4.25.08.18.000034,AL-MUJAHIDIN,Dusun 1,Masjid Jami,Sulawesi Tengah,Kabupaten Parigi Moutong,Palasa,masjid-image/25/380/5249/01.4.25.08.18.000034/foto masjid.jpeg
+365328,01.4.12.02.14.000182,NURU IMAN,Kp. Susukan Rt. 03/06 Desa Rangkasbitung Barat Kecamatan Rangkasbitung,Masjid Jami,Banten,Kabupaten Lebak,Rangkasbitung,
+365327,01.6.13.02.06.000143,ENTENG ALI,Kp. Ciareuy RT 06 RW 03 Desa Cijambe,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sukabumi,Cikidang,masjid-image/13/165/2057/01.6.13.02.06.000143/MASJID ENTENG ALI.jpg
+365326,01.6.26.22.09.000271,FATHUL KHAIR,"Jl. H. Kalla 2 No.37, RT.6/RW.3",Masjid di Tempat Publik ,Sulawesi Selatan,Kota Makassar,Panakkukang,masjid-image/73/7371/737109/01.7.73.71.09.000227/WhatsApp Image 2026-12-10 at 09.08.19.jpeg
+365324,01.4.07.04.07.000049,BAITUL MUHAJIRIN,Desa Batu Lungun Dusun Teluk Payang,Masjid Jami,Bengkulu,Kabupaten Kaur,Nasal,masjid-image/7/115/1428/01.4.07.04.07.000049/Screenshot_20261209-152941@-1376334937.jpg
+365323,01.4.13.16.09.000118,AL-MUHAJIRIN,Perum Puri Mutiara Indah Jl.Kakap 12/13 Desa Karangraharja Kec.Cikarang Utara Kab.Bekasi,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cikarang Utara,masjid-image/13/179/2519/01.4.13.16.09.000118/WhatsApp Image 2026-12-09 at 15.01.31.jpeg
+365322,01.4.16.07.06.000107,MIFTAHUL JANNAH,DUSUN KRAJAN RT 07 RW 01 DESA SIDORENGGO,Masjid Jami,Jawa Timur,Kabupaten Malang,Ampelgading,
+365321,01.4.14.14.15.000117,AL MUHIDIN,"Boyolayar RT. 27, Ngargosari, Sumberlawang, Sragen",Masjid Jami,Jawa Tengah,Kabupaten Sragen,Sumberlawang,masjid-image/14/203/2917/01.4.14.14.15.000117/Fotro Masjid.jpeg
+365320,01.4.14.25.13.000044,BABU TAUFIQIR ROHMAN,Dukuh Gadangan Rt.05 Rw.05 Desa Ujungnegoro Kec.Kandeman Kab.Batang,Masjid Jami,Jawa Tengah,Kabupaten Batang,Kandeman,masjid-image/14/214/3103/01.4.14.25.13.000044/0e3c5889-7f59-45e0-8d3f-ebbfac59a0e0.jpg
+365319,01.4.12.02.15.000045,AL-IKHLAS,Kp Kadu laban,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000045/MD AL-IKHLAS KADU LABAN.jpg
+365318,01.4.12.02.15.000044,BAITURROHMAN,Kp Cileungsir  Rt 001 Rw 001,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000044/MD BAETURROHMAN PANGASIH.jpg
+365317,01.4.08.07.12.000104,DARUL AS'AD,"Dusun Kawat Sari, RT 001 RW 001",Masjid Jami,Lampung,Kabupaten Lampung Timur,Sekampung Udik,masjid-image/8/128/1636/01.4.08.07.12.000104/Foto Masjid darul As'ad.jpg
+365316,01.4.12.02.15.000043,AL-ISLAMIYAH,Kp Pasir riab Rt 023/ Rw 006,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000043/MD ALISLAMIYAH PASIR RIAB (1).jpg
+365315,01.6.16.20.05.000203,AMMAR BIN YASSIR,"Jln Kasianto, No. 03, Dusun Bapang, Desa Tulung, Kawedanan, Magetan",Masjid di Tempat Publik ,Jawa Timur,Kabupaten Magetan,Kawedanan,masjid-image/16/249/3695/01.6.16.20.05.000203/Depan.jpg
+365314,01.4.15.01.08.000251,AL HILAL,Pandu Hargorejo Kokap Kulon Progo,Masjid Jami,Daerah Istimewa Yogyakarta,Kabupaten Kulon Progo,Kokap,masjid-image/15/225/3217/01.4.15.01.08.000251/masjid Al hilal_compressed - Copy (2).pdf
+365313,01.4.13.02.39.000161,AL-AFGHANI,KP. CISAYAR RT/RW 04/08 DS. MEKARSARI KEC. NYALINDUNG,Masjid Jami,Jawa Barat,Kabupaten Sukabumi,Nyalindung,masjid-image/13/165/2090/01.4.13.02.39.000161/WhatsApp Image 2026-12-09 at 12.40.45.jpeg
+365312,01.4.12.02.15.000042,AL-IKHLAS,KP SAMPAY,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000042/MSJD ALIKHLAS SAMPAY.jpeg
+365311,01.4.12.02.15.000041,ASSALIMIYAH,Kp CITUNDUN,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000041/ASSALAMIYAH BANJARSARI.jpg
+365310,01.4.05.06.03.000048,MASJID RIYADHUL JANNAH,Parit 3 Dusun Ninyur Gading RT. 005 Desa Sungai Raya,Masjid Jami,Jambi,Kabupaten Tanjung Jabung Barat,Pengabuan,masjid-image/5/92/1095/01.4.05.06.03.000048/ImageToStl.com_merged-document.jpg
+365309,01.4.13.02.33.000170,AS-SUNNAH,Kp. Nagrak  Legok  Rt 04/06,Masjid Jami,Jawa Barat,Kabupaten Sukabumi,Sukaraja,masjid-image/13/165/2084/01.4.13.02.33.000170/AS-SUNNAH.jpeg
+365308,01.6.21.06.10.000035,FATHUL JANNAH,Kampung keramat RT. 01 RW. 01,Masjid di Tempat Publik ,Kalimantan Tengah,Kabupaten Katingan,Katingan Kuala,
+365307,01.4.08.08.01.000135,AL-MUTAQIN,JL. ALAMSYAH DUSUN GISTANG SELATAN KAMPUNG GISTANG KABUPATEN WAY KANAN,Masjid Jami,Lampung,Kabupaten Way Kanan,Blambangan Umpu,
+365306,01.4.18.04.17.000048,AL-IMAM,Dusun Nijang Bawah Rt.03 Rw.06 Desa Nijang Kec. Unter Iwes Kab. Sumbawa,Masjid Jami,Nusa Tenggara Barat,Kabupaten Sumbawa,Unter Iwes,
+365305,01.4.12.02.15.000040,MULYO ASHOHABAH,KP MANTARE LEBAK,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000040/MASJID MULYO ASSOHABAH (2).jpg
+365304,01.6.16.20.14.000133,DARUSSALAM,Desa Temenggungan RT 001 RW 004 Kec. Karas,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Magetan,Karas,
+365303,01.4.13.02.06.000142,BAETUL FALAH,Kp. Pasirgombong RT 03 RW 08 Desa Pangkalan,Masjid Jami,Jawa Barat,Kabupaten Sukabumi,Cikidang,masjid-image/13/165/2057/01.4.13.02.06.000142/masjid baetul falah pasir gombong.jpg
+365302,01.4.16.15.14.000151,MAQOMUS SYUKUR,Bangsri RT 003 RW 002,Masjid Jami,Jawa Timur,Kabupaten Sidoarjo,Sukodono,
+365301,01.4.16.22.17.000046,MIFTAHUL JANNAH,"DS. SUMBEREJO, KEC. MALO, KAB. BOJONEGORO",Masjid Jami,Jawa Timur,Kabupaten Bojonegoro,Malo,masjid-image/16/251/3744/01.4.16.22.17.000046/DALAM DEPAN.jpeg
+365300,01.4.15.02.07.000120,MASJID TEGALREJO KEDUNH,Kedung RT 02,Masjid Jami,Daerah Istimewa Yogyakarta,Kabupaten Bantul,Pajangan,
+365299,01.6.26.23.04.000059,TERAPUNG BJ. HABIBIE,Jl. Pinggir Laut Kel. Cappa Galung kec. Bacukiki Barat Kota Parepare,Masjid di Tempat Publik ,Sulawesi Selatan,Kota Parepare,Bacukiki Barat,
+365298,01.4.13.13.07.000080,AL-IKHLAS,"kp,gembor 2 rt017 rw.005 desa gembor kecamatan pagaden subang",Masjid Jami,Jawa Barat,Kabupaten Subang,Pagaden,
+365297,01.4.05.08.09.000061,DARUL BAROKAH,Jalan.Mentimun.Ds.Lingga Kuamang.Kec.Pelepat Ilir.Kab.Bungo,Masjid Jami,Jambi,Kabupaten Bungo,Pelepat Ilir,
+365296,01.4.16.29.13.000169,DARUS SALAM,Jl. Sumber Gayam Dusun Berorong RT 004 RW 001 Desa Lebeng Barat Kec. Pasongsongan Kab. Sumenep,Masjid Jami,Jawa Timur,Kabupaten Sumenep,Pasongsongan,masjid-image/16/258/3877/01.4.16.29.13.000169/Masjid Darus Salam.jpeg
+365295,01.4.14.27.04.000110,NURJANNAH,DUKUH BUNGKUS RT 03 RW 05 DESA MAJALANGU WATUKUMPUL PEMALANG,Masjid Jami,Jawa Tengah,Kabupaten Pemalang,Watukumpul,
+365294,01.4.12.05.12.000027,AL-ISTIQOMAH,Komp. Bangun Reksa Indah I RT.003/10 Kel. Karang Tengah Kec. Karang Tengah Kota tangerang Prov. Banten,Masjid Jami,Banten,Kota Tangerang,Karang Tengah,masjid-image/12/160/1989/01.4.12.05.12.000027/Al Istiqomah bangun reksa indah 1.jpg
+365293,01.6.25.10.10.000018,AL-HIDAYAH,Desa Sibalaya Barat Dusun 3 Malakantu,Masjid di Tempat Publik ,Sulawesi Tengah,Kabupaten Sigi,Tanambulava,
+365290,01.4.23.08.03.000107,AL MUHAJIRIN,Jln aw Syahrani perum guru SD RT 29,Masjid Jami,Kalimantan Timur,Kota Samarinda,Samarinda Ulu,masjid-image/64/6472/647203/01.5.64.72.03.000085/WhatsApp Image 2026-12-14 at 08.05.25.jpeg
+365289,01.4.16.03.03.000269,MUBARROKUL HUDA,RT 07 RW 04 Desa Kembangan,Masjid Jami,Jawa Timur,Kabupaten Trenggalek,Pule,
+365288,01.4.04.07.11.000032,MASJID NUURUN 'ALAA NUURIN,Jl. Lorong Sepakat RT 02 RW 07 Padang Halaban,Masjid Jami,Riau,Kabupaten Rokan Hilir,Simpang Kanan,masjid-image/4/82/978/01.4.04.07.11.000032/FOTO MASJID NUURUN 'ALAA NUURIN.jpeg
+365287,01.4.28.05.02.000116,AN-NUR,"Desa Alata Karya, Kec. Kwandang, Kab. Gorontalo Utara",Masjid Jami,Gorontalo,Kabupaten Gorontalo Utara,Kwandang,
+365285,01.4.28.01.04.000147,NURUL IMAN II,Dusun Bulungguhe 2 Desa Molowahu Kec. Tibawa Kab. Gorontalo,Masjid Jami,Gorontalo,Kabupaten Gorontalo,Tibawa,masjid-image/28/420/5791/01.4.28.01.04.000147/WhatsApp Image 2026-12-08 at 13.12.16.jpeg
+365284,01.4.10.04.02.000041,MEGAD KUNING,Jalan Istana Robat,Masjid Jami,Kepulauan Riau,Kabupaten Lingga,Lingga,masjid-image/21/2104/210402/01.5.21.04.02.000041/WhatsApp Image 2026-12-08 at 12.16.25 (2).jpeg
+365283,01.4.13.02.06.000141,AL-BAROKAH,Kp. Cisalada RT 01 RW 04 Desa Cikidang,Masjid Jami,Jawa Barat,Kabupaten Sukabumi,Cikidang,masjid-image/13/165/2057/01.4.13.02.06.000141/Masjid jami al barokah cisalada.jpg
+365279,01.4.13.13.07.000079,al-ikhlas,kp.jabong rt.25 rw.06 desa jabong kec.pagaden kab.subang provinsi jawa barat,Masjid Jami,Jawa Barat,Kabupaten Subang,Pagaden,
+365278,01.4.13.16.08.000133,DAARUT TARBIYAH,Perum Telaga Harapan Blok C RT 007 RW 012 Desa Telagamurni,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cikarang Barat,
+365277,01.4.16.02.14.000098,AL- AMIN,Dukuh Boworejo RT 03 RW 02 Desa Sampung Kec. Sampung Kab. Ponorogo,Masjid Jami,Jawa Timur,Kabupaten Ponorogo,Sampung,
+365275,01.4.14.27.04.000109,AL MUTA'ABIDIN,Dusun Tembelang RT 12 RW 004 Desa Tlagasana Watukumpul Pemalang,Masjid Jami,Jawa Tengah,Kabupaten Pemalang,Watukumpul,
+365274,01.4.13.08.17.000048,AL-KAUTSAR,DUSUN MANIS RT.001 RW.001 DESA PANINGGARAN,Masjid Jami,Jawa Barat,Kabupaten Kuningan,Darma,masjid-image/13/171/2295/01.4.13.08.17.000048/POTO MASJID.jpeg
+365272,01.4.14.27.04.000108,AL MUBAROK,Dusun Sipedang RT 04 Rw 01 Desa Cawet Watukumpul Pemalang,Masjid Jami,Jawa Tengah,Kabupaten Pemalang,Watukumpul,
+365271,01.4.13.01.16.000164,MASJID IBTIHAL WAL AULAD,Kp. Tank RT 04 RW 04 Desa Girimulya,Masjid Jami,Jawa Barat,Kabupaten Bogor,Cibungbulang,
+365270,01.4.14.27.04.000107,DARUSSALAM,Desa Majalangu RT 02 RW 08 Kec. Watukumpul Kab. Pemalang,Masjid Jami,Jawa Tengah,Kabupaten Pemalang,Watukumpul,
+365269,01.6.08.07.04.000098,ROUDLOTUL JANNAH,DUSUN IV RT/RW 25/008,Masjid di Tempat Publik ,Lampung,Kabupaten Lampung Timur,Pekalongan,masjid-image/8/128/1628/01.6.08.07.04.000098/FOTO ROUDLOTUL JANNAH.jpeg
+365268,01.4.14.27.09.000125,ROHMATAN LIL ALAMIN,GRIYA TAMAN ASRI NO.2 RT 007/005,Masjid Jami,Jawa Tengah,Kabupaten Pemalang,Taman,
+365267,01.4.16.29.20.000094,MANARUL FALAH,Dusun Nangger RT 02 RW 09 Desa Pancor Kec. Gayam Kab. Sumenep,Masjid Jami,Jawa Timur,Kabupaten Sumenep,Gayam,masjid-image/16/258/3884/01.4.16.29.20.000094/Visitasi Masjid Manarul Falah.jpeg
+365266,01.4.12.06.05.000056,AT-TAQWA,"Link. Jombang Kali RT. 001 RW. 001, Kel. Masigit, Kec. Jombang, Kota Cilegon",Masjid Jami,Banten,Kota Cilegon,Jombang,masjid-image/36/3672/367205/01.5.36.72.05.000056/foto masjid-WhatsApp Image 2026-12-07 at 2.40.49 PM.jpeg
+365265,01.4.14.15.08.000101,BAITURROHMAN,Jl. A. Yani No.05 Dusun Banjarbanggi Desa Pandanharum Kecamatan Gabus Kabupaten Grobogan Provinsi Jawa Tengah kodepos 58183,Masjid Jami,Jawa Tengah,Kabupaten Grobogan,Gabus,masjid-image/14/204/2930/01.4.14.15.08.000101/WhatsApp_Image_2026-12-04_at_11.15.03__1_.jpeg
+365264,01.6.14.11.01.000161,AL MUBAROK,MALANGAN RT 01 RW 13 KARANGMOJO WERU SUKOHARJO,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Sukoharjo,Weru,
+365262,01.4.14.27.09.000124,AL HUDA,JALAN LINGKAR UTARA BEJI-TAMAN,Masjid Jami,Jawa Tengah,Kabupaten Pemalang,Taman,
+365261,01.4.14.11.12.000240,AL KARIM,Jl. Ahmad Yani No. 346 Banaran Pabelan Kartasura Sukoharjo,Masjid Jami,Jawa Tengah,Kabupaten Sukoharjo,Kartasura,
+365260,01.4.04.11.10.000170,AL HIJRAH,JL. Singgalang VII Perumahan Tri Sanur,Masjid Jami,Riau,Kota Pekanbaru,Tenayan Raya,
+365259,01.4.14.23.05.000137,AL BAROKAH,Dusun Wonolobo2 Tepusen Kaloran  Temanggung,Masjid Jami,Jawa Tengah,Kabupaten Temanggung,Kaloran,
+365258,01.4.13.05.21.000132,AL IKHLAS PAKUHAJI,KP PAKUHAJI  RT 05 RW 05,Masjid Jami,Jawa Barat,Kabupaten Garut,Sukaresmi,masjid-image/13/168/2182/01.4.13.05.21.000132/Masjid Pakuhaji.jpeg
+365257,01.4.04.06.06.000040,AL-MUKHLISIN SIALANG GODANG,"Jl. Sialang Godang, RT. 007/ RW. 002 Kelurahan Kota Lama, Kunto Darussalam",Masjid Jami,Riau,Kabupaten Rokan Hulu,Kunto Darussalam,
+365256,01.6.26.17.08.000078,AMINAH,Desa Karang _Karangan Kec.Bua,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Luwu,Bua,
+365254,01.4.29.04.05.000076,NURUL TAQWA,DUSUN RATTE,Masjid di Tempat Publik ,Sulawesi Barat,Kabupaten Polewali Mandar,Tutar,
+365253,01.6.20.03.04.000009,AL-IKHLAS,Suka Bhakti,Masjid di Tempat Publik ,Kalimantan Barat,Kabupaten Sanggau,Jangkang,
+365252,01.6.28.01.12.000056,AL-MUHAJIRIN,Desa Daenaa Kec.Limboto Barat Kab.Gorontalo,Masjid di Tempat Publik ,Gorontalo,Kabupaten Gorontalo,Limboto Barat,masjid-image/28/420/5799/01.6.28.01.12.000056/WhatsApp Image 2026-12-07 at 10.28.39.jpeg
+365251,01.6.20.03.04.000008,BAITUSSURUR,Jl. Mengkiang Dsn. Langeng Suka Bhakti Desa Sape,Masjid di Tempat Publik ,Kalimantan Barat,Kabupaten Sanggau,Jangkang,
+365250,01.4.12.06.01.000090,AL-HUDA,"PCI Blok D-112 RT. 007 RW. 004, Kel. Cibeber, Kec. Cibeber, Kota Cilegon",Masjid Jami,Banten,Kota Cilegon,Cibeber,masjid-image/12/161/1991/01.4.12.06.01.000090/al_huda.jpg
+365249,01.6.13.11.15.000288,RIYAADLUL JANNAH,Dsn. Cikeruh RT 03 RW 10 Desa Cikeruh,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000288/WhatsApp Image 2026-12-07 at 08.40.06.jpeg
+365248,01.4.28.01.11.000086,AL-IKHLAS,Desa Ayumolingo,Masjid Jami,Gorontalo,Kabupaten Gorontalo,Pulubala,masjid-image/28/420/5798/01.4.28.01.11.000086/WhatsApp Image 2026-12-07 at 08.39.47 (2).jpeg
+365247,01.6.14.16.06.000035,AL-MUMTAZ,Jl. Raya Cepu Blora Km 06,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Blora,Sambong,
+365246,01.6.26.22.10.000242,NUR MADINAH VILLE PARK,Jl. Abdul Kuddus BontoaVille Park Residence Kel. Barombong  Kec. Tamalate,Masjid di Tempat Publik ,Sulawesi Selatan,Kota Makassar,Tamalate,
+365244,01.4.27.12.02.000066,SIRKIDI AL BUTUNI,Jl. Pahlawan Kadolokatapi Kota Baubau,Masjid Jami,Sulawesi Tenggara,Kota Bau Bau,Wolio,
+365243,01.4.27.12.02.000065,JABAL NUR (PONPES HIDAYATULLAH),Jln. Pahlawan Kel. Kadolokatapi Kota Baubau,Masjid Jami,Sulawesi Tenggara,Kota Bau Bau,Wolio,
+365242,01.4.27.12.02.000064,AR RAHMAN,Jln. Pahlawan Kelurahan Kadolokatapi Kota Baubau,Masjid Jami,Sulawesi Tenggara,Kota Bau Bau,Wolio,
+365241,01.5.27.12.02.000063,JILAUL QULUB,"Jl. Bhakti Abri, kompleks Benteng Sorawolio Kel. Bukit Wolio Indah Kota Baubau",Masjid Bersejarah,Sulawesi Tenggara,Kota Bau Bau,Wolio,
+365240,01.4.27.12.02.000062,JABAL TSUR,Kompleks Perumahan Asriwijaya Kelurahan Bukit Wolio Indah Kota Baubau,Masjid Jami,Sulawesi Tenggara,Kota Bau Bau,Wolio,
+365239,01.4.27.12.02.000061,AL AFIE,Kompleks Perumahan Medibrata Kel. Bukit Wolio Indah Kota Baubau,Masjid Jami,Sulawesi Tenggara,Kota Bau Bau,Wolio,
+365238,01.4.27.12.02.000060,BUKIT MARWAH PERUMAHAN ANGGORO,Jl. lorong 88 Puncak poros medibrata Kel. Bukit Wolio Indah,Masjid Jami,Sulawesi Tenggara,Kota Bau Bau,Wolio,
+365237,01.4.27.12.02.000059,AL IKHLAS VILLA MAHKOTA,Jalan lorong 88 puncak lewat poros perumahan medibrata kelurahan Bukit Wolio Indah,Masjid Jami,Sulawesi Tenggara,Kota Bau Bau,Wolio,
+365236,01.4.27.12.02.000058,AS-SALAAM,Kel. BWI Kec. Wolio,Masjid Jami,Sulawesi Tenggara,Kota Bau Bau,Wolio,
+365235,01.4.13.15.29.000078,AL-HIJRAH,Perum Puri  Permata Camelia RT 007 RW 002,Masjid Jami,Jawa Barat,Kabupaten Karawang,Purwasari,masjid-image/13/178/2509/01.4.13.15.29.000078/WhatsApp Image 2026-12-05 at 22.58.45 (1).jpeg
+365234,01.4.14.27.08.000132,AN-NUR,Jln. Pemuda No 49,Masjid Jami,Jawa Tengah,Kabupaten Pemalang,Pemalang,masjid-image/14/216/3132/01.4.14.27.08.000132/annur.jpeg
+365233,01.4.26.14.03.000053,AL MULK,Jalan Harapan Kelurahan Batu Lappa,Masjid Jami,Sulawesi Selatan,Kabupaten Sidenreng Rappang,Watang Pulu,masjid-image/26/397/5441/01.4.26.14.03.000053/Dokumen 48.pdf
+365230,01.4.06.06.09.000118,baitul haajainii,Jalan Bukit Lintang RT. 16 Dusun 03 Desa Senawar Jaya Kecamatan Bayung Lencir Kabupaten Musi Banyuasin Provinsi Sumatera Selatan  Kode Pos 30756,Masjid Jami,Sumatera Selatan,Kabupaten Musi Banyuasin,Bayung Lencir,
+365229,01.4.16.17.18.000083,BANI USMAN,Dsn. Pucangsimo 001/005 Ds. Pucangsimo,Masjid Jami,Jawa Timur,Kabupaten Jombang,Bandarkedungmulyo,
+365228,01.4.16.17.02.000102,NUR ROHIM,Dusun Cangkring malang RT 03 RW 03 Pucangro Gudo Jombang,Masjid Jami,Jawa Timur,Kabupaten Jombang,Gudo,
+365227,01.4.16.17.02.000101,NUR ROHMAN,cangkringrandu pucangro Gudo,Masjid Jami,Jawa Timur,Kabupaten Jombang,Gudo,
+365226,01.4.13.04.19.000236,DARAJATUL 'A-LA,Kp. Bojong Picung RT. 005 RW. 004,Masjid Jami,Jawa Barat,Kabupaten Bandung,Pacet,
+365225,01.4.28.02.01.000151,RAHMATULLAH,Desa Permata Kecamatan Paguyaman Kabupaten Boalemo,Masjid Jami,Gorontalo,Kabupaten Boalemo,Paguyaman,
+365224,01.5.14.10.05.000158,MASJID BAITURRAHMAN,MANGKAN RT. 02 RW. 04 BAWAK CAWAS KLATEN,Masjid Bersejarah,Jawa Tengah,Kabupaten Klaten,Cawas,
+365223,01.4.28.02.01.000150,AS-SALAM,Desa Huwongo Kecamatan Paguyaman Kabupaten Boalemo,Masjid Jami,Gorontalo,Kabupaten Boalemo,Paguyaman,
+365222,01.4.13.05.05.000224,ASH SHOLIHAT,KP.BOJONG SUDIKA RT 03 RW 19 DESA HAURPANGGUNG Kecamatan TAROGONG KIDUL,Masjid Jami,Jawa Barat,Kabupaten Garut,Tarogong Kidul,
+365221,01.4.13.16.05.000191,AT TAWWABIN,Perum. Vila Gading Harapan 2 Blok A RT.006/002 Desa Sriamur,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Tambun Utara,
+365219,01.4.13.02.22.000180,NURUL JIHAD,KP. NAGRAK RT 04 RW 05,Masjid Jami,Jawa Barat,Kabupaten Sukabumi,Ciemas,masjid-image/13/165/2073/01.4.13.02.22.000180/WhatsApp Image 2026-12-04 at 12.52.29.jpeg
+365218,01.4.14.22.02.000134,AN NUR,"KALIWARU, DESA TENGARAN, KEC. TENGARAN",Masjid Jami,Jawa Tengah,Kabupaten Semarang,Tengaran,masjid-image/14/211/3033/01.4.14.22.02.000134/depan INI  Masjid An Nur.jpeg
+365216,01.4.13.16.01.000086,ATTARBIYAH,KP. PENGGARUTAN RT.002 RW.005 DESA PUSAKA RAKYAT,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Tarumajaya,masjid-image/32/3216/321601/01.5.32.16.01.000084/IMG-20261204-WA0047.jpg
+365215,01.4.16.15.06.000069,AT-TAQWA,Perum Permata Regency RT 001 RW 003 Ds. Kludan Tanggulangin Sidoarjo,Masjid Jami,Jawa Timur,Kabupaten Sidoarjo,Tanggulangin,
+365214,01.4.16.06.25.000143,AL MUHAJIRIN,DUSUN SOBO RT 01 RW 01,Masjid Jami,Jawa Timur,Kabupaten Kediri,Ngasem,masjid-image/16/235/3400/01.4.16.06.25.000143/TAMPAK DEPAN-DALAM-KANAN.jpeg
+365213,01.4.13.04.14.000255,EL-GREEN,KOMPLEK EL-GREEN RESIDENCE RT 001 RW 007,Masjid Jami,Jawa Barat,Kabupaten Bandung,Cicalengka,masjid-image/13/167/2144/01.4.13.04.14.000255/WhatsApp Image 2026-12-01 at 09.17.25.jpeg
+365212,01.6.14.25.15.000044,ISLAMIC CENTER,"Jl. Nasional 1, Petamanan, Banyuputih, Kec. Banyuputih",Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Batang,Banyuputih,
+365211,01.4.28.06.03.000062,MASJID AL-MUKHLISIN MIN 1 KOTA GORONTALO,Jalan Taman Surya No. 1,Masjid Jami,Gorontalo,Kota Gorontalo,Kota Utara,masjid-image/28/425/5851/01.4.28.06.03.000062/MAsjid MIN 1.jpeg
+365210,01.4.74.05.25.000011,BAITUSSHOLIHIN,"Desa Wawobende, Kec. Andoolo Barat, Kab. Konawe Selatan",Masjid Jami,Sulawesi Tenggara,Kabupaten Konawe Selatan,Andoolo Barat,
+365209,01.4.74.05.25.000010,AL-MUHAIMIN,"Desa Anese, Kec. Andoolo Barat, Kab. Konawe Selatan",Masjid Jami,Sulawesi Tenggara,Kabupaten Konawe Selatan,Andoolo Barat,
+365208,01.4.74.05.25.000009,DARUSSALAM,"Desa Anese, Kec. Andoolo Barat, Kab. Konawe Selatan",Masjid Jami,Sulawesi Tenggara,Kabupaten Konawe Selatan,Andoolo Barat,masjid-image/27/412/7438/01.4.74.05.25.000009/194391.jpg
+365207,01.4.74.05.25.000008,AL-IKHLAS,"Desa Anese, Kec. Andoolo Barat, Kab. Konawe Selatan",Masjid Jami,Sulawesi Tenggara,Kabupaten Konawe Selatan,Andoolo Barat,masjid-image/27/412/7438/01.4.74.05.25.000008/194388.jpg
+365206,01.6.16.29.23.000040,BANI HASAN,Jl. Raya Manding Dusun Manding RT 04 RW 02 Desa Manding Laok Kec. Manding Kab. Sumenep,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Sumenep,Manding,masjid-image/16/258/3887/01.6.16.29.23.000040/Masjid Bani Hasan.jpeg
+365205,01.4.23.05.17.000030,AL HIJRAH,Jl. Himba,Masjid Jami,Kalimantan Timur,Kabupaten Kutai Timur,Batu Ampar,masjid-image/23/353/4951/01.4.23.05.17.000030/75709.jpg
+365204,01.6.26.08.23.000083,NURUL PALATTUI SUDANA,Jalan Lorong Kolaka Lingkungan Benteng,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Bone,Tanete Riattang Timur,
+365203,01.6.26.10.06.000051,MUSLIMIN SALEH,"Kampung Lejang, Kelurahan Samalewa, Kecamatan Bungoro Pangkep",Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Pangkajene dan Kepulauan,Bungoro,
+365202,01.6.13.16.11.000047,DARUT TAUFIQ,"Kp. Rukem RT 001/005 Desa Jatireja, Kec. Cikarang Timur, Kab. Bekasi",Masjid di Tempat Publik ,Jawa Barat,Kabupaten Bekasi,Cikarang Timur,masjid-image/32/3216/321611/01.7.32.16.11.000002/DT.jpeg
+365201,01.6.23.01.01.000026,IBADURRAHMAN,Perum PT Kideco Jaya Agung RT.024 Desa Batu Kajang,Masjid di Tempat Publik ,Kalimantan Timur,Kabupaten Paser,Batu Sopang,masjid-image/23/349/4873/01.6.23.01.01.000026/27010290e0cb6e821c5bffafa125fe73.jpg
+365200,01.4.13.16.09.000117,ANNUR,Jl.Urip Sumoharjo RT 001 RW 003 Desa Waluya Kec.Cikarang Utara Kab.Bekasi,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cikarang Utara,masjid-image/13/179/2519/01.4.13.16.09.000117/WhatsApp Image 2026-12-03 at 14.32.17.jpeg
+365199,01.4.04.07.11.000031,MASJID ATTAQWA,Jl. Sultan Syarif Qasim RT 01 RW 01 Inti Raya,Masjid Jami,Riau,Kabupaten Rokan Hilir,Simpang Kanan,
+365198,01.6.26.10.09.000034,AR-RAHMAN,"Pajalele Kalampang, Kelurahan Bone, Kecamatan Segeri Pangkep",Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Pangkajene dan Kepulauan,Segeri,masjid-image/26/393/5405/01.6.26.10.09.000034/WhatsApp Image 2026-12-03 at 14.42.48.jpeg
+365197,01.4.28.03.03.000043,MASJID UMMAHATUL MUKMININ,DESA BUBE BARU KEC. SUWAWA,Masjid Jami,Gorontalo,Kabupaten Bone Bolango,Suwawa,masjid-image/28/422/5815/01.4.28.03.03.000043/WhatsApp Image 2026-12-03 at 14.52.04.jpeg
+365196,01.4.13.15.29.000077,AL-MUNA,Perum Bumi Karawang Residence Blok A4 Rt.009  RW 010,Masjid Jami,Jawa Barat,Kabupaten Karawang,Purwasari,masjid-image/13/178/2509/01.4.13.15.29.000077/WhatsApp Image 2026-12-02 at 08.37.29.jpeg
+365195,01.4.14.06.05.000097,AL-AMIN KALIANYES,"Kalianyes RT 17/RW 03, Dusun Sigayang, Desa Jatirejo, Kec. Kaligesing, Kab. Purworejo, Jawa Tengah 54175",Masjid Jami,Jawa Tengah,Kabupaten Purworejo,Kaligesing,masjid-image/14/195/2756/01.4.14.06.05.000097/WhatsApp Image 2026-12-03 at 13.07.39.jpeg
+365193,01.4.13.15.29.000076,NURUL IMAN,Perumahan Salagedang Regency,Masjid Jami,Jawa Barat,Kabupaten Karawang,Purwasari,masjid-image/13/178/2509/01.4.13.15.29.000076/Poto depan Nurul Iman.jpeg
+365192,01.4.28.01.18.000027,AL-HIDAYAH,Dusun Juria Utara Desa Juriya Kec. Bilato,Masjid Jami,Gorontalo,Kabupaten Gorontalo,Bilato,
+365191,01.4.13.20.05.000121,AL-IKHLAS,Jl. Elang RT 03 RW 11 Kelurahan Maleber Kec. Andir Kota Bandung 40184 Provinsi Jawa Barat,Masjid Jami,Jawa Barat,Kota Bandung,Andir,masjid-image/13/183/2566/01.4.13.20.05.000121/PHOTO AL-IKHLAS.jpeg
+365190,01.4.08.02.22.000061,AL-ISTIQOMAH,Dusun 2 Sendang Asih Kecamatan Sendang Agung Kabupaten Lampung Tengah,Masjid Jami,Lampung,Kabupaten Lampung Tengah,Sendang Agung,masjid-image/8/123/1543/01.4.08.02.22.000061/1.jpeg
+365189,01.4.14.08.01.000216,BAITUL ROHMAN,KARANGMULYO 1 RT 01 RW 03,Masjid Jami,Jawa Tengah,Kabupaten Magelang,Salaman,masjid-image/14/197/2783/01.4.14.08.01.000216/WhatsApp Image 2026-12-03 at 11.32.58.jpeg
+365188,01.4.03.13.11.000236,AL-BAYYINAH,"Tanjung Aur RT.002/003, Kel. Balai Gadang",Masjid di Tempat Publik ,Sumatera Barat,Kota Padang,Koto Tangah,
+365186,01.6.13.11.15.000287,AL-MUSYAWAROH,Dsn. cahyasari Rt 05 RW 09 Desa Cileles,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000287/WhatsApp Image 2026-12-03 at 10.09.24.jpeg
+365185,01.4.26.22.09.000270,AL- IKHLAS,JALAN ABDULLAH DAENG SIRUA,Masjid di Tempat Publik ,Sulawesi Selatan,Kota Makassar,Panakkukang,masjid-image/26/405/5565/01.4.26.22.09.000270/AL IKHLAS.jpg
+365184,01.4.14.26.03.000032,ABDULLAH,Dk. Kapundutan Rt 03 Rw 01 Ds. Kapundutan Kec. Lebakbarang,Masjid Jami,Jawa Tengah,Kabupaten Pekalongan,Lebakbarang,masjid-image/14/215/3108/01.4.14.26.03.000032/WhatsApp Image 2026-11-30 at 08.21.14.jpeg
+365183,01.6.14.27.08.000131,DAARUL FALAH,Jl. Samet Riyadi KM 1 Kelurahan Mulyoharjo Kecamatan pemalang,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Pemalang,Pemalang,masjid-image/14/216/3132/01.6.14.27.08.000131/pasabu.jpeg
+365182,01.4.18.01.04.000095,ASASUTTAQWA,Dusun Kekalik Desa Buwun Mas kec. Sekotong Kab. Lombok Barat_NTB,Masjid Jami,Nusa Tenggara Barat,Kabupaten Lombok Barat,Sekotong,masjid-image/18/277/4010/01.4.18.01.04.000095/WhatsApp Image 2026-12-03 at 10.52.08.jpeg
+365181,01.4.15.04.10.000299,AN-NAAFI',Sorogenen II RT 08 RW 02,Masjid Jami,Daerah Istimewa Yogyakarta,Kabupaten Sleman,Kalasan,masjid-image/15/228/3266/01.4.15.04.10.000299/WhatsApp Image 2026-11-27 at 13.52.53.jpeg
+365180,01.4.14.27.04.000106,AL HIDAYAH,Desa Tambi RT 002 RW 004 Kec. Watukumpul Kab. Pemalang,Masjid Jami,Jawa Tengah,Kabupaten Pemalang,Watukumpul,masjid-image/14/216/3128/01.4.14.27.04.000106/WhatsApp Image 2026-12-03 at 09.22.02.jpeg
+365179,01.6.25.01.09.000045,AL-FATIH,"Kelurahan Cendana, Kecamatan Toili, Kabupaten Banggai",Masjid di Tempat Publik ,Sulawesi Tengah,Kabupaten Banggai,Toili,masjid-image/25/373/5139/01.6.25.01.09.000045/WhatsApp Image 2026-11-18 at 12.29.24.jpeg
+365178,01.4.14.26.03.000031,NURUL HUDA,Desa Bantarkulon kec lebakbarang  kec lebakbarang,Masjid Jami,Jawa Tengah,Kabupaten Pekalongan,Lebakbarang,masjid-image/14/215/3108/01.4.14.26.03.000031/WhatsApp Image 2026-12-03 at 09.27.00.jpeg
+365176,01.6.16.31.02.000055,MAMBA'UL ULUM,Jl. Kampar No. 38 Kel. Tanjungsari Kec. Sukorejo Kota Blitar Jawa Timur,Masjid di Tempat Publik ,Jawa Timur,Kota Blitar,Sukorejo,masjid-image/16/260/3896/01.6.16.31.02.000055/WhatsApp Image 2026-12-03 at 08.56.49.jpeg
+365173,01.4.14.28.04.000081,BAITUL ATIQ,RT. 06 RW. 01 Desa Danawarih Kec. Balapulang Kab. Tegal,Masjid Jami,Jawa Tengah,Kabupaten Tegal,Balapulang,masjid-image/14/217/3142/01.4.14.28.04.000081/Masjid Baitul Atiq - MUSLIH GOTRI.jpeg
+365171,01.6.14.28.04.000080,BAITURROHMAN,RT 01 RW 01 DUKUH WANALABA DESA DANARAJA Kec. Balapulang Kab. Tegal,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Tegal,Balapulang,masjid-image/14/217/3142/01.6.14.28.04.000080/BAITURRAHMAN - MUSLIH GOTRI.jpeg
+365170,01.4.74.05.25.000007,AL-IKHLAS,"Desa Bima Maroa, Kec. Andoolo Barat, Kab. Konawe Selatan",Masjid Jami,Sulawesi Tenggara,Kabupaten Konawe Selatan,Andoolo Barat,
+365169,01.6.14.28.04.000079,MUZAMMIL,RT 9 RW 2 Desa Banajaranyar Kec. Balapulang Kab. Tegal,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Tegal,Balapulang,masjid-image/14/217/3142/01.6.14.28.04.000079/masjid muzammil banjaranyar - manarul hidayat (1).jpeg
+365168,01.6.26.13.12.000040,MILKIYYA H. AMBO ACCA,Kel. Doping Kec. Penrang Kab. Wajo,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Wajo,Penrang,
+365167,01.6.14.28.04.000078,AN NUR,rt 06 rw 05 desa banjaranyar kaec. balapulang kab. tegal,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Tegal,Balapulang,masjid-image/14/217/3142/01.6.14.28.04.000078/masjid an nur banjaranyar - manarul hidayat.jpeg
+365166,01.6.16.29.25.000083,MIFTAHUL HIDAYAH,Dusun Saular RT 002 RW 001 Desa Sadulang Kec. Sapeken Kab. Sumenep,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Sumenep,Sapeken,masjid-image/16/258/3889/01.6.16.29.25.000083/WhatsApp Image 2026-12-02 at 19.06.37.jpeg
+365164,01.4.21.05.06.000027,JAMI DARUL AQDAH,Jalan Revolusi Desa Muara Pari RT.03 Kec. Lahei Kab. Barito Utara Prov. Kalimantan Tengah,Masjid Jami,Kalimantan Tengah,Kabupaten Barito Utara,Lahei,masjid-image/21/326/4637/01.4.21.05.06.000027/WhatsApp Image 2026-12-02 at 15.15.25.jpeg
+365163,01.6.13.11.15.000286,AT-TAQWA,Dusun Narongtong RT 03 RW 10 Desa Cileles,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000286/WhatsApp Image 2026-12-02 at 08.47.44.jpeg
+365162,01.4.14.25.14.000052,BAITUSSALAM,Dk. Siwarak RT/RW: 04/05 Ds. Selokarto,Masjid Jami,Jawa Tengah,Kabupaten Batang,Pecalungan,masjid-image/33/3325/332514/01.5.33.25.14.000052/MASJID BAITUSSALAM SIWARAK.jpeg
+365161,01.4.16.15.02.000062,DARUSSALAM,Jl. Empunala Dusun Gedangpulut RT 02 RW 01 Desa Gedangrowo,Masjid Jami,Jawa Timur,Kabupaten Sidoarjo,Prambon,masjid-image/16/244/3600/01.4.16.15.02.000062/WhatsApp Image 2026-12-02 at 13.50.34.jpeg
+365160,01.4.14.03.06.000062,Masjid ilyas abdul hamid,Jalan Mayjen Sungkono KM 5,Masjid Jami,Jawa Tengah,Kabupaten Purbalingga,Kalimanah,
+365159,01.4.16.22.20.000063,NUR RUSDI,RT. 010 RW. 001 Desa Kalianyar Kec. Kapas Kab. Bojonegoro,Masjid Jami,Jawa Timur,Kabupaten Bojonegoro,Kapas,masjid-image/16/251/3747/01.4.16.22.20.000063/NUR RUSDI.jpg
+365158,01.4.16.22.20.000062,AL HUDA,RT. 002 RW. 001 Desa Kalianyar Kec. Kapas Kab. Bojonegoro,Masjid Jami,Jawa Timur,Kabupaten Bojonegoro,Kapas,masjid-image/16/251/3747/01.4.16.22.20.000062/Masjid AL HUDA.jpg
+365157,01.6.16.22.20.000061,IBNU ABBAS,RT. 006 RW. 002 Desa Sembung Kec. Kapas Kab. Bojonegoro,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Bojonegoro,Kapas,masjid-image/16/251/3747/01.6.16.22.20.000061/Masjid IBNU ABBAS.jpg
+365155,01.4.16.16.17.000066,AL IKHLAS,DUSUN GUYANGAN RT. 01 RW. 03,Masjid Jami,Jawa Timur,Kabupaten Mojokerto,Dawarblandong,
+365154,01.4.13.23.08.000086,NURUL IMAN,"Perum. Taman Manggis Permai, RT. 005/029 Kel. Sukamaju Kec. Cilodong Kota Depok",Masjid Jami,Jawa Barat,Kota Depok,Cilodong,
+365153,01.4.26.22.09.000269,AN-NAS,JALAN AP PETTARANI KOMP. IDI BLOK G 8/5,Masjid Jami,Sulawesi Selatan,Kota Makassar,Panakkukang,"masjid-image/26/405/5565/01.4.26.22.09.000269/AN-NAS, MASJID BERKAH SUBUH.jpg"
+365152,01.4.04.08.10.000077,AL-IKHLAS,Jl. Sukaria Bandes,Masjid Jami,Riau,Kabupaten Siak,Kandis,
+365150,01.4.04.08.10.000076,AR-RAHMAN,PKS Ujung Tanjung,Masjid Jami,Riau,Kabupaten Siak,Kandis,
+365149,01.4.14.18.01.000112,BAITUL MAKMUR,DK NGANDONG,Masjid Jami,Jawa Tengah,Kabupaten Pati,Sukolilo,masjid-image/14/207/2972/01.4.14.18.01.000112/WhatsApp Image 2026-12-02 at 10.40.49.jpeg
+365148,01.4.16.08.13.000056,AL MUTTAQIN,Dusun Sidomakmur RT.003 RW.003 Desa Kertowono Kecamatan Gucialit Kabupaten Lumajang,Masjid Jami,Jawa Timur,Kabupaten Lumajang,Gucialit,masjid-image/16/237/3447/01.4.16.08.13.000056/WhatsApp Image 2026-12-02 at 09.57.25.jpeg
+365147,01.4.19.08.04.000029,NURJAMAAH HASANAH,JL.IKAN DUYUNG RT/RW.08/02,Masjid Jami,Nusa Tenggara Timur,Kabupaten Ende,Ende Selatan,masjid-image/19/294/4287/01.4.19.08.04.000029/WhatsApp Image 2026-12-02 at 08.46.25 (1).jpeg
+365146,01.4.14.12.12.000164,AL MUJAHIDIN,"jl. Menur II Banaran, Rt 03/X Kel. Wonoboyo Kec. Wonogiri/Kab. Wonogiri",Masjid Jami,Jawa Tengah,Kabupaten Wonogiri,Wonogiri,masjid-image/14/201/2872/01.4.14.12.12.000164/WhatsApp Image 2026-12-02 at 09.55.30.jpeg
+365144,01.6.16.07.24.000148,AL IKHLAS,JL KALPATARU GRIYA ALAM HIJAU LESTARI DESA RANDUAGUNG SINGOSARI MALANG,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Malang,Singosari,
+365143,01.6.06.12.01.000039,HAJI ABU BAKAR,"Jl. Ki Gede Ing Suro No. 390 RT. 13 RW. 03 Kelurahan Dua Puluh Delapan Ilir, Kecamatan Ilir Barat Dua, Kota Palembang",Masjid di Tempat Publik ,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,
+365142,01.4.16.17.03.000149,AL-HIDAYAH,:Dsn Magoan RT 02 RW 01 Ds Kesamben,Masjid Jami,Jawa Timur,Kabupaten Jombang,Ngoro,
+365141,01.4.02.12.16.000005,MASJID AL- ISTIQOMAH,"Komp. Perum PT Bajradaya Swntranusa, Ds. Tangga batu 1,kec. Parmaksian. Kab. Toba",Masjid Jami,Sumatera Utara,Kabupaten Toba,Parmaksian,
+365140,01.4.21.01.01.000071,JAMI'AN ANWAR,Jl. Pasir Putih Gg. Idham Noor RT. 10. Desa Sungai Kapitan,Masjid Jami,Kalimantan Tengah,Kabupaten Kotawaringin Barat,Kumai,masjid-image/21/322/4591/01.4.21.01.01.000071/WhatsApp Image 2026-12-02 at 07.41.53.jpeg
+365139,01.4.13.16.06.000299,AL- IKHLAS,Perum Pesona Mutiara Tambun2 RT.07 Desa Sumberjaya Tambun Selatan,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Tambun Selatan,
+365138,01.6.26.22.09.000268,AL-FATH,"Jl. Abdullah Daeng Sirua Lorong 7 B RW-8, Kelurahan Tamamaung, Kecamatan Panakkukang Kota Makassar",Masjid di Tempat Publik ,Sulawesi Selatan,Kota Makassar,Panakkukang,masjid-image/26/405/5565/01.6.26.22.09.000268/Masjid Al-Fath Jl. A.Dg. Sirua.jpeg
+365137,01.4.14.33.12.000157,AL FALAH,"Jl. Dewi Sartika Raya RT 03 RW 04 Perum. UNNES Kel. Sukorejo, Kec. Gunungpati, Kota Semarang",Masjid Jami,Jawa Tengah,Kota Semarang,Gunungpati,masjid-image/14/222/3197//al falah.jpeg
+365136,01.6.26.22.09.000267,AL-MUHAJIRIN,"Jl Abd Dg Sirua 2 Lr 1 RW-8, Kompleks masjid Al-Muhajirin, Kelurahan Tamamaung, Kecamatan Panakkukang Kota Makassar",Masjid di Tempat Publik ,Sulawesi Selatan,Kota Makassar,Panakkukang,masjid-image/26/405/5565/01.6.26.22.09.000267/Masjid LDII Jl. A.Dg. Sirua.jpeg
+365135,01.4.13.04.04.000133,BAITURRAHMAN,BOJONGSOANG RT 07 RW 04,Masjid Jami,Jawa Barat,Kabupaten Bandung,Bojongsoang,
+365134,01.4.14.25.14.000051,AL MUTAMASSIKIN,DK. TEMPEL DS. GEMUH,Masjid Jami,Jawa Tengah,Kabupaten Batang,Pecalungan,masjid-image/14/214/3104/01.4.14.25.14.000051/MASJID AL MUSTAMSIKIN TEMPEL.jpeg
+365133,01.4.14.25.14.000050,AL-HIDAYAH,Dk. Ampelgading RT/RW: 21/09 Ds. Gemuh,Masjid Jami,Jawa Tengah,Kabupaten Batang,Pecalungan,masjid-image/33/3325/332514/01.5.33.25.14.000050/MASJID AL HIDAYAH AMPELGADING.jpeg
+365132,01.4.16.09.21.000338,AT TAUBAH,Jl. Semeru gang Lembah Permai No. 100A Kelurahan Sumbersari,Masjid Jami,Jawa Timur,Kabupaten Jember,Sumbersari,masjid-image/16/238/3476/01.4.16.09.21.000338/masjid.jpeg
+365131,01.4.15.04.12.000207,AL IHSAN,Balong RT.02 RW.01 Donoharjo Ngaglik Sleman,Masjid Jami,Daerah Istimewa Yogyakarta,Kabupaten Sleman,Ngaglik,
+365127,01.4.13.15.29.000075,AL-IMAN,PERUM BUMI KARAWANG RESIDENCE BLOK E3 RT014 RW010,Masjid Jami,Jawa Barat,Kabupaten Karawang,Purwasari,masjid-image/13/178/2509/01.4.13.15.29.000075/AL IMAN.jpeg
+365126,01.4.26.22.09.000266,BABUL JANNAH,JALAN TODDOPULI 3 KELURAHAN PANDANG,Masjid Jami,Sulawesi Selatan,Kota Makassar,Panakkukang,masjid-image/26/405/5565/01.4.26.22.09.000266/BABUL JANNAH TODDOPULI KEL P[ANDANG.jpg
+365125,01.4.26.22.09.000265,NURUL ILMI AMKOP,JALAN PANDANG,Masjid Jami,Sulawesi Selatan,Kota Makassar,Panakkukang,"masjid-image/26/405/5565/01.4.26.22.09.000265/NURUL ILMI, PANDANG.jpg"
+365124,01.4.13.03.23.000183,AL-HUDA II,KP  PASIR SALAM RT 03 RW 06 DESA KERTAJADI KECAMATAN CIDAUN,Masjid Jami,Jawa Barat,Kabupaten Cianjur,Cidaun,masjid-image/13/166/2121/01.4.13.03.23.000183/WhatsApp Image 2026-12-01 at 11.57.07.jpeg
+365123,01.4.12.02.02.000116,JAMI' NURUL IMAN PASIRKANYERE,Kp. Pasirkanyere Rt. 02/09 Desa Cimandiri Kecamatan Panggarangan,Masjid Jami,Banten,Kabupaten Lebak,Panggarangan,
+365122,01.4.13.15.29.000074,BAITUNNAJAH,Perum Bukit Gading Residence Blok C  RT 007 RW 012,Masjid Jami,Jawa Barat,Kabupaten Karawang,Purwasari,masjid-image/13/178/2509/01.4.13.15.29.000074/WhatsApp Image 2026-12-01 at 10.45.55.jpeg
+365121,01.6.16.27.10.000153,BAITURROHMAN,Dsn. Rungnunggal,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Sampang,Robatal,
+365120,01.4.13.16.11.000046,DAARUL ULUUM,Kp. Rawagebang RT 1 RW 3 JATIBARU CIKARANG TIMUR,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cikarang Timur,
+365119,01.4.01.11.12.000005,PO TEUMEUREUHOM,JLN MESJID AR RAUDHAH KM 3 DUSUN PO TEUMEUREUHOM,Masjid Jami,Aceh,Kabupaten Bireuen,Peulimbang,masjid-image/1/11/188/01.4.01.11.12.000005/FOTO MASJID.jpeg
+365118,01.4.16.15.13.000181,BAITUL MUTTAQIN,Desa Kedungturi RT 14 RW 05  Kecamatan Taman Kabupaten Sidoarjo,Masjid Jami,Jawa Timur,Kabupaten Sidoarjo,Taman,
+365117,01.6.13.16.11.000045,AR-ROHMAN,Sinyar Timur RT/RW 002/004 Karangsari Cikarang Timur Kab. Bekasi,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Bekasi,Cikarang Timur,
+365116,01.4.14.10.24.000137,DARUSSALAM,Tirtomulyo Gergunung Klaten Utara Klaten,Masjid Jami,Jawa Tengah,Kabupaten Klaten,Klaten Utara,masjid-image/14/199/2846/01.4.14.10.24.000137/Masjid Darussalam.jpeg
+365114,01.4.15.04.01.000206,AL IMAN,Donokitri mayangan RT 007/15 Trihanggo,Masjid Jami,Daerah Istimewa Yogyakarta,Kabupaten Sleman,Gamping,
+365113,01.4.16.19.02.000106,TONIBUL KUBRO,DUSUN KAYANG RT 15 RW 05 DESA BADER KECAMATAN DOLOPO KABUPATEN MADIUN,Masjid Jami,Jawa Timur,Kabupaten Madiun,Dolopo,
+365112,01.6.05.05.05.000088,PATDAZ AL-AZHAR,JL. JAMBI-TEMPINO KM 12 DUSUN KARYA MAJU DESA PONDOK MEJA KEC.MESTONG KAB. MUARO JAMBI,Masjid di Tempat Publik ,Jambi,Kabupaten Muaro Jambi,Mestong,masjid-image/5/91/1089/01.6.05.05.05.000088/foto masjid Patdaz Al- Azhar.jpeg
+365111,01.4.14.25.14.000048,AL-IHSAN,Dk. Langsean Ds. Gumawang,Masjid Jami,Jawa Tengah,Kabupaten Batang,Pecalungan,
+365109,01.6.23.05.04.000184,NURUL ASROR,"Jl. Yos Sudarso 1 RT. 33 Sangatta Utara, Kutai Timur",Masjid di Tempat Publik ,Kalimantan Timur,Kabupaten Kutai Timur,Sangatta Utara,masjid-image/23/353/4938/01.6.23.05.04.000184/WhatsApp Image 2026-12-01 at 09.47.20.jpeg
+365108,01.4.05.06.13.000073,BABUSSALAM,Parit 6 Rt 010 Dusun  Tanjung kalimantan Desa sungai kayu Aro Kecamatan Senyerang,Masjid Jami,Jambi,Kabupaten Tanjung Jabung Barat,Senyerang,
+365104,01.4.13.15.29.000073,AL-IKHLAS,Perum BKR RT 015 RW 010,Masjid Jami,Jawa Barat,Kabupaten Karawang,Purwasari,masjid-image/13/178/2509/01.4.13.15.29.000073/WhatsApp Image 2026-11-30 at 14.56.23.jpeg
+365103,01.6.16.26.06.000042,RADEN SEGORO ADI PODAY,Dsn. Dajah Gunung Ds. Geger Bangkalan,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Bangkalan,Geger,masjid-image/16/255/3825/01.6.16.26.06.000042/WhatsApp Image 2026-11-30 at 15.15.29.jpeg
+365101,01.6.13.04.27.000233,AN-NUUR,Kp. Neglasari RT. 003 RW. 003 Desa Pasirjambu Kec. Pasirjambu,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Bandung,Pasirjambu,
+365100,01.4.16.25.04.000125,AL MUTTAQIIN,RT.01 RW.01 Dusun Boro Desa Bengkelolor,Masjid Jami,Jawa Timur,Kabupaten Gresik,Benjeng,masjid-image/16/254/3805/01.4.16.25.04.000125/Cuplikan layar 2026-11-30 150400.png
+365099,01.4.29.01.01.000074,UKHUWAH ISLAMIA,DESA KALOLA,Masjid Jami,Sulawesi Barat,Kabupaten Pasangkayu,Bambalamotu,
+365098,01.4.16.25.11.000090,AT-TAQWA,Dusun Ngering RT.001 RW.002 Desa Sukoanyar,Masjid Jami,Jawa Timur,Kabupaten Gresik,Cerme,masjid-image/16/254/3812/01.4.16.25.11.000090/Cuplikan layar 2026-11-30 142217.png
+365097,01.4.29.01.01.000073,AL FATIH,DUSUN MATUA JAYA DESA RANDOMAYANG,Masjid Jami,Sulawesi Barat,Kabupaten Pasangkayu,Bambalamotu,
+365096,01.4.13.20.05.000120,MIFTAHUSSALAM,Komplek Kehutanan RT 08 RW 06 Kel. Maleber Kec. Andir Kota Bandung Provinsi Jawa Barat,Masjid Jami,Jawa Barat,Kota Bandung,Andir,masjid-image/13/183/2566/01.4.13.20.05.000120/PHOTO MASJID MIFTAHUSSALAM.jpeg
+365095,01.4.16.25.03.000071,DJARIAH MULIA,Jalan Raya Surowiti Desa Sumurber,Masjid Jami,Jawa Timur,Kabupaten Gresik,Panceng,masjid-image/16/254/3804/01.4.16.25.03.000071/Cuplikan layar 2026-11-30 140421.png
+365094,01.4.29.01.01.000072,NURUL AMIN,Kelurahan Bambalamotu Kecamatam Bambalamotu,Masjid Jami,Sulawesi Barat,Kabupaten Pasangkayu,Bambalamotu,
+365092,01.4.29.01.01.000071,NURUL JANNAH,DUSUN PAKELA DESA POLEWALI,Masjid Jami,Sulawesi Barat,Kabupaten Pasangkayu,Bambalamotu,
+365090,01.4.13.15.29.000072,BAITUL IHSAN,Perum Permata Harmoni RT 002 RW 014,Masjid Jami,Jawa Barat,Kabupaten Karawang,Purwasari,masjid-image/13/178/2509/01.4.13.15.29.000072/POTO DEPAN.jpeg
+365089,01.4.04.07.11.000030,MASJID DARUSSLAM BANGUN JADI,BANGUN JADI DUSUN III KOTA PARIT,Masjid Jami,Riau,Kabupaten Rokan Hilir,Simpang Kanan,masjid-image/4/82/978/01.4.04.07.11.000030/WhatsApp Image 2026-11-23 at 16.50.43.jpeg
+365088,01.6.13.23.06.000099,BAITUR ROHIIM,"JL. TURI 3, GG. MEKAR 5, RT. 03/10 KEL. KEMIRI MUKA KEC. BEJI DEPOK",Masjid di Tempat Publik ,Jawa Barat,Kota Depok,Beji,
+365087,01.4.02.23.06.000094,NURUL IMAN,Dusun II Aek Marbatu Kampung Pajak,Masjid Jami,Sumatera Utara,Kabupaten Labuhanbatu Utara,Na IX - X,
+365085,01.4.02.20.06.000074,AL WASILAH,"Portibi Julu, Huta Tonga",Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Portibi,
+365084,01.6.14.02.21.000171,MASJID KAMULYAN,Dukuh Sida mulya RT 01 RW 03 Desa Silado,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Banyumas,Sumbang,masjid-image/14/191/2681/01.6.14.02.21.000171/WhatsApp Image 2026-11-30 at 11.37.12.jpeg
+365081,01.4.29.01.01.000070,NURUL TAQWA,DUSUN SALUNGGALUKU DESA RANDOMAYANG,Masjid Jami,Sulawesi Barat,Kabupaten Pasangkayu,Bambalamotu,
+365080,01.4.16.26.06.000041,ASALAFIYEH AL-MUBEROQ,Dsn. Barat GunUng Ds. Geger Bangkalan,Masjid Jami,Jawa Timur,Kabupaten Bangkalan,Geger,masjid-image/16/255/3825/01.4.16.26.06.000041/WhatsApp Image 2026-11-30 at 11.10.50.jpeg
+365079,01.4.13.16.11.000044,NURUL HIDAYAH,Kp. Babakan RT 1 RW 4 Desa Labansari Cikarang Timur,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cikarang Timur,
+365078,01.4.16.03.10.000366,SIROTOL MUSTAKIM,RT. 02 RW.01 DUSUN GANDU KECAMATAN GANDUSARI KABUPATEN TRENGGALEK,Masjid Jami,Jawa Timur,Kabupaten Trenggalek,Gandusari,
+365076,01.6.16.07.08.000137,AL KHOLIL,JL.FLAMBOYAN RT.33 RW.10 DESA SUKOANYAR,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Malang,Wajak,
+365075,01.6.26.22.09.000264,KHALID BIN WALID,"GRIYA HARAPAN PAMPANG, JL INSPEKSI KANAL PAMPANG IV",Masjid di Tempat Publik ,Sulawesi Selatan,Kota Makassar,Panakkukang,masjid-image/26/405/5565/01.6.26.22.09.000264/KHALID BIN WALID.jpg
+365074,01.4.13.05.21.000131,BIRRULWALIDAENI,Kp Pasirluhur Desa Sukaresmi Kecamatan Sukaresmi Kabupaten Garut,Masjid Jami,Jawa Barat,Kabupaten Garut,Sukaresmi,masjid-image/13/168/2182/01.4.13.05.21.000131/WhatsApp Image 2026-11-30 at 10.28.38.jpeg
+365073,01.6.23.05.04.000183,ADZ-DZIKRO,Jl. Apt Pranoto Gg. Dahlia RT. 56,Masjid di Tempat Publik ,Kalimantan Timur,Kabupaten Kutai Timur,Sangatta Utara,masjid-image/64/6408/640804/01.7.64.08.04.000134/WhatsApp Image 2026-11-30 at 12.28.10.jpeg
+365072,01.4.16.09.05.000080,AL - MUJAHIDIN,Jl. KH. Ahmad Dahlan No. 1 Desa Paleran Kecamatan Umbulsari Kabupaten Jember,Masjid Jami,Jawa Timur,Kabupaten Jember,Umbulsari,
+365071,01.4.14.18.01.000111,MASJID BAITUL HUDA,DK CANGKRINGAN RT 05/05,Masjid Jami,Jawa Tengah,Kabupaten Pati,Sukolilo,masjid-image/14/207/2972/01.4.14.18.01.000111/WhatsApp Image 2026-11-30 at 10.22.43.jpeg
+365070,01.4.13.03.04.000241,AT-TAQWA,Perumahan Asri Lestari Residence RW 010,Masjid Jami,Jawa Barat,Kabupaten Cianjur,Cilaku,masjid-image/13/166/2102/01.4.13.03.04.000241/WhatsApp Image 2026-11-30 at 09.00.38 (1).jpeg
+365069,01.4.03.06.02.000118,Imam asy syafii,Komplek Perumahan Green Cilukih Jorong II Balai Ahad Kecamatan Lubuk Basung Kabupaten Agam Sumatera Barat,Masjid Jami,Sumatera Barat,Kabupaten Agam,Lubuk Basung,
+365068,01.4.16.26.15.000088,NURUL HIDAYAH,Dsn. Pangilen Ds. Karang Gayam Blega Bangkalan,Masjid Jami,Jawa Timur,Kabupaten Bangkalan,Blega,masjid-image/16/255/3834/01.4.16.26.15.000088/WhatsApp Image 2026-11-30 at 10.02.26.jpeg
+365067,01.6.26.22.09.000263,RABBANI,jalan pampang raya no. 14,Masjid di Tempat Publik ,Sulawesi Selatan,Kota Makassar,Panakkukang,masjid-image/26/405/5565/01.6.26.22.09.000263/RABBANI.jpg
+365066,01.4.08.08.09.000104,DARUL HUDA,RT.001 RW.004 DUSUN SRI BASUKI,Masjid Jami,Lampung,Kabupaten Way Kanan,Rebang Tangkas,masjid-image/8/129/1657/01.4.08.08.09.000104/DARUL HUDA.png
+365065,01.4.75.05.08.000001,AN-NABA,"Desa Otiola, Kec Ponelo Kepulauan",Masjid Jami,Gorontalo,Kabupaten Gorontalo Utara,Ponelo Kepulauan,masjid-image/28/424/7444/01.4.75.05.08.000001/WhatsApp Image 2026-11-30 at 09.46.44 (1).jpeg
+365064,01.4.14.10.25.000103,AL MUHAJIRIN,"GRUDO RT.003 RW.004, MOJAYAN",Masjid Jami,Jawa Tengah,Kabupaten Klaten,Klaten Tengah,masjid-image/14/199/2847/01.4.14.10.25.000103/WhatsApp Image 2026-11-30 at 09.27.03.jpeg
+365063,01.4.18.09.04.000064,WASIATURRAHMAN,"Jl. Dr. Soejono Lingkar Selatan, Perumahan Lingkar Permai, RT.05/RW 179 Lingkungan Sembalun, Kelurahan Tanjung Karang, Kode Pos 83115",Masjid Jami,Nusa Tenggara Barat,Kota Mataram,Sekarbela,
+365062,01.4.29.01.01.000069,MASJID NURUL YAKIN,LINKUNGAN SAWI KELURAHAN BAMBALAMOTU,Masjid Jami,Sulawesi Barat,Kabupaten Pasangkayu,Bambalamotu,
+365060,01.4.74.05.25.000006,AL-MUKMININ,"Desa Bekenggasu Indah, Kec. Andoolo Barat, Kab. Konawe Selatan",Masjid Jami,Sulawesi Tenggara,Kabupaten Konawe Selatan,Andoolo Barat,masjid-image/27/412/7438/01.4.74.05.25.000006/193124.jpg
+365059,01.4.13.22.11.000055,AL-BUSYRO ASSURYANIYAH,Jalan Gondang RT 003 RW 004 Cimuning 1755,Masjid Jami,Jawa Barat,Kota Bekasi,Mustikajaya,
+365058,01.4.74.05.25.000005,BABUS SALAM,"Desa Watumokala, Kec. Andoolo Barat, Kab. Konawe Selatan",Masjid Jami,Sulawesi Tenggara,Kabupaten Konawe Selatan,Andoolo Barat,masjid-image/27/412/7438/01.4.74.05.25.000005/193106.jpg
+365057,01.4.13.22.02.000096,Daarul Munawwar,"Jl. Caman II Utara No. 1  Rt.001 Rw. 016, Kelurahan Jakasampurna, Kecamatan Bekasi Barat",Masjid Jami,Jawa Barat,Kota Bekasi,Bekasi Barat,
+365055,01.4.13.01.37.000045,MASJID AL HUDA,komp;ek inkopad,Masjid Jami,Jawa Barat,Kabupaten Bogor,Tajurhalang,masjid-image/13/164/2048/01.4.13.01.37.000045/fhoto masjid al huda.jpeg
+365053,01.4.13.07.02.000128,HIDAYATULLAH,Dusun Jalatrang RT 028 RW 010,Masjid Jami,Jawa Barat,Kabupaten Ciamis,Cikoneng,
+365052,01.6.74.05.25.000004,AL-ABROR NW,"Desa Bima Maroa, Kec. Andoolo Barat, Kab. Konawe Selatan",Masjid di Tempat Publik ,Sulawesi Tenggara,Kabupaten Konawe Selatan,Andoolo Barat,masjid-image/74/7405/740525/01.7.74.05.25.000001/192497.jpg
+365051,01.4.74.05.25.000003,MASJID AL-MUHAJIRIN,"Desa Lapoa Indah, Kec. Andoolo Barat, Kab. Konawe Selatan",Masjid Jami,Sulawesi Tenggara,Kabupaten Konawe Selatan,Andoolo Barat,masjid-image/27/412/7438/01.4.74.05.25.000003/192446.jpg
+365048,01.6.14.32.03.000070,AT THOYIBAH,Jagalan RT 02 RW 05,Masjid di Tempat Publik ,Jawa Tengah,Kota Salatiga,Argomulyo,masjid-image/14/221/3184/01.6.14.32.03.000070/WhatsApp Image 2026-11-27 at 14.32.58 (1).jpeg
+365047,01.6.16.23.16.000083,AT TAUBAH (LP),"Jl. Veteran, No.01, RT.002/RW.006, Kantor Lapas Tuban.",Masjid di Tempat Publik ,Jawa Timur,Kabupaten Tuban,Tuban,
+365046,01.4.16.23.16.000082,BAITUL ATIQ (LDII),Kel. Sendangharjo Gg.II RT.002/RW.003 Tuban,Masjid Jami,Jawa Timur,Kabupaten Tuban,Tuban,
+365043,01.4.15.02.12.000269,NUR HIKMAH,Perum Pondok Permai Giwangan Kepuh Kulon RT. 08,Masjid Jami,Daerah Istimewa Yogyakarta,Kabupaten Bantul,Banguntapan,
+365042,01.6.13.11.15.000285,AT-TAQWA,Dsn. Cibungur Rt 02 RW 06 Desa Jatimukti,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000285/WhatsApp Image 2026-11-27 at 16.09.05.jpeg
+365041,01.4.14.02.01.000118,AT TAQWA,Desa Dermaji RT 04 RW 03,Masjid Jami,Jawa Tengah,Kabupaten Banyumas,Lumbir,
+365040,01.6.03.01.05.000092,AL HASAN,Kp. Salido Kecil Nagari Salido Sari Bulan Kec. IV Jurai Kab. Pesisir Selatan,Masjid di Tempat Publik ,Sumatera Barat,Kabupaten Pesisir Selatan,Iv Jurai,masjid-image/3/57/705/01.6.03.01.05.000092/Foto Masjid Al Hasan.jpeg
+365039,01.4.13.20.06.000051,AL-HASAN,JL. GUNUNG BATU NO. 53 RT 02 RW 09 KELURAHAN SUKARAJA KECAMATAN CICENDO KOTA BANDUNG,Masjid Jami,Jawa Barat,Kota Bandung,Cicendo,
+365038,01.4.16.01.10.000429,NURUL YAQIN (GANDA),Dsn. Bedog RT 02 RW 07 Ds. Kalikuning,Masjid Jami,Jawa Timur,Kabupaten Pacitan,Tulakan,masjid-image/16/230/3297/01.4.16.01.10.000429/350109090702J (NURUL YAQIN) (1).jpg
+365037,01.4.13.05.20.000424,AL WALADUL HUDA,kp. Ciroyom RT 003 RW 001,Masjid Jami,Jawa Barat,Kabupaten Garut,Cisurupan,
+365036,01.4.16.01.10.000428,DARUSSALAM (GANDA),Dsn. Bedog RT 02 RW 05 Ds. Kalikuning,Masjid Jami,Jawa Timur,Kabupaten Pacitan,Tulakan,masjid-image/16/230/3297/01.4.16.01.10.000428/WhatsApp Image 2026-11-24 at 15.44.20.jpeg
+365035,01.6.14.11.01.000160,NURUL JANNAH,"DK NGRECO RT 02 RW 03 DESA NGRECO, KECAMATAN WERU, KABUPATEN SUKOHARJO",Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Sukoharjo,Weru,
+365033,01.4.13.02.22.000179,RIYADUL MUTAQIN,KP. TEGAL CARINGIN RT 003 RW 010,Masjid Jami,Jawa Barat,Kabupaten Sukabumi,Ciemas,masjid-image/13/165/2073/01.4.13.02.22.000179/WhatsApp Image 2026-11-27 at 10.10.45.jpeg
+365031,01.4.02.08.30.000113,AT TAQWA,KAMPUNG TEMPEL NAGORI DUSUN ULU,Masjid Jami,Sumatera Utara,Kabupaten Simalungun,Ujung Padang,
+365030,01.4.16.23.11.000098,AL-JABBAR,Dusun Lambangan RT.02 RW.04 Desa Bangunrejo,Masjid Jami,Jawa Timur,Kabupaten Tuban,Soko,masjid-image/35/3523/352311/01.5.35.23.11.000098/WhatsApp Image 2026-11-27 at 09.12.17.jpeg
+365029,01.4.13.01.07.000231,Al Mujahidin,Perum Villa Surya Jaya Blok AA6 RT.06 RW.09 Kp. Karet Situsari Kab. Bogor,Masjid Jami,Jawa Barat,Kabupaten Bogor,Cileungsi,
+365028,01.4.01.04.05.000019,Baitil Magfirah,Kp. Kuala I Kec. Bintang Kab. Aceh Tengah,Masjid Jami,Aceh,Kabupaten Aceh Tengah,Bintang,
+365027,01.4.33.02.03.000001,MIFTAHUL JANNAH,kampung Gusi RT 02/RW 000 Distrik Teluk Arguni Atas Kabupaten Kaimana Papua Barat,Masjid Jami,Papua Barat,Kabupaten Kaimana,Teluk Arguni Atas,masjid-image/33/503/6841/01.4.33.02.03.000001/masjid miftahul jannah gambar 1.jpeg
+365023,01.4.14.11.11.000170,MASJID IJABAH,Kerten RT 01 RW 06 Trangsan Gatak Sukoharjo,Masjid Jami,Jawa Tengah,Kabupaten Sukoharjo,Gatak,masjid-image/14/200/2859/01.4.14.11.11.000170/WhatsApp Image 2026-11-27 at 05.12.46.jpeg
+365020,01.6.14.18.01.000110,BAITUL MUTTAQIN,DK KUWAWUR,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Pati,Sukolilo,masjid-image/14/207/2972/01.6.14.18.01.000110/WhatsApp Image 2026-11-26 at 15.43.07.jpeg
+365019,01.4.13.04.12.000292,NURUL IMAN,Kp. Cibintinu RT 003  RW 016,Masjid Jami,Jawa Barat,Kabupaten Bandung,Arjasari,
+365018,01.4.13.15.11.000048,AL-INSANI,Perum lokasi Dusun Sekong RT 001 RW 005 Desa Cemarajaya Kecamatan Cibuaya Kabupaten Karawang Jawa Barat,Masjid Jami,Jawa Barat,Kabupaten Karawang,Cibuaya,masjid-image/13/178/2491//WhatsApp Image 2026-12-07 at 13.49.12.jpeg
+365017,01.6.13.11.15.000284,AL-IKHLAS,Dsn. Ciawi RW 06 Desa Cikeruh,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000284/WhatsApp Image 2026-11-26 at 15.04.46.jpeg
+365016,01.4.04.10.09.000018,AL-MUJAHIDIN,Jl. A.Rahman RT.007/RW.004,Masjid Jami,Riau,Kabupaten Kepulauan Meranti,Rangsang Pesisir,masjid-image/4/85/7051/01.4.04.10.09.000018/WhatsApp Image 2026-11-26 at 14.13.50.jpeg
+365015,01.4.14.22.04.000160,DARUL MUKMININ,DSN.JAGIR RT.48/08 KEDUNGRINGIN,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.4.14.22.04.000160/WhatsApp Image 2026-11-26 at 14.18.17.jpeg
+365014,01.4.22.08.08.000013,AL MUBARAK,Perumahan Wanda Mubarak Permai RT.05,Masjid Jami,Kalimantan Selatan,Kabupaten Hulu Sungai Utara,Haur Gading,masjid-image/22/343/4830/01.4.22.08.08.000013/WhatsApp Image 2026-11-25 at 08.59.53.jpeg
+365013,01.6.18.08.03.000127,NURUL MUTTAQIN,Dusun Gumantar Desa Gumantar Kecamatan kayanagan Kabupaten Lombok Utara,Masjid di Tempat Publik ,Nusa Tenggara Barat,Kabupaten Lombok Utara,Kayangan,
+365012,01.4.14.22.04.000159,AL MUBAROK,DSN.KRISIK RT.41/07 KEDUNGRINGIN,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.4.14.22.04.000159/WhatsApp Image 2026-11-26 at 13.43.22.jpeg
+365011,01.6.16.29.25.000082,AN-NUR,Dusun Sepangkor Barat RT 003 RW 002 Desa Sabuntan Kec. Sapeken kab. Sumenep,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Sumenep,Sapeken,masjid-image/16/258/3889/01.6.16.29.25.000082/WhatsApp Image 2026-11-26 at 09.08.56.jpeg
+365010,01.4.23.01.03.000067,NURUL IMAN,Jalan Kopral Amat RT. 03 Desa Bekoso,Masjid Jami,Kalimantan Timur,Kabupaten Paser,Paser Belengkong,masjid-image/23/349/4875/01.4.23.01.03.000067/foto Masjid Nurul.Iman Bekoso.pdf
+365009,01.6.26.20.05.000067,MASJID RAYA AL-MUTTAQIN,Dusun Harapan Makmur Desa. Maliwowo Kec. Angkona,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Luwu Timur,Angkona,masjid-image/26/403/5529/01.6.26.20.05.000067/WhatsApp Image 2026-11-26 at 13.59.45.jpeg
+365008,01.4.14.22.04.000158,BAITUL KHOLWAT,DUSUN LESTRI DESA KEDUNGRINGIN,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.4.14.22.04.000158/WhatsApp Image 2026-11-26 at 12.54.25.jpeg
+365007,01.4.14.22.04.000157,AT-TAQWA,DUSUN BORO MIRI DESA KEDUNGRINGIN,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.4.14.22.04.000157/WhatsApp Image 2026-11-26 at 12.33.09.jpeg
+365006,01.4.13.15.27.000060,SULAM MUNAJAT AL IKHLAS,Kp Cibuntu Rt 009 Rw 004 Desa Wanakerta Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,masjid-image/32/3215/321527/01.5.32.15.27.000059/POTO MASJID SULAM MUNAJAT AL IKHLAS CIBUNTU DESA WANAKERTA.png
+365004,01.4.13.23.03.000070,BAITUSSALAM,"KOMP. PESONA CINANGKA ASRI, RT. 08/08 KEL. CINANGKA KEC, SAWANGAN KOTA DEPOK",Masjid Jami,Jawa Barat,Kota Depok,Sawangan,
+365003,01.4.13.10.17.000056,ISTIQOMAH,JL. BINARAGA NO.28 BLOK AHAD DESA BONGAS WETAN KECAMATAN SUMBERJAYA KABUPATEN MAJALENGKA 45455,Masjid Jami,Jawa Barat,Kabupaten Majalengka,Sumberjaya,
+365002,01.4.13.04.11.000312,ATTASLIM,KP.CITIIS RT.05/10,Masjid Jami,Jawa Barat,Kabupaten Bandung,Pangalengan,masjid-image/13/167/2141/01.4.13.04.11.000312/b3c9a766-2fc4-48fa-b531-14c492792829.jpg
+365001,01.4.23.01.03.000066,NURUL IMAN,Jalan Wisata RT. 002 Desa Lempesu,Masjid Jami,Kalimantan Timur,Kabupaten Paser,Paser Belengkong,masjid-image/23/349/4875/01.4.23.01.03.000066/WhatsApp Image 2026-11-24 at 10.27.01.jpeg
+365000,01.4.13.23.10.000131,IBNU KATSIR,"JALAN RAYA PEKAPURAN NO. 100.A, KEL. SUKATANI, KEC. TAPOS KOTA DEPOK",Masjid Jami,Jawa Barat,Kota Depok,Tapos,
+364998,01.6.20.01.01.000107,AT-TAUBAH,Jalan Pembangunan KM 6 Desa Lubuk Dagang,Masjid di Tempat Publik ,Kalimantan Barat,Kabupaten Sambas,Sambas,
+364997,01.6.13.11.14.000156,AL-BAROKAH,Pasirwaru 01 RW 07 Desa Sindangpakuon Kec. Cimanggung Kab. Sumedang,Masjid Jami,Jawa Barat,Kabupaten Sumedang,Cimanggung,masjid-image/13/174/2390/01.6.13.11.14.000156/1257.jpg
+364996,01.4.14.11.06.000206,ABDURRAHMAN,Gabahan RT 04 RW 12 Jombor Bendosari Sukoharjo,Masjid Jami,Jawa Tengah,Kabupaten Sukoharjo,Bendosari,masjid-image/14/200/2854/01.4.14.11.06.000206/Masjid 1.jpeg
+364995,01.4.13.23.03.000069,ILHAMI SAWANGAN,"JL. RAIHAN RAYA, KOMPLEK VILA RIZKI ILHAMI 2, KEL. PENGASINAN, KEC. SAWANGAN, KOTA DEPOK",Masjid Jami,Jawa Barat,Kota Depok,Sawangan,
+364994,01.6.20.14.05.000038,AN NUR,JL. SAGATANI SINGKAWANG SELATAN,Masjid di Tempat Publik ,Kalimantan Barat,Kota Singkawang,Singkawang Selatan,
+364993,01.4.13.01.36.000088,DARUSSALAM,"Kp. Kebon Kopi Rt 002 Rw 001, Desa Sirnarasa",Masjid Jami,Jawa Barat,Kabupaten Bogor,Tanjungsari,masjid-image/13/164/2047/01.4.13.01.36.000088/1000277081.jpg
+364992,01.4.14.22.04.000156,BAITUTTAQWA,DSN.KRAJAN RT.09/02 KEDUNGRINGIN,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.4.14.22.04.000156/WhatsApp Image 2026-11-26 at 08.24.50.jpeg
+364991,01.3.16.26.15.000087,DARUL MUTTAQIN,Jl. KH. Hasyim Asyari 01-05 Karanggayam Blega Bangkalan,Masjid Besar,Jawa Timur,Kabupaten Bangkalan,Blega,
+364990,01.4.26.05.04.000075,NUR GUNCIRANG DAENG GASSING,POLONGBANGKENG UTARA,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Polongbangkeng Utara,
+364989,01.4.13.15.27.000059,DARUL JANAH,Dusun Dawolong Rt 009 Rw 004 Desa Karangmulya Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,masjid-image/32/3215/321527/01.5.32.15.27.000058/POTO MASJID DARUL JANAH DAWOLONG DESA KARANGMULYA.png
+364988,01.4.26.05.08.000043,BABUSSALAM,PATANI,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Sanrobone,
+364987,01.6.26.22.09.000262,NUR INSAN KAMIL,"Jl. Masale IV RW-3, Kel. Tamamaung, Kec. Panakkukang, Kota Makassar",Masjid di Tempat Publik ,Sulawesi Selatan,Kota Makassar,Panakkukang,masjid-image/73/7371/737109/01.7.73.71.09.000216/Masjid Insan Kamil Jl.Pettarani 3.jpg
+364986,01.6.14.22.04.000155,AMINAH,DUSUN KRAJAN DESA PLUMBON,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.6.14.22.04.000155/Masjid aminah krajan.jpeg
+364985,01.4.04.11.10.000169,AT-THAHIRIYAH,JL. INDRAPURI NO. 18,Masjid Jami,Riau,Kota Pekanbaru,Tenayan Raya,masjid-image/4/86/1021/01.4.04.11.10.000169/20261126_084227.jpg
+364984,01.4.08.15.02.000026,AL MUHAJIRIN,Dusun Kerbang Tinggi Pekon Bangun Negara Kecamatan Pesisir Selatan,Masjid Jami,Lampung,Kabupaten Pesisir Barat,Pesisir Selatan,masjid-image/8/517/7144/01.4.08.15.02.000026/mASJID aLmUHAJIRIN_kEBANG tINGGI.jpg
+364983,01.4.23.01.03.000065,Nurul iman,Jalan Wisata RT.003 Desa Lempesu Kec. Paser Belengkong,Masjid Jami,Kalimantan Timur,Kabupaten Paser,Paser Belengkong,
+364982,01.4.26.05.09.000062,NURUL BILAL,KALUKUANG,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Galesong,
+364981,01.4.26.05.06.000067,DUSUN KALONGKONG,KALONGKONG,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Galesong Utara,
+364980,01.4.13.15.27.000058,AL IKHLAS,Dusun Pasircabe Rt 012 Rw 005 Desa karangmulya Kec Telukjambe Barat,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,masjid-image/32/3215/321527/01.5.32.15.27.000057/POTO MASJID JAMI AL IKHLAS PASIRCABE DESA KARANGMULYA.png
+364979,01.4.26.05.02.000051,AL-IRSYAD AL-ISLAMIYAH,BODDIA PUNTONDO DESA LAIKANG,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Mangarabombang,
+364978,01.4.26.05.09.000061,AR-RUM,PARANGMATA,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Galesong,
+364976,01.4.16.29.07.000149,NURUS SYAFA'AH,Jl. KH. Munir Dusun Laok Songai RT 004 RW 004 Desa Banaresep Barat Kec. Lenteng Kab. Sumenep,Masjid Jami,Jawa Timur,Kabupaten Sumenep,Lenteng,
+364975,01.4.18.01.05.000065,SULLAMUL MUNAJAT,Dusun Rerot Desa Bagik Polak,Masjid Jami,Nusa Tenggara Barat,Kabupaten Lombok Barat,Labuapi,
+364974,01.4.26.05.05.000029,AL-IKHLAS,KASSI UTARA,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Galesong Selatan,
+364973,01.4.26.05.03.000073,AL-MU'IZZ,MONCONGKOMBA,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Polongbangkeng Selatan,
+364972,01.4.26.05.09.000060,AL-FATIH,KALENNA BONTONGAPE,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Galesong,
+364971,01.4.26.05.04.000074,PESANTREN DARUL ARQAM MUHAMMADIYAH TAKALAR,LASSANG,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Polongbangkeng Utara,
+364970,01.4.26.05.04.000073,SEKOLAH RAKYAT,BONTOSUNGGU,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Polongbangkeng Utara,
+364969,01.4.26.05.07.000074,HJ. NURAINI ASMAN,Mattoanging,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Pattallassang,
+364968,01.4.26.20.01.000039,AT- TAQWA,Jl. Trans Sulawesi Dsn. Balai Kembang I Ds. Balai Kembang Kec. Mangkutana,Masjid Jami,Sulawesi Selatan,Kabupaten Luwu Timur,Mangkutana,
+364967,01.6.26.22.09.000261,AL-SYAMNAH,"Jl. Sukamaju 5 No.5, RW-6 Kel. Tamamaung, Kecamatan Panakkukang, Kota Makassar",Masjid di Tempat Publik ,Sulawesi Selatan,Kota Makassar,Panakkukang,masjid-image/26/405/5565/01.6.26.22.09.000261/Masjid Al-Syamnah Jl. Sukamaju 5.jpg
+364966,01.6.26.22.09.000260,AT-TAQWA,"Jl. Abdullah Daeng Sirua No. 157 B, Kelurahan Tamamaung, Kecamatan Panakkukang Kota Makassar",Masjid di Tempat Publik ,Sulawesi Selatan,Kota Makassar,Panakkukang,
+364964,01.4.12.07.03.000065,AT-TAQWA,Perumahan Kiara Rahayu Blok D3 RT/RW 003/005 Kelurahan Kiara Kecamatan Walantaka Kota Serang 42183,Masjid Jami,Banten,Kota Serang,Walantaka,
+364963,01.4.26.22.09.000259,ISTIQAMAH,"Jl. Gotong Royong No. 19 RW-1, RT-2 Kel. Tamamaung",Masjid di Tempat Publik ,Sulawesi Selatan,Kota Makassar,Panakkukang,masjid-image/73/7371/737109/01.5.73.71.09.000237/DSC08950.JPG
+364962,01.6.14.11.03.000191,FANI'MAH,KEMASAN RT 02/06,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Sukoharjo,Tawangsari,
+364961,01.4.26.09.14.000077,LATIFAH,Relife Greenvil Cluster Fiiziya Kelurahan Taroada Kec. Turikale,Masjid Jami,Sulawesi Selatan,Kabupaten Maros,Turikale,
+364960,01.4.13.16.11.000043,NURUL QOLBI,"Kp. Citarik RT 002 RW 006 Desa Jatibaru, Kec. Cikarang Timur, Kab. Bekasi 17530",Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cikarang Timur,masjid-image/13/179/2521/01.4.13.16.11.000043/WhatsApp Image 2026-11-22 at 11.23.27.jpeg
+364959,01.4.14.22.02.000133,AL-IRSYAD,"Dsn Karanglo, RT 15, RW 02 Ds Barukan",Masjid Jami,Jawa Tengah,Kabupaten Semarang,Tengaran,
+364958,01.4.18.01.06.000117,ASASUL IMAN,"JL. RINJANI, RT/RW 002/00, DUSUN LEDANG, DESA MIDANG",Masjid Jami,Nusa Tenggara Barat,Kabupaten Lombok Barat,Gunungsari,masjid-image/18/277/4012/01.4.18.01.06.000117/WhatsApp Image 2026-11-25 at 14.52.05 (1).jpeg
+364957,01.4.13.16.09.000116,NURUL IMAN,Kp.Tegal Gede RT 002/006 Desa Mekar mukti KecCikarang Utara Kab.Bekasi,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cikarang Utara,masjid-image/13/179/2519/01.4.13.16.09.000116/WhatsApp Image 2026-11-25 at 12.18.45.jpeg
+364956,01.4.14.22.02.000132,AL-HUDA,Dusun Kaligintung RT 10 RW 02,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Tengaran,
+364955,01.6.13.19.04.000092,AN-NUR,"Jl. Koleberes, Kp. Salaeurih RT 04/07 Kel. Dayeuhluhur",Masjid di Tempat Publik ,Jawa Barat,Kota Sukabumi,Warudoyong,masjid-image/13/182/2558/01.6.13.19.04.000092/WhatsApp Image 2026-11-25 at 12.43.43.jpeg
+364954,01.4.13.16.20.000047,ATTAQWA,KP. Paparean Pasir RT10/006 Ds. Pasir Tanjung,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cikarang Pusat,
+364953,01.4.13.16.11.000042,AL-ISHLAH,"Jl. Rusa 2, RT 004/010, Kel. Sertajaya, Kec. Cikarang Timur, Kab. Bekasi, Prov. Jawa Barat",Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cikarang Timur,
+364952,01.4.13.01.30.000103,al mubarok,Kp. Jadipa Rt. 003/006,Masjid Jami,Jawa Barat,Kabupaten Bogor,Dramaga,
+364951,01.4.12.02.17.000072,AL MAJMU,Kp. Kayu Dampit Rt. 10/03 Desa Cigoong Utara Kecamatan Cikulur,Masjid Jami,Banten,Kabupaten Lebak,Cikulur,
+364950,01.4.14.13.15.000294,AR-RIYADL,"Sidomulyo RT 02 RW 06 Pendem, Mojogedang, Karanganyar 57752, Jawa Tengah",Masjid Jami,Jawa Tengah,Kabupaten Karanganyar,Mojogedang,masjid-image/14/202/2900/01.4.14.13.15.000294/WhatsApp Image 2026-11-25 at 12.06.51.jpeg
+364949,01.4.13.01.30.000102,miftahul jannah,Babakan Raya RT/RW 003/007,Masjid Jami,Jawa Barat,Kabupaten Bogor,Dramaga,
+364948,01.4.16.22.23.000043,NURUSSALAM,"Jl. Letnan Sucipto, RT 003 RW 001",Masjid Jami,Jawa Timur,Kabupaten Bojonegoro,Trucuk,masjid-image/16/251/3750/01.4.16.22.23.000043/tampak depan.jpg
+364947,01.4.14.11.12.000239,AZZAITUN,"Jl. Tanuragan 2 No.10, Nilasari, Gonilan, Kec. Kartasura, Kabupaten Sukoharjo, Jawa Tengah 57169",Masjid Jami,Jawa Tengah,Kabupaten Sukoharjo,Kartasura,
+364946,01.4.16.14.10.000073,AT TAQWA,Dusun Gragal  RT.004 RW.004 Desa Gambiran,Masjid Jami,Jawa Timur,Kabupaten Pasuruan,Prigen,masjid-image/16/243/3584/01.4.16.14.10.000073/WhatsApp Image 2026-11-23 at 12.50.03.jpeg
+364945,01.4.16.14.01.000079,AL-QOLAM,Jl. Barongan Indah Dusun Popohan RT/RW: 03/01,Masjid Jami,Jawa Timur,Kabupaten Pasuruan,Purwodadi,masjid-image/16/243/3575//4 masjid al qolam pwr dadi.jpeg
+364944,01.4.28.05.04.000048,TAMAN SURGA HAERUDIN,"Transmigrasi Desa Motihelumo, Kec. Sumalata Timur, Kab. Gorontalo Utara",Masjid Jami,Gorontalo,Kabupaten Gorontalo Utara,Sumalata,masjid-image/28/424/5846/01.4.28.05.04.000048/WhatsApp Image 2026-11-25 at 11.17.48.jpeg
+364942,01.6.23.04.12.000034,AL -MUTTAQIN,Jl. Poros Kampung Bukit Harapan RT 01,Masjid di Tempat Publik ,Kalimantan Timur,Kabupaten Kutai Barat,Bongan,
+364941,01.4.26.05.02.000050,MASJID AN NABAWI,Dusun Tamaona Desa Lengkese Kec. Mangarabombang Kab. Takalar,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Mangarabombang,
+364940,01.4.14.25.10.000036,MIFTAKHUL JANNAH,Dk. Gunungsari RT 004 RW 01 Ds. Posong,Masjid Jami,Jawa Tengah,Kabupaten Batang,Tulis,masjid-image/14/214/3100/01.4.14.25.10.000036/36. Masjid Miftahul Jannah Dk Gunungsari Ds Posong.jpeg
+364939,01.4.20.01.02.000096,AT-TAQWA,Dusun Sekura Utara Desa Sekura,Masjid Jami,Kalimantan Barat,Kabupaten Sambas,Teluk Keramat,masjid-image/20/308/4417/01.4.20.01.02.000096/Screenshot 2026-11-25 085456.png
+364938,01.4.18.06.04.000005,AL AKBAR,Jl. Lintas Tente Karumbu Desa Ngali Kec. Belo Kab. Bima,Masjid Jami,Nusa Tenggara Barat,Kabupaten Bima,Belo,masjid-image/18/282/4084/01.4.18.06.04.000005/Foto Masjid Al Akbar Ngali.jpeg
+364933,01.4.82.01.09.000002,AL IJTIHAD,Desa Akelamo,Masjid Jami,Maluku Utara,Kabupaten Halmahera Barat,Sahu Timur,
+364931,01.6.08.13.13.000165,AR RIDHO,PERUM GRIYA PINANG HIJAU RT 07 LK II KELURAHAN PINANG JAYA,Masjid di Tempat Publik ,Lampung,Kota Bandar Lampung,Kemiling,
+364930,01.4.13.16.12.000049,AL-BAHAR,Kp. Kedung Gede Rt/Rw.006/003 Desa Kedungwaringin Kec. Kedungwaringin Kab. Bekasi,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Kedung Waringin,masjid-image/13/179/2522/01.4.13.16.12.000049/WhatsApp Image 2026-11-24 at 15.06.40 (1).jpeg
+364929,01.4.16.05.15.000095,BAITUL HAMID,DSN SUKORENO DS SUKOSEWU KEC. GANDUSARI BLITAR,Masjid Jami,Jawa Timur,Kabupaten Blitar,Gandusari,
+364928,01.6.13.11.15.000283,NURUS SA'ADAH,Dsn. Cinenggang RT 01 RW 04 Desa Cileles,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000283/WhatsApp Image 2026-11-24 at 15.01.00.jpeg
+364927,01.4.02.07.02.000153,AR-RAHMAN,Jalan Sei Blumai Dusun I,Masjid Jami,Sumatera Utara,Kabupaten Deli Serdang,Tanjung Morawa,
+364926,01.4.02.20.04.000182,MASJID STM GUNUNG TUA,PASAR GUNUNG TUA LK 5,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364925,01.6.08.13.13.000164,AL IKRAM,JALAN ELANG RT 02 LK I PINANG JAYA,Masjid di Tempat Publik ,Lampung,Kota Bandar Lampung,Kemiling,
+364924,01.4.14.25.12.000033,FATHIMAH AHMAD AL-HAMADI,Perumahan Prima Garden Candi RT 003 RW 002 Dukuh Candi Timur Desa Candiareng,Masjid Jami,Jawa Tengah,Kabupaten Batang,Warungasem,masjid-image/33/3325/332512/01.5.33.25.12.000034/WhatsApp Image 2026-11-25 at 07.52.14.jpeg
+364923,01.4.02.08.11.000056,WARDAH,Huta Sinar Mulia Nagori Bah kisat,Masjid Jami,Sumatera Utara,Kabupaten Simalungun,Tanah Jawa,masjid-image/2/31/417/01.4.02.08.11.000056/WhatsApp Image 2026-11-24 at 14.40.32.jpeg
+364922,01.4.02.20.04.000181,AL-IMAN,DESA HAJORAN PARSORMINAN,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364921,01.4.02.20.04.000180,AL-IHSAN,PASAR GUNUNG TUA LK VII,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364920,01.6.08.13.13.000163,MUHAMMAD YUSUF DARUL 'AMAL,JALAN M. ALI 2 RT 03 PONPE DARUL A'MAL LK II KDAUNG,Masjid di Tempat Publik ,Lampung,Kota Bandar Lampung,Kemiling,masjid-image/8/134/1705/01.6.08.13.13.000163/WhatsApp Image 2026-11-24 at 14.20.07.jpeg
+364919,01.4.02.20.04.000179,AL-HUDA,DESA BATU TAMBUN LK III,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364918,01.6.16.03.10.000365,SHIROTOL MUSTAQIM,RT 02 RW 01,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Trenggalek,Gandusari,
+364916,01.4.14.26.02.000063,BAITUL MUTTAQIN,Desa Tanggeran RT 001 RW 001 Kecamatan Paninggaran Kabupaten Pekalongan Jawa Tengah,Masjid Jami,Jawa Tengah,Kabupaten Pekalongan,Paninggaran,
+364915,01.6.26.22.10.000241,AL-IKHLAS,Jl. Tata II Perumahan Citra Mas Blok B-74,Masjid di Tempat Publik ,Sulawesi Selatan,Kota Makassar,Tamalate,masjid-image/26/405/5566/01.6.26.22.10.000241/WhatsApp Image 2026-11-24 at 15.07.55.jpeg
+364914,01.4.28.03.13.000021,AL-MUTTAQIN,Jl.Objek Wisata Pemandian Desa Lombongo Kec.Suwawa Tengah,Masjid Jami,Gorontalo,Kabupaten Bone Bolango,Suwawa Tengah,
+364913,01.4.12.02.15.000039,AT - TAQWA,Kp. Jombang Rt. 11 Rw. 4 Ds. Cempaka,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000039/MASJID AT-TAQWA.jpeg
+364912,01.4.12.02.15.000038,AL - RAFA,"Kp. Cemplang Rt. 06 Rw, 02 Ds. Cempaka",Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000038/MASJID AR-RAFA.jpeg
+364911,01.4.26.10.01.000034,AT-TAQWA,"Pulau Sapuka, Kelurahan Sapuka, Kecamatan Liukang Tangaya Pangkep",Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Pangkajene dan Kepulauan,Liukang Tangaya,masjid-image/26/393/5397/01.4.26.10.01.000034/img077.jpg
+364910,01.4.12.02.15.000037,AN -NAWAWI,Kp. Pasirbedil Rt. 03 Rw. 01 Ds. Cempaka,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000037/MASJID AN-NAWAWI.jpeg
+364908,01.4.02.20.04.000178,AL-WISHOL,DESA BATU TAMBUN LK6,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364907,01.4.12.02.15.000036,AL - IKHLAS,Kp. Pasirdegung Rt. 02 Rw. 001 Ds. Baros,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000036/MASJID PASIR DEGUNG.jpeg
+364906,01.4.02.20.04.000177,AL-FALAH,DESA AEK SUHAT,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364904,01.4.13.15.01.000085,AL BARKAH,Santiong selatan RT 002 RW 020 Kelurahan Nagasari Kecamatan Karawang Barat Kabupaten Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Karawang Barat,masjid-image/13/178/2481/01.4.13.15.01.000085/WhatsApp Image 2026-11-16 at 14.57.03.jpeg
+364903,01.4.02.20.04.000175,AL-MUKHLISIN,DESA SUNGAI DURIAN,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364901,01.4.02.20.04.000173,AL-MUALLIF,DESA SABABANGUNAN,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364900,01.4.33.02.01.000009,NUR ROB,"JL, Utarum Air Tiba,,",Masjid Jami,Papua Barat,Kabupaten Kaimana,Kaimana,masjid-image/92/9208/920801/01.5.92.08.01.000009/WhatsApp Image 2026-11-24 at 11.18.23.jpeg
+364899,01.4.14.25.10.000035,AL-MADINA,Dk. Cepoko RT 022 RW 001 Ds. Simbangdesa,Masjid Jami,Jawa Tengah,Kabupaten Batang,Tulis,masjid-image/14/214/3100/01.4.14.25.10.000035/35. Masjid Al-Madina Dk. Cempoko RT 02 RW 01 Desa Simbangdesa.jpeg
+364898,01.4.02.20.04.000172,BABUN NUR,DESA PURBA SINOMBA,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364897,01.4.02.20.04.000171,AL-MUKHLISIN PARANGINAN,DESA GUNUNG TUA BARU,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364896,01.4.02.20.04.000170,BABUSSALAM,PASAR GUNUNG TUA LK 5,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364895,01.4.14.25.10.000034,AL-MUBAROK,Dk. Simbangdesa RT 14 RW 04 Ds Simbangdesa,Masjid Jami,Jawa Tengah,Kabupaten Batang,Tulis,masjid-image/14/214/3100/01.4.14.25.10.000034/WhatsApp Image 2026-11-24 at 09.57.38.jpeg
+364894,01.1.02.20.04.000169,MASJID RAYA GUNUNG TUA,PASAR GUNUNG TUA LK 1,Masjid Raya,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364893,01.4.02.20.04.000168,NURUL IKHLAS,DESA GUNUNG TUA JAE,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364892,01.4.14.25.10.000033,ALWI AL-HIDAYAH,Desa Simbangjati RT.05 / RW. 01 Kec. Tulis Kab. Batang Provinsi Jawa Tengah,Masjid Jami,Jawa Tengah,Kabupaten Batang,Tulis,masjid-image/14/214/3100/01.4.14.25.10.000033/35. Masjid Jami' Alwi Al Hidayah Ds. Simbangjati.jpeg
+364891,01.4.14.28.04.000077,BAITURROHMAN,dusun kaligandu RT 2 RW 4 kaliwungu,Masjid Jami,Jawa Tengah,Kabupaten Tegal,Balapulang,masjid-image/14/217/3142/01.4.14.28.04.000077/Masjid Baiturohman Kaliwungu.jpeg
+364889,01.6.08.13.14.000051,NASRULLAH,JL.Sultan Agung Gg.Citra Bunga RT.04 LK.I Kel.Sepang Jaya Kec.Labuhan Ratu Kota Bandarlampung,Masjid di Tempat Publik ,Lampung,Kota Bandar Lampung,Labuhan Ratu,
+364888,01.4.28.03.13.000020,AL-FATIH,Desa Duano Kec.Suwawa Tengah,Masjid Jami,Gorontalo,Kabupaten Bone Bolango,Suwawa Tengah,
+364887,01.4.14.22.04.000154,JAMI'ATUL MUSLIMIN,DSN.MEJING RT.16/06 DESA SUKOREJO,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.4.14.22.04.000154/masjid Jami'atul Muslimin mejing Sukorejo.jpeg
+364886,01.4.14.16.13.000106,BAITUL MUKHLISIN,DUKUH. BRINGIN  DESA. TAWANGREJO RT. 01 RW. 07 KEC. KUNDURAN,Masjid Jami,Jawa Tengah,Kabupaten Blora,Kunduran,
+364885,01.4.14.22.04.000153,NURUL IMAN,Dsn.Kirang Rt.15/05 Sukorejo,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.4.14.22.04.000153/WhatsApp Image 2026-11-24 at 10.15.30.jpeg
+364883,01.4.28.03.13.000019,AL-SAKIR,Desa Lomp[otoo Kec.Suwawa Tengah,Masjid Jami,Gorontalo,Kabupaten Bone Bolango,Suwawa Tengah,
+364880,01.4.13.14.12.000069,jamie alfadilah,Kp.Parung Dadap Rt.01 Rw.01,Masjid Jami,Jawa Barat,Kabupaten Purwakarta,Babakancikao,
+364879,01.0.26.22.04.000049,MASJID NURUTTARBIYAH,jl. gunung batu putih,Masjid Negara,Sulawesi Selatan,Kota Makassar,Ujung Pandang,masjid-image/26/405/5560/01.0.26.22.04.000049/WhatsApp Image 2026-11-24 at 10.58.57.jpeg
+364878,01.4.25.09.07.000017,AL-MANSYURAH,MALEI TOJO DUSUN 1 LORONG MASAMBA,Masjid Jami,Sulawesi Tengah,Kabupaten Tojo Una Una,Tojo Barat,masjid-image/25/381/5258/01.4.25.09.07.000017/WhatsApp Image 2026-11-24 at 10.52.44.jpeg
+364877,01.4.14.22.04.000152,AL IKHLAS,Dsn.Kalitulang Desa Sukorejo,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.4.14.22.04.000152/WhatsApp Image 2026-11-24 at 09.24.41.jpeg
+364875,01.4.16.17.08.000108,AL MUBAROKAH,Dusun Pengkol RT. 008 RW. 002 Desa Ceweng Kecamatan Diwek Kabupaten Jombang,Masjid Jami,Jawa Timur,Kabupaten Jombang,Diwek,
+364873,01.6.13.25.08.000261,BAITURROHMAN,Gunung Kondang Rt. 05 Rw. 07,Masjid di Tempat Publik ,Jawa Barat,Kota Tasikmalaya,Mangkubumi,masjid-image/13/188/2630/01.6.13.25.08.000261/Masjid Baiturrohman.jpeg
+364872,01.4.26.22.04.000048,HIKMAH 1,"jl,gunung nona",Masjid Jami,Sulawesi Selatan,Kota Makassar,Ujung Pandang,masjid-image/26/405/5560/01.4.26.22.04.000048/WhatsApp Image 2026-11-24 at 09.37.28.jpeg
+364871,01.4.26.15.06.000104,AN-NUR MATTANETE,Pekkabata,Masjid Jami,Sulawesi Selatan,Kabupaten Pinrang,Duampanua,
+364870,01.6.26.20.11.000032,AL-HIDAYAH,Jl. Arah keperumahan Dongi Desa. Ledu-ledu Kec. Wasuponda,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Luwu Timur,Wasuponda,masjid-image/26/403/5535/01.6.26.20.11.000032/WhatsApp Image 2026-11-24 at 08.57.47.jpeg
+364869,01.6.16.36.03.000133,AT TAQWA,Jl. Hutama Bakti,Masjid di Tempat Publik ,Jawa Timur,Kota Madiun,Taman,
+364868,01.4.13.11.03.000071,AT-TAQWA,Dusun Karanganyar RT 01 RW 03 Desa Karangpakuan,Masjid Jami,Jawa Barat,Kabupaten Sumedang,Darmaraja,masjid-image/13/174/2379/01.4.13.11.03.000071/6. AT-TAQWA ANCOL.jpeg
+364867,01.4.13.11.03.000070,DARUS SALAM,Dusun Karanganyar RT 04 RW 03 Desa Karangpakuan,Masjid Jami,Jawa Barat,Kabupaten Sumedang,Darmaraja,masjid-image/13/174/2379/01.4.13.11.03.000070/3. DARUS SALAM.jpeg
+364866,01.6.08.13.13.000162,NURUL IMAN,GANG DURIAN RT 02 LK I KEDAUNG,Masjid di Tempat Publik ,Lampung,Kota Bandar Lampung,Kemiling,
+364865,01.4.13.15.03.000106,AL-MUHAJIRIN,"Perumnas Bumi Telukjambe Blok X RT. 005 RW. 010 
+Desa Sukaharja",Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Timur,
+364864,01.4.16.14.10.000072,AL AZHAR,Dusun Sekarjoho RT.001 RW.010 Desa Sekarjoho Kecamatan Prigen Kab.Pasuruan,Masjid Jami,Jawa Timur,Kabupaten Pasuruan,Prigen,masjid-image/16/243/3584/01.4.16.14.10.000072/WhatsApp Image 2026-11-18 at 20.09.14.jpeg
+364863,01.4.13.04.11.000311,AT TAQWA,KP. Rancamanyar Rt. 05/13,Masjid Jami,Jawa Barat,Kabupaten Bandung,Pangalengan,masjid-image/13/167/2141/01.4.13.04.11.000311/Masjid At-Taqwa.jpeg
+364862,01.4.14.14.04.000262,NURUL IMAN,KEPOH LOR RT.29,Masjid Jami,Jawa Tengah,Kabupaten Sragen,Kedawung,
+364861,01.4.12.03.24.000100,BAITUL QUDDUS,Jl. Syamsi Raya RT. 002 Rw. 013 Kel. Kelapa Dua,Masjid Jami,Banten,Kabupaten Tangerang,Kelapa Dua,masjid-image/12/158/1944/01.4.12.03.24.000100/Masjid Baitul Quddus.png
+364860,01.4.14.33.06.000236,DAARUL MUTTAQIN,JL.SIDOMUKTI RAYA 1A TLOGOSARI PEDURUNGAN SEMARANG,Masjid Jami,Jawa Tengah,Kota Semarang,Pedurungan,masjid-image/14/222/3191/01.4.14.33.06.000236/MASJID DARUL MUTTAQIN.jpeg
+364859,01.4.02.09.13.000037,AL MUTTAQIN,"jl.amir hamzah, kel. selawan, kec. kota kisaran timur kab. asahan prov. sumatera utara",Masjid Jami,Sumatera Utara,Kabupaten Asahan,Kota Kisaran Timur,masjid-image/2/32/450/01.4.02.09.13.000037/Gambar Masjid Al-Muttaqin_page-0001.jpg
+364858,01.4.16.16.16.000087,BAITURROHMAN,PLOSO KUNING RT 31 RW 09,Masjid Jami,Jawa Timur,Kabupaten Mojokerto,Jetis,
+364856,01.4.13.01.33.000026,MASJID JAMI AT-TAQWA,Kp. Cisuuk Rt 03/02 Desa Cibeuteung Udik Kec Ciseeng,Masjid Jami,Jawa Barat,Kabupaten Bogor,Ciseeng,
+364853,01.4.13.17.05.000175,BAITUT TAUHID,JL. Raya Ciharashas-Cirata No. 48 Rt. 03 Rw. 05,Masjid Jami,Jawa Barat,Kabupaten Bandung Barat,Cipeundeuy,
+364851,01.4.16.04.01.000064,BAITUL 'ALI,"Jalan Botoran Timur Gang I Nomor 35 E, RT 002 RW 002 Kelurahan Botoran",Masjid Jami,Jawa Timur,Kabupaten Tulungagung,Tulungagung,masjid-image/16/233/3335/01.4.16.04.01.000064/WhatsApp Image 2026-11-23 at 10.20.46 - tama prasetiya.jpeg
+364850,01.4.13.02.10.000189,AT-TAQWA,Kp. Sedamukti Rt 002 Rw 011,Masjid Jami,Jawa Barat,Kabupaten Sukabumi,Cikembar,
+364849,01.6.08.03.14.000042,AL-MANSURIN,KARYA SAKTI RT011/RW004,Masjid di Tempat Publik ,Lampung,Kabupaten Lampung Utara,Abung Surakarta,masjid-image/8/124/1563/01.6.08.03.14.000042/aL mANSURIN.jpg
+364848,01.4.13.20.12.000121,NURUL FALAAH,Komplek PALDAM III,Masjid Jami,Jawa Barat,Kota Bandung,Batununggal,
+364847,01.4.16.29.20.000093,KHAIRUT TAQWA,Dusun Toggung RT 03 RW 04 Desa Pancor Kec. Gayam Kab. Sumenep,Masjid Jami,Jawa Timur,Kabupaten Sumenep,Gayam,
+364846,01.4.34.05.04.000046,NURUL IMAN,"Jl. Merpati Blok D RT.009 RW.000 Juata Kerikil, Tarakan Utara, Kota Tarakan, Kalimantan Utara",Masjid Jami,Kalimantan Utara,Kota Tarakan,Tarakan Utara,
+364845,01.4.16.22.01.000075,ALFATTAH,RT 11 RW 02 Desa Nganti Kecamatan Ngraho,Masjid Jami,Jawa Timur,Kabupaten Bojonegoro,Ngraho,masjid-image/16/251/3728/01.4.16.22.01.000075/WhatsApp Image 2026-11-23 at 10.02.44.jpeg
+364844,01.4.14.10.22.000162,ASSALAM,SOJAYAN,Masjid Jami,Jawa Tengah,Kabupaten Klaten,Ngawen,masjid-image/14/199/2844/01.4.14.10.22.000162/WhatsApp Image 2026-11-17 at 15.28.31.jpeg
+364843,01.4.14.13.10.000259,AL-AMIN,Perum Bumisaraswati RT 008 RW 009 Desa Gaum,Masjid Jami,Jawa Tengah,Kabupaten Karanganyar,Tasikmadu,masjid-image/14/202/2895/01.4.14.13.10.000259/WhatsApp Image 2026-11-23 at 09.39.10.jpeg
+364842,01.4.19.08.18.000022,JAMI AL-MAHDI,Jl. Imam Bonjol,Masjid Jami,Nusa Tenggara Timur,Kabupaten Ende,Ende Utara,
+364841,01.6.18.08.04.000096,AL-MUSTAPA,Dusun Lendang Lokok Re Desa Loloan Kecamatan Bayan,Masjid di Tempat Publik ,Nusa Tenggara Barat,Kabupaten Lombok Utara,Bayan,
+364840,01.4.13.27.07.000140,ALMUHAJIRIN,Dusun Balater Rt 19 Rw 05 Desa Panyutran Kec Padaherang Kab Pangandara Prop Jawa Barat,Masjid Jami,Jawa Barat,Kabupaten Pangandaran,Padaherang,masjid-image/13/510/6962/01.4.13.27.07.000140/WhatsApp Image 2026-11-23 at 08.41.38.jpeg
+364839,01.4.13.10.11.000046,MASJID BSI CIPALI KM. 166,Jln. Tol Cipali Rest Area KM 166A,Masjid Jami,Jawa Barat,Kabupaten Majalengka,Jatiwangi,
+364837,01.6.08.13.13.000161,NURUS SAKINAH,JL. IMAM BONJOL GANG PERSADA 3 KEMILING RAYA,Masjid di Tempat Publik ,Lampung,Kota Bandar Lampung,Kemiling,
+364836,01.4.13.15.15.000066,AR ROHMAN,Dusun Kosteng RT.017 RW.008 Desa Sukatani,Masjid Jami,Jawa Barat,Kabupaten Karawang,Cilamaya Wetan,masjid-image/32/3215/321515/01.5.32.15.15.000076/541121.jpg
+364834,01.4.18.02.07.000153,JAZA'UL IHSAN EMBUNG BELO,Jln. Raya Mt. Gamang-Ganti Km. 12 Embung Belo Direk Desa Loang Maka Kec. Janapria Kab. Lombok Tengah NTB. 83554,Masjid Jami,Nusa Tenggara Barat,Kabupaten Lombok Tengah,Janapria,
+364833,01.4.19.08.18.000021,AN-NUR CENTRE,Jl. Imam Bonjol,Masjid Jami,Nusa Tenggara Timur,Kabupaten Ende,Ende Utara,
+364832,01.4.13.15.27.000057,DARUL JANNAH,Dusun Pasirjengkol Rt 008 Rw 003 Desa Karangmulya Telukjambe barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364831,01.4.13.15.27.000056,BABUSSALAM,Dusun Rawasari Rt 001 Rw 001 Desa Karangmulya Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364830,01.4.13.15.27.000055,AL JUWARIYAH,Dusun Baregbeg Rt 006 Rw 003 Desa Wanasari Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364829,01.4.13.15.27.000054,NURUL ISLAM,Dusun Rancasepat Rt 002 Rw 001 Desa Mulyajaya Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364828,01.4.13.15.27.000053,CUT UMAMAH,Rancaguha Rt 005 Rw oo3 Desa Mulyajaya Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364827,01.4.13.15.27.000052,AL KAUTSAR,Kp Rancasepat Rt 003 Rw 002 Desa Mulyajaya Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364826,01.4.13.15.27.000051,BAYYINUL HUDA,Badami Utara Rt 001 Rw 001 Desa Margakaya Kec telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364825,01.4.13.15.27.000050,AL HASAN,Dusun Plawad Rt 005 Rw 002 Desa kangmulya Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364824,01.4.13.15.27.000049,AL MUAWANAH,Kp Rancasepat R 004 Rw 002 Desa Mulyajaya Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364823,01.4.13.15.27.000048,AL MUNIROH,Neglasari Rt 001 Rw 001 Desa Wanakerta Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364822,01.4.13.15.27.000047,NURUL IMAN,Kp Sukasari Rt 002 Rw 001 Desa  Wanakerta Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364821,01.4.13.15.27.000046,AL MI'RAJ,Rancajulang Rt 006 Rw 0043 Desa Mylyajaya Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364820,01.4.13.15.27.000045,ASSIDIQ,Baregbeg Rt 005 Rw 003 Desa Wanasari Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364819,01.4.13.15.27.000044,USWATUN HASANAH,Babakancebong Rt 004 Rw 001 Desa Parungsari Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364818,01.4.13.15.27.000043,AL HIKMAH,Dusun Parungpung Rt 001 Rw 001 Desa Parungsari Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364817,01.4.13.15.27.000042,AL MUJAHIDIN,Mujiah Rt 001 Rw 001 Desa Mekarmulya Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364816,01.4.23.07.05.000172,AL-IKHLAS,Jl. Jenderal Sudirman RT 25,Masjid Besar,Kalimantan Timur,Kota Balikpapan,Balikpapan Selatan,
+364815,01.4.14.08.07.000234,AL-HUDA,"Dusun Ketep RT 09, RW 02, Desa Ketep.",Masjid Jami,Jawa Tengah,Kabupaten Magelang,Sawangan,
+364814,01.4.13.22.05.000064,AL-MUQORROBIN,"Jl. Akasia Raya, Perumahan pondok Hijau Permai",Masjid Jami,Jawa Barat,Kota Bekasi,Rawalumbu,
+364813,01.4.13.15.27.000041,DARUL ISTIQOMAH,Jatikarya Rt 013 Rw 004 Desa Karangligar Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364812,01.4.13.15.27.000040,DARUSSALAM,Jatikarya Rt 015 Rw 005 Desa Karangligar Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364811,01.4.13.15.27.000039,AL-HIKMAH AZ-ZAHRA,Kp.Pangasinan Rt 001 Rw 001 Desa karangligar Desa Karangligar Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364810,01.4.13.15.27.000038,AL AMANAH,Dusun Kampek Rt 006 Rw 002 Desa Karangligar Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364809,01.4.13.16.22.000109,AR-RAUDAH,"JL. CENDRAWASIH, CIBARUSAH JAYA",Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cibarusah,masjid-image/13/179/2532/01.4.13.16.22.000109/1795146056349.jpg
+364808,01.4.13.17.01.000505,AT-TAUBAH,KP. PONDOK BUAHBATU RT 03 RW 09 DS. JAYAGIRI KEC. LEMBANG KAB. BANDUNG BARAT,Masjid Jami,Jawa Barat,Kabupaten Bandung Barat,Lembang,masjid-image/13/180/2534/01.4.13.17.01.000505/AT-TAUBAHWhatsApp Image 2026-11-20 at 10.04.50.jpeg
+364807,01.4.16.25.03.000070,AL IKHLASH,Desa Campurejo RT.014 RW.004,Masjid Jami,Jawa Timur,Kabupaten Gresik,Panceng,masjid-image/16/254/3804/01.4.16.25.03.000070/Cuplikan layar 2026-11-20 095234.png
+364806,01.6.13.11.15.000282,AL-HIKMAH 2,Dusun Pasir Kuya RT 02 RW 16 Desa Cipacing,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000282/WhatsApp Image 2026-11-20 at 09.30.09.jpeg
+364805,01.4.13.15.27.000037,NURUL HUDA,Dusun Bojong Rt 001 Rw 001 Desa Mulyajaya  Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364804,01.6.13.11.15.000281,AL-MUNAWWAR,Dusun Pasir kuya RT 03 RW 16 Desa Cipacing,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000281/WhatsApp Image 2026-11-20 at 09.23.20.jpeg
+364803,01.6.13.11.15.000280,AL-HIKMAH 1,Dusun Pasir Kuya RT 03 RW 16 Desa Cipacing,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000280/WhatsApp Image 2026-11-20 at 09.10.18.jpeg
+364802,01.6.16.25.03.000069,AR ROYYAN,Karang tumpuk RT.032 RW.009 Desa Campurejo,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Gresik,Panceng,masjid-image/16/254/3804/01.6.16.25.03.000069/Cuplikan layar 2026-11-20 084458.png
+364801,01.6.13.11.15.000279,JAM'USSA'ADAH,Dusun Cikeruh Rt 05 RW 10 Desa Cikeruh,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000279/WhatsApp Image 2026-11-20 at 08.59.10.jpeg
+364800,01.4.16.03.03.000268,BAITUL MUTTAQIN,Dsn. Ponggok RT 26 RW 03,Masjid Jami,Jawa Timur,Kabupaten Trenggalek,Pule,
+364799,01.4.16.03.03.000267,BAITUL MUTTAIN,Dsn. Ponggok RT 26 RW 03,Masjid Jami,Jawa Timur,Kabupaten Trenggalek,Pule,
+364797,01.4.03.13.08.000100,AR RAUDAH RP,Lereng Kapalo Koto RT. 003/RW. 001 Kelurahan Kapalo Koto Kecamatan Pauh Kota Padang,Masjid Jami,Sumatera Barat,Kota Padang,Pauh,
+364796,01.4.16.09.24.000089,AT-TOYYIBUSSALAM,Dusun Krajan RT 001 RW 006 Desa Jatian,Masjid Jami,Jawa Timur,Kabupaten Jember,Pakusari,masjid-image/16/238/3479/01.4.16.09.24.000089/289766.jpg
+364794,01.4.13.11.03.000069,NURUL HUDA,Dusun Citembong Girang RT 01 RW 03 Desa Cikeusi,Masjid Jami,Jawa Barat,Kabupaten Sumedang,Darmaraja,masjid-image/13/174/2379/01.4.13.11.03.000069/5. NURUL HUDA LDII.jpeg
+364793,01.4.13.15.27.000036,HUBBUT TAQWA,Kp Ciketing Rt 001 Rw 001 Desa Wanasari Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364792,01.4.12.03.11.000163,Masjid jami al ikhlas,"Kp.Pabuaran Rt.010/002, desa.pangarengan, kec.rajeg",Masjid Jami,Banten,Kabupaten Tangerang,Rajeg,
+364788,01.4.01.22.02.000015,BAITUL MU'ARIF,Jl. Elak No. 1 Dusun Peutua Abdullah Gp. Simpang Lhee Kec. Langsa Barat,Masjid Jami,Aceh,Kota Langsa,Langsa Barat,
+364787,01.6.26.10.01.000033,AL-HUSNA,"Pulau Kembang Lemari, Kelurahan Sapuka, Kecamatan Liukang Tangaya Pangkep",Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Pangkajene dan Kepulauan,Liukang Tangaya,masjid-image/26/393/5397/01.6.26.10.01.000033/WhatsApp Image 2026-11-19 at 16.00.48(1).jpeg
+364786,01.6.13.11.15.000278,AL-MUJAAHID PT. POLYFIN CANGGIH,Jl. Rancaekek KM 19 No. 28 Desa Cipacing,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000278/WhatsApp Image 2026-11-19 at 15.08.01.jpeg
+364785,01.4.26.22.04.000047,NURUL MAJID,JL. GUNUNG MERAPI NO.68,Masjid Jami,Sulawesi Selatan,Kota Makassar,Ujung Pandang,masjid-image/26/405/5560/01.4.26.22.04.000047/WhatsApp Image 2026-11-19 at 13.57.11.jpeg
+364783,01.4.13.15.27.000035,NURUT TAQWA,Pamilahan Rt 005 Rw 003 Desa Mekarmulya Kec Telukjambe Barat karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364782,01.4.25.06.02.000034,AL-IKHSAN,"Desa Umbele Lama, Bungku Selatan",Masjid Jami,Sulawesi Tengah,Kabupaten Morowali,Bungku Selatan,
+364781,01.4.14.11.03.000190,MOHAMMAD SALEM,JATI TENGAH RT 02 RW 04,Masjid Jami,Jawa Tengah,Kabupaten Sukoharjo,Tawangsari,
+364780,01.4.13.15.27.000034,NURUL HIKMAH,Dusun Leuweung Kaung Rt 007 Rw 004 Desa Mekarmulya Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364779,01.4.13.12.26.000083,NURUL HUDA,Blok Plosokerep RT 01 / RW 01,Masjid Jami,Jawa Barat,Kabupaten Indramayu,Terisi,
+364778,01.4.26.22.04.000046,MASJID AL-AQSA MAIPA,JL. MAIPA NO. 16,Masjid Jami,Sulawesi Selatan,Kota Makassar,Ujung Pandang,masjid-image/73/7371/737104/01.5.73.71.04.000035/WhatsApp Image 2026-11-19 at 12.11.20.jpeg
+364777,01.4.13.15.27.000033,AL MUKAROMAH,Dusun Jati Rt 001 Rw 001 Desa Margamulya Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364776,01.4.05.05.01.000114,AL-MUHAJIRIN,"PERUMAHAN MENDALO PART,RT. 14,RW.02, DUSUN KALI BATAS ,DESA PEMATANG GAJAH KEC. JAMBI LUAR KOTA KAB. MUARO JAMBI",Masjid Jami,Jambi,Kabupaten Muaro Jambi,Jambi Luar Kota,masjid-image/5/91/1085/01.4.05.05.01.000114/Foto masjid Al-Muhajirin Jaluko.jpeg
+364775,01.4.02.13.07.000017,BAHARUDDIN,"Desa Malintang Julu, Kecamatan Bukit Malintang, Kabupaten Mandailing Natal, Provinsi Sumatra Utara 22976, Indonesia",Masjid Jami,Sumatera Utara,Kabupaten Mandailing Natal,Bukit Malintang,masjid-image/2/36/509/01.4.02.13.07.000017/12 MASJID BAHARUDDIN.jpg
+364774,01.4.13.15.27.000032,NUR QOMAR,Nyangkokot Rt 008 Rw 004 Desa Wanasari Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364773,01.4.02.13.07.000016,NURUL HAROMAIN,"Desa Bange Kecamatan Bukit Malintang Kabupaten Manadailing Natal Provinsi Sumatera Utara,22976",Masjid Jami,Sumatera Utara,Kabupaten Mandailing Natal,Bukit Malintang,
+364772,01.4.29.02.11.000059,AN-NUR,Dusun Salupattung Desa Leling Utara,Masjid Jami,Sulawesi Barat,Kabupaten Mamuju,Tommo,masjid-image/29/427/5880/01.4.29.02.11.000059/masjid leling utara annur.jpeg
+364771,01.4.14.07.05.000084,AL-HIDAYAH,Siebut RT 03/11,Masjid Jami,Jawa Tengah,Kabupaten Wonosobo,Leksono,masjid-image/14/196/2772/01.4.14.07.05.000084/masjid al hidayah serebu (1).jpeg
+364770,01.4.13.27.09.000116,AL-BAROKAH,Dusun Pondoklombok RT 001 RW 004 Desa Sidomulyo,Masjid Jami,Jawa Barat,Kabupaten Pangandaran,Pangandaran,
+364769,01.0.26.22.04.000045,MASJID NURUL BARIED,JL.WR.Supratman,Masjid Negara,Sulawesi Selatan,Kota Makassar,Ujung Pandang,masjid-image/26/405/5560/01.0.26.22.04.000045/WhatsApp Image 2026-11-19 at 11.16.00.jpeg
+364768,01.4.13.23.08.000085,AL IKHLAS,"KP. BENDUNGAN, RT. 05/08 KEL. CILODONG KEC. CILODONG KOTA DEPOK",Masjid Jami,Jawa Barat,Kota Depok,Cilodong,
+364767,01.4.14.22.04.000151,NAILUL KHOIROT,Krajan 1 Desa Beji Lor Kecamatan Suruh,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.4.14.22.04.000151/nailul khoirot.jpeg
+364766,01.4.18.01.07.000102,NURUL HUDA,Dusun Orong Selatan Desa Gegerung,Masjid Jami,Nusa Tenggara Barat,Kabupaten Lombok Barat,Lingsar,masjid-image/18/277/4013/01.4.18.01.07.000102/Poto Masjid Nurul Huda Orong Selatan Gegerung.jpeg
+364765,01.4.16.18.13.000085,MASJID AL-FURQON,"Kampus UPDN Jalan WIlis,Ling.Mantub RT.01/RW.01 Kel Kramat Kec/Kab.Nganjuk",Masjid Jami,Jawa Timur,Kabupaten Nganjuk,Nganjuk,masjid-image/16/247/3668/01.4.16.18.13.000085/WhatsApp Image 2026-11-18 at 10.36.55.jpeg
+364764,01.4.28.04.13.000021,MASJID BABUL KHAIR,DESA DUDEWULO KEC. POPAYTAO BARAT,Masjid Jami,Gorontalo,Kabupaten Pohuwato,Popayato Barat,
+364763,01.4.29.06.05.000061,NURUL HIKMAH,jl poros berimob dusun sumber makmur desa kadaila,Masjid Jami,Sulawesi Barat,Kabupaten Mamuju Tengah,Karossa,
+364762,01.4.28.04.13.000020,MASJID NUR RAHMAT,DESA DUDEWULO KEC. POPAYATO BARAT,Masjid Jami,Gorontalo,Kabupaten Pohuwato,Popayato Barat,
+364760,01.4.28.04.13.000019,MASJID NUR-AIN,Desa Dudewulo Kec. Popaytao Barat,Masjid Jami,Gorontalo,Kabupaten Pohuwato,Popayato Barat,masjid-image/28/423/5842/01.4.28.04.13.000019/WhatsApp Image 2026-11-19 at 08.49.19.jpeg
+364759,01.4.28.03.15.000022,AL FALAQ,DESA AYULA UTARA,Masjid Jami,Gorontalo,Kabupaten Bone Bolango,Bulango Selatan,
+364758,01.4.14.11.08.000275,MASJID MUTTAQIIN,"Oro-Oro Tengah RT 03 RW 03, Triyagan, Mojolaban, Sukoharjo",Masjid Jami,Jawa Tengah,Kabupaten Sukoharjo,Mojolaban,
+364755,01.4.13.20.24.000050,AL-FALAH,"jl. cisaranten kulon RT 03 Rw 04 Kel, Cisaranten Kulon",Masjid Jami,Jawa Barat,Kota Bandung,Arcamanik,masjid-image/13/183/2585/01.4.13.20.24.000050/masjid alfalah.jpeg
+364754,01.3.33.02.02.000001,AL-IHSAN KAMBALA,"JL. PENDIDIKAN RT 02 DESA KAMBALA, DISTRIK BURUWAY KAB.KAIMANA PROV. PAPUA BARAT",Masjid Besar,Papua Barat,Kabupaten Kaimana,Buruway,masjid-image/33/503/6840/01.3.33.02.02.000001/WhatsApp Image 2026-11-17 at 09.36.26.jpeg
+364751,01.4.19.08.04.000028,UMAR ISTIQLAL,"JL. SUKAMAJU, RT.007/ RW.001",Masjid Jami,Nusa Tenggara Timur,Kabupaten Ende,Ende Selatan,masjid-image/19/294/4287/01.4.19.08.04.000028/Umar Istiqla.jpeg
+364750,01.4.13.20.24.000049,ANNUR,"Jl. Cicukang Kidul, Rt 03 Rw 09, Kel. Ciasarnten Bina Harapan",Masjid Jami,Jawa Barat,Kota Bandung,Arcamanik,masjid-image/13/183/2585/01.4.13.20.24.000049/WhatsApp Image 2026-11-18 at 20.03.34 (2).jpeg
+364749,01.3.28.01.10.000105,AN-NUR,Dusun Bendungan Desa Paris,Masjid Besar,Gorontalo,Kabupaten Gorontalo,Mootilango,
+364748,01.4.19.08.04.000027,AR-RAHMAN,"JL. MARTADINATA, RT.006/ RW.003",Masjid Jami,Nusa Tenggara Timur,Kabupaten Ende,Ende Selatan,masjid-image/19/294/4287/01.4.19.08.04.000027/AR-RAHMAN PANDAWA.jpeg
+364747,01.4.13.15.27.000031,AL BAROKAH,Baregbeg Rt 002 Rw 01 Desa Wanasari Kecamatan Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,masjid-image/13/178/2507/01.4.13.15.27.000031/1.png
+364744,01.6.14.05.16.000059,ALI AL AJMI,MI Muhammadiyah Madureso,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Kebumen,Kuwarasan,masjid-image/33/3305/330516/01.7.33.05.16.000001/WhatsApp Image 2026-11-18 at 16.29.53.jpeg
+364743,01.4.13.13.03.000244,AT-TAUBAH,JL. D.I Panjaitan,Masjid Jami,Jawa Barat,Kabupaten Subang,Subang,masjid-image/13/176/2436/01.4.13.13.03.000244/6334800763166594625.jpg
+364742,01.4.25.06.02.000033,AL- MUHAJIIRIN,"Desa Poara, Bungku Selatan",Masjid Jami,Sulawesi Tengah,Kabupaten Morowali,Bungku Selatan,
+364741,01.4.08.07.08.000079,NURUL HUDA,Dusun I Desa Taman Fajar,Masjid Jami,Lampung,Kabupaten Lampung Timur,Purbolinggo,masjid-image/18/1807/180708/01.5.18.07.08.000078/WhatsApp Image 2026-11-18 at 13.33.18.jpeg
+364740,01.4.14.01.24.000034,MASJID AL-HIMMAH,"8RM8+CPH, Karang Mulya, Ujunggagak, Kec. Kp. Laut, Kabupaten Cilacap, Jawa Tengah, Indonesia",Masjid Jami,Jawa Tengah,Kabupaten Cilacap,Kampung laut,masjid-image/14/190/2660/01.4.14.01.24.000034/WhatsApp Image 2026-11-18 at 09.27.19.jpeg
+364739,01.6.26.05.05.000028,NURUL MUTTAHIDAH,Dusun Bonto Reya Desa Tarowang,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Takalar,Galesong Selatan,
+364738,01.4.13.15.27.000030,BAROKAH NUR IMAN,Kp Leuwisisir  Rt 004 Rw 002 Desa Mekarmulya Kec Telukjambe Barat Kab Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364737,01.4.02.20.04.000167,AL-IKLAS,Desa Siunggam Jae,Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas Utara,Padang Bolak,
+364736,01.4.28.02.03.000074,BAITUL MUBARAK,Dusun I Palopo Desa Tanah Putih Kec. Dulupi Kab. Boalemo,Masjid Jami,Gorontalo,Kabupaten Boalemo,Dulupi,masjid-image/28/421/5808/01.4.28.02.03.000074/1.jpeg
+364735,01.4.13.15.27.000029,AL IKHLAS,Rancamati Rt 003 Rw 001 Desa Parungsari Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364734,01.6.23.04.19.000014,MIFTAKHUL JANNAH,KAMPUNG BANJAR REJO,Masjid di Tempat Publik ,Kalimantan Timur,Kabupaten Kutai Barat,Tering,
+364733,01.4.11.02.02.000182,ASY SYUHADA,JL. LAKSAMANA YOS SUDARSO NO.22 RT.002 RW.009  SUNTER JAYA TANJUNG PRIOK JAKARTA UTARA,Masjid Jami,Daerah Khusus Ibukota Jakarta,Kota Administrasi Jakarta Utara ,Tanjung Priok,
+364732,01.4.13.15.27.000028,NURUL JAMAL,Dusun Jambal Rt 006 Rw 002 Desa Wanakerta Kec Telukjambe Barat Kab Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364730,01.4.01.08.14.000030,MESJID RAUDHATUL JANNAH,"Jl . Teungku Chik Di Tunong Dusun Teungku Chik, Desa",Masjid Jami,Aceh,Kabupaten Aceh Utara,Tanah Jambo Aye,
+364729,01.4.14.11.08.000274,MASJID MUTTAQIIN,"dukuh Oro-Oro Tengah rt 03 rw 03 Desa Triyagan, Kecamatan Mojolaban, Kabupaten Sukoharjo, 57554",Masjid Jami,Jawa Tengah,Kabupaten Sukoharjo,Mojolaban,
+364728,01.4.13.01.28.000019,ali al-anshori,Jl. Cihideung Kp. Kongsi RT. 004 RW. 004,Masjid Jami,Jawa Barat,Kabupaten Bogor,Cijeruk,
+364727,01.4.13.01.33.000025,al-mukhlisiyah,Kp. Babakan Sabrang Rt 005 Rw 002,Masjid Jami,Jawa Barat,Kabupaten Bogor,Ciseeng,
+364726,01.4.16.17.10.000099,SABILUL HUDA,Dusun Senden RT. 003 RW. 01 Desa Senden Kec. Peterongan Kab. Jombang,Masjid Jami,Jawa Timur,Kabupaten Jombang,Peterongan,
+364725,01.4.14.13.07.000223,AL BAROKAH,Pentukrejo Rt 02 Rw 13,Masjid Jami,Jawa Tengah,Kabupaten Karanganyar,Ngargoyoso,
+364724,01.4.28.04.12.000017,AL - IKHLAS,"Desa Milangodaa, Kecamatan Popayato Timur Kabupaten Pohuwato",Masjid Jami,Gorontalo,Kabupaten Pohuwato,Popayato Timur,masjid-image/75/7504/750412/01.5.75.04.12.000017/2a2e6f993b9b8c310de638326aa07bea.jpeg
+364722,01.4.13.27.09.000115,AL-AMIN,Dusun Bengkekan RT 002/RW 002 Desa Sukahurip,Masjid Jami,Jawa Barat,Kabupaten Pangandaran,Pangandaran,masjid-image/13/510/6964/01.4.13.27.09.000115/WhatsApp Image 2026-11-18 at 09.58.42(1).jpeg
+364719,01.4.14.22.02.000131,AL MUTTAQIN,Jl Kauman Wedilelo RT 33 RW 07,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Tengaran,masjid-image/14/211/3033/01.4.14.22.02.000131/almuttaqin wedilelo krduren2.jpg
+364718,01.4.01.03.01.000018,BAITUL HADI,DSN H. PUAN GP. BLANG BUKET,Masjid Jami,Aceh,Kabupaten Aceh Timur,Darul Aman,masjid-image/1/3/35/01.4.01.03.01.000018/WhatsApp Image 2026-11-18 at 09.31.36.jpeg
+364717,01.4.13.15.27.000027,ASSU'ADA,Dusun Leuwiasem Rt 007 Rw 002 Desa Parungsari  Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364715,01.6.28.06.04.000097,MASJID KA'BAH BERKAH UMMAT,Jl. Rambutan,Masjid di Tempat Publik ,Gorontalo,Kota Gorontalo,Dungingi,masjid-image/28/425/5852/01.6.28.06.04.000097/MASJID KA'BAH BERKAH UMMAT.jpg
+364713,01.4.27.11.07.000059,MADINA,JL TUNGGALAH DALAM RT05/RW05 KELURAHAN ANAWAI KECAMATAN WUA WUA KOTA KENDARI SULTRA KODE POS 93112,Masjid Jami,Sulawesi Tenggara,Kota Kendari,Wua-Wua,masjid-image/27/418/5777/01.4.27.11.07.000059/FOTO MASJID MADINA.jpeg
+364712,01.4.14.33.13.000141,MASJID DARUSSALAM,Jl. Puspowarno Tengah VII No. 7 RT 02 RW 02,Masjid Jami,Jawa Tengah,Kota Semarang,Semarang Barat,masjid-image/33/3374/337413/01.5.33.74.13.000140/WhatsApp Image 2026-12-02 at 13.30.10.jpeg
+364711,01.4.14.09.19.000068,BISMILLAH,CERME RT.01 RW.01,Masjid Jami,Jawa Tengah,Kabupaten Boyolali,Juwangi,masjid-image/14/198/2822/01.4.14.09.19.000068/WhatsApp Image 2026-11-18 at 08.06.18.jpeg
+364710,01.4.16.15.03.000048,IBRAHIM BABUS SALAM,Jl. Raya Keper RT 08 RW 04 Desa Keper,Masjid Jami,Jawa Timur,Kabupaten Sidoarjo,Krembung,masjid-image/16/244/3601/01.4.16.15.03.000048/WhatsApp Image 2026-11-18 at 07.28.49.jpeg
+364709,01.4.22.09.06.000053,AL-UMM TABALONG,Jl. Ir. P.H.M Noor Gunung Batu,Masjid Jami,Kalimantan Selatan,Kabupaten Tabalong,Murung Pudak,masjid-image/22/344/4838/01.4.22.09.06.000053/WhatsApp Image 2026-11-17 at 12.52.50.jpeg
+364708,01.4.13.11.03.000068,NURUL AMAL,Dusun Citatah RT 02 RW 05 Desa Ranggon,Masjid Jami,Jawa Barat,Kabupaten Sumedang,Darmaraja,masjid-image/13/174/2379/01.4.13.11.03.000068/4. NURUL AMAL.jpeg
+364707,01.4.16.21.14.000060,FATHUL HUDA,RT 01/ RW 13 Dsn Kasren Ds Babadan,Masjid Jami,Jawa Timur,Kabupaten Ngawi,Pangkur,
+364706,01.4.16.21.14.000059,SHAHABAH,RT 02 / RW 09 Dsn. Tengahan Ds. Babadan,Masjid Jami,Jawa Timur,Kabupaten Ngawi,Pangkur,
+364704,01.4.04.01.04.000036,AL AKBAR PASAR MINAPOLITAN D,DUSUN 2 KOTO MASJID RT.005 RW.003,Masjid Jami,Riau,Kabupaten Kampar,Xiii Koto Kampar,masjid-image/4/76/880/01.4.04.01.04.000036/Masjid Al-Akbar Koto Masjid.jpeg
+364703,01.6.13.11.15.000277,NURUL BAROKAH,Dusun Madalangu RT 6 RW 07,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000277/WhatsApp Image 2026-11-17 at 15.46.03.jpeg
+364702,01.4.16.29.25.000081,BAITUR RAHMAN,Jl. Raya Tanjung Dusun Kamp. Baru Timur Desa Tanjung Kiaok Kec. Sapeken Kab. Sumenep,Masjid Jami,Jawa Timur,Kabupaten Sumenep,Sapeken,
+364701,01.4.13.15.27.000026,BAITUL MUTAQIN,Bobojong Rt 009 Rw 002 Desa Parungsari Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364700,01.4.16.30.03.000092,AR ROUDHOH,RT. 03 RW. 01 LINGKUNGAN BETET,Masjid Jami,Jawa Timur,Kota Kediri,Pesantren,masjid-image/16/259/3894/01.4.16.30.03.000092/WhatsApp Image 2026-11-17 at 14.56.01.jpeg
+364699,01.4.12.01.22.000040,AR-ROSYIDIN,KP. KAUNGCAANG RT. 002 RW. 003,Masjid Jami,Banten,Kabupaten Pandeglang,Cadasari,masjid-image/12/156/1879/01.4.12.01.22.000040/WhatsApp Image 2026-11-17 at 10.08.44.jpeg
+364697,01.4.16.25.02.000132,AL-FAJAR,Dusun Brangkal RT.05 RW.01 Desa Brangkal,Masjid Jami,Jawa Timur,Kabupaten Gresik,Balongpanggang,masjid-image/16/254/3803/01.4.16.25.02.000132/Cuplikan layar 2026-11-17 122224.png
+364696,01.6.13.10.03.000138,MINHATUL HUDA ASSALAFIYYAH,BLOK BOJONG RT 02 RW 04 DESA CIDULANG KEC.CIKIJING KAB.MAJALENGKA,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Majalengka,Cikijing,
+364695,01.4.14.07.05.000083,AL-AMIN,SIDAKALA RT 03/10,Masjid Jami,Jawa Tengah,Kabupaten Wonosobo,Leksono,masjid-image/14/196/2772/01.4.14.07.05.000083/MASJID AL AMIN SIDAKALA.jpeg
+364694,01.4.16.14.10.000071,AL FURQON,Dusun Sekarputih RT.01 RW.06 Desa Sekarjoho Kecamatan Prigen,Masjid Jami,Jawa Timur,Kabupaten Pasuruan,Prigen,masjid-image/16/243/3584/01.4.16.14.10.000071/WhatsApp Image 2026-11-16 at 13.31.58.jpeg
+364693,01.4.14.30.03.000075,DARUTTAQWA,Jl Soekarno Hatta No 2,Masjid Jami,Jawa Tengah,Kota Magelang,Magelang Tengah,masjid-image/14/219/3176/01.4.14.30.03.000075/WhatsApp Image 2026-11-17 at 11.53.05.jpeg
+364692,01.4.14.14.09.000165,MARTO BAROKAH,Saradan Rt 11/03,Masjid Jami,Jawa Tengah,Kabupaten Sragen,Karangmalang,
+364691,01.4.13.04.04.000132,ABU UBAIDAH,CIGANITRI RT 03 RW 08,Masjid Jami,Jawa Barat,Kabupaten Bandung,Bojongsoang,
+364690,01.4.13.15.27.000025,NURUL HUDA,Rancapaku Desa Mekarmulya Kec Telukjambe Barat Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Telukjambe Barat,
+364689,01.4.16.21.14.000058,RIYADOTUT THOLIBIN,Dusun Tapen RT 009 RW 002 Desa Waruktengah Kecamatan Pangkur,Masjid Jami,Jawa Timur,Kabupaten Ngawi,Pangkur,
+364688,01.4.16.21.14.000057,AL-HIKMAH,Dusun Tapen RT 08 RW 02 Desa Waqruktengah Kecamatan Pangkur,Masjid Jami,Jawa Timur,Kabupaten Ngawi,Pangkur,
+364687,01.4.14.14.04.000261,AL - HADI,GENGGONG RT.07,Masjid Jami,Jawa Tengah,Kabupaten Sragen,Kedawung,
+364686,01.6.09.01.01.000051,ALHAMDULILLAH,jalan pekuburan kelurahan sinar baru kecamatan sungailiat,Masjid di Tempat Publik ,Kepulauan Bangka Belitung,Kabupaten Bangka,Sungailiat,
+364685,01.4.16.22.09.000083,AL-FATAH,"Ds. Klampok RT 14/ RW 06/ Cengkir, Kepohbaru",Masjid Jami,Jawa Timur,Kabupaten Bojonegoro,Kepohbaru,
+364684,01.4.13.23.05.000113,AL HUDA,"CIKUMPA GRIYA DEPOK ASRI , JL. TOLE ISKANDAR RT. 01/01 KEL. MEKARJAYA KEC. SUKMAJAYA KOTA DEPOK",Masjid Jami,Jawa Barat,Kota Depok,Sukmajaya,
+364683,01.4.04.04.01.000170,AR RAHMAN,Jl. Sunan Gunung Jati Prt. Lapis Daud,Masjid Jami,Riau,Kabupaten Indragiri Hilir,Reteh,masjid-image/4/79/920/01.4.04.04.01.000170/WhatsApp Image 2026-11-17 at 10.11.20.jpeg
+364682,01.6.08.13.15.000085,BAITUSSALAM,Jl. Pulau Bacan no. 23 Jagabaya II Kec. Way Halim,Masjid di Tempat Publik ,Lampung,Kota Bandar Lampung,Way Halim,
+364681,01.4.07.04.07.000048,MASJID AL-HIKMAH,Desa Pasar Baru Kecamatan Nasal,Masjid Jami,Bengkulu,Kabupaten Kaur,Nasal,masjid-image/7/115/1428/01.4.07.04.07.000048/IMG-20261117-WA0027.jpg
+364680,01.6.05.09.08.000035,MANARUS SALAM,"jl. Poros RT 02 Dusun Mekar Sari, Desa rantau Kembang Kecamatan Rimbo Ilir, Kabupaten Tebo, Kode Pos 37552",Masjid di Tempat Publik ,Jambi,Kabupaten Tebo,Rimbo Ilir,
+364679,01.4.16.23.13.000035,NURUL HUDA,Dsn Koro Rt/Rw 05/03 Pongpongan,Masjid Jami,Jawa Timur,Kabupaten Tuban,Merakurak,
+364678,01.6.13.11.15.000276,PESANTREN AL-MASOEM,Jl. Raya Cipacing No. 22 Desa Cipacing,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000276/WhatsApp Image 2026-11-17 at 08.45.57.jpeg
+364677,01.4.16.37.16.000061,AL MUTTAQIN,Jl. Wonokusumo Wetan No. 1,Masjid Jami,Jawa Timur,Kota Surabaya,Semampir,
+364676,01.4.16.23.13.000034,JAMI ABDULLAH,Dsn Krajan Rt/Rw 03/01 pongpongan,Masjid Jami,Jawa Timur,Kabupaten Tuban,Merakurak,
+364675,01.4.33.11.06.000023,DAARUS SALAM,Jl.Selat Obi KM 09 RT/RW. 001/003,Masjid Jami,Papua Barat Daya,Kota Sorong,Sorong Manoi,masjid-image/38/507/6887/01.4.33.11.06.000023/WhatsApp Image 2026-11-17 at 10.20.13.jpeg
+364674,01.6.13.11.15.000275,PT. KPS,Dusun Bojong RT 03 RW 15 Desa Cipacing,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000275/WhatsApp Image 2026-11-17 at 07.47.36.jpeg
+364673,01.6.26.17.12.000034,AN NUR PT MASMINDO DWI AREA,Desa Rante  Balla  Latimojong Camp Masmindo,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Luwu,Latimojong,
+364671,01.4.13.22.11.000054,DAARUL MUTTAQIEN,Perum Mutiara Gading Timur 2 Blok N16 No.1 RT. 008 RW. 029 Kelurahan Mustikajaya Kecamatan Mustikajaya Kota Bekasi,Masjid Jami,Jawa Barat,Kota Bekasi,Mustikajaya,masjid-image/13/185/2607/01.4.13.22.11.000054/WhatsApp Image 2026-11-16 at 22.32.37.jpeg
+364670,01.4.26.10.05.000027,MASJID MUHAMMAD AL-FATIH,"Jalan Malengnge RW 2 Boddong RT 3 Malengnge, Balocci baru Sulawesi Selatan, kode Pos 90661",Masjid Jami,Sulawesi Selatan,Kabupaten Pangkajene dan Kepulauan,Balocci,
+364669,01.4.13.16.22.000108,DARUSSALAM,KP MUNCANG RT 003/002 SINDANGMULYA CIBARUSAH BEKASI,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cibarusah,masjid-image/13/179/2532/01.4.13.16.22.000108/IMG20261116151905.jpg
+364668,01.4.13.01.36.000087,NURUL ISLAM,Kp.Cikadu Rt/Rw 001/005 Desa Cibadak,Masjid Jami,Jawa Barat,Kabupaten Bogor,Tanjungsari,masjid-image/13/164/2047/01.4.13.01.36.000087/WhatsApp Image 2026-11-16 at 14.57.58.jpeg
+364667,01.4.16.07.22.000091,MIFTAHUL HUDA,Petungsewu RT 01 RW 01,Masjid Jami,Jawa Timur,Kabupaten Malang,Dau,masjid-image/35/3507/350722/01.5.35.07.22.000088/WhatsApp Image 2026-11-16 at 16.16.51.jpeg
+364665,01.4.13.01.39.000032,AL-KAROMAH,Kp.Jambu Rt.002 Rw.002 Desa Sibanteng Kecamatan Leuwisadeng Kab.Bogor,Masjid Jami,Jawa Barat,Kabupaten Bogor,Leuwisadeng,
+364664,01.4.08.07.15.000057,AR RAHMAN,DUSUN III DESA SRIPENDOWO KEC. BANDAR SRIBHAWONO KAB. LAMPUNG TIMUR,Masjid Jami,Lampung,Kabupaten Lampung Timur,Bandar Sribhawono,masjid-image/8/128/1639/01.4.08.07.15.000057/Masjid Arrahman.jpeg
+364663,01.4.34.05.01.000085,BABUL  JANNAH,JL. BHAYANGKARA Gg.ABO  RT. 048  KEL. KARANG ANYAR KEC. TARAKAN BARAT KOTA TARAKAN 77111 KALIMANTAN UTARA,Masjid Jami,Kalimantan Utara,Kota Tarakan,Tarakan Barat,masjid-image/34/493/6691/01.4.34.05.01.000085/WhatsApp Image 2024-06-27 at 08.13.56.jpeg
+364662,01.4.14.22.06.000137,BAITURROHMAH,Dsn. Gedangan RT.01 RW.06 Gedangan,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Tuntang,masjid-image/14/211/3037/01.4.14.22.06.000137/masjid gedangan (dusun gedangan) Baiturrohmah.jpeg
+364661,01.4.13.16.09.000115,AL-FALAH,Jl.Industri Pasir Gombong RT 004 006 Desa Pasir Gombong Kec.Cikarang Utara Kab.Bekasi,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cikarang Utara,masjid-image/13/179/2519/01.4.13.16.09.000115/WhatsApp Image 2026-11-16 at 11.26.58.jpeg
+364660,01.4.12.03.19.000101,AL-AKHWAIN,Perum Mutiara Panongan 2 RT 30 RW 07,Masjid Jami,Banten,Kabupaten Tangerang,Panongan,masjid-image/12/158/1939/01.4.12.03.19.000101/FOTO MASJID AL IKHWAIN.jpeg
+364659,01.4.01.17.04.000025,AL-HUDA,Janarata. Pondok baru.Kc. Bandar. Kabupaten Bener Meriah,Masjid Jami,Aceh,Kabupaten Bener Meriah,Bandar,
+364658,01.4.16.05.03.000117,AL-KAUTSAR,"JL. MELATI Srengat II, RT.03 RW.01",Masjid Jami,Jawa Timur,Kabupaten Blitar,Srengat,
+364657,01.4.18.01.05.000064,AL HAKIM,"jl.tgh.lopan
+dusun enjak desa bagik polak kecamatan labuapi kabupaten lombok barat provinsi ntb",Masjid Jami,Nusa Tenggara Barat,Kabupaten Lombok Barat,Labuapi,
+364656,01.6.15.04.10.000298,AS-SALAM,"Dawung, Jetak",Masjid di Tempat Publik ,Daerah Istimewa Yogyakarta,Kabupaten Sleman,Kalasan,masjid-image/15/228/3266/01.6.15.04.10.000298/masjid dawung.png
+364655,01.3.29.06.05.000060,NURUL MUTTAQIN,jalan poros mamuju-palu KM 07 dusun durikumba desa karossa,Masjid Besar,Sulawesi Barat,Kabupaten Mamuju Tengah,Karossa,
+364654,01.4.12.07.05.000078,NURUL IMAN,Griya Permata Asri Kelurahan Dalung Kecamatan Cipocok Jaya Kota Serang 42127,Masjid Jami,Banten,Kota Serang,Cipocok Jaya,
+364653,01.4.14.04.06.000155,Masjid al istiqomah,jalan Gatot Subroto Dukuh Jenggul RT 01 RW 09 Kelurahan Krandegan kecamatan banjarnegara Jawa Tengah,Masjid Jami,Jawa Tengah,Kabupaten Banjarnegara,Banjarnegara,
+364651,01.6.26.20.03.000065,JABAL NUR,JLN. DANAU TONDANO,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Luwu Timur,Towuti,masjid-image/26/403/5527/01.6.26.20.03.000065/MASJID.jpeg
+364650,01.4.13.01.36.000086,AL-BAROKAH,Kp. Cihideung Rt/Rw 15/08,Masjid Jami,Jawa Barat,Kabupaten Bogor,Tanjungsari,masjid-image/13/164/2047/01.4.13.01.36.000086/WhatsApp Image 2026-09-07 at 15.24.15.jpeg
+364649,01.4.13.01.36.000085,DARRUL RAHMAN,Kp.Pojok Rt/Rw 11/06,Masjid Jami,Jawa Barat,Kabupaten Bogor,Tanjungsari,masjid-image/13/164/2047/01.4.13.01.36.000085/WhatsApp Image 2026-09-07 at 15.18.36.jpeg
+364648,01.6.13.02.06.000140,HJ. SITI SYAMSIYAH,Kp. Cigadung RT 03 RW 06 Desa Bumisari,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sukabumi,Cikidang,masjid-image/13/165/2057/01.6.13.02.06.000140/MASJID HJ SITI SYAMSIAH.jpg
+364647,01.4.13.01.36.000084,AL-HIKMAH,Kp. Pojok Rt/Rw 11/06,Masjid Jami,Jawa Barat,Kabupaten Bogor,Tanjungsari,masjid-image/13/164/2047/01.4.13.01.36.000084/WhatsApp Image 2026-09-07 at 15.17.42.jpeg
+364646,01.4.13.01.36.000083,AL MUAWANAH,Kp.Mekarsari Rt/Rw 02/01,Masjid Jami,Jawa Barat,Kabupaten Bogor,Tanjungsari,masjid-image/13/164/2047/01.4.13.01.36.000083/WhatsApp Image 2026-09-07 at 15.29.16 (1).jpeg
+364645,01.4.13.01.36.000082,NURUL IMAN,Kp.Cibungur Rt/Rw 05/03,Masjid Jami,Jawa Barat,Kabupaten Bogor,Tanjungsari,masjid-image/13/164/2047/01.4.13.01.36.000082/WhatsApp Image 2026-09-07 at 15.18.37 (1).jpeg
+364644,01.6.16.16.18.000054,BABUS SALAM,Dusun Kuripan Rt 04 Rw 04 Ds Jumeneng,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Mojokerto,Mojoanyar,
+364642,01.4.06.07.18.000004,MASJID NURUL FALAH,"dusun  II Rt.05 Rw.03 desa muara telang marga kec,sumber marga telang",Masjid Jami,Sumatera Selatan,Kabupaten Banyuasin,Sumber Marga Telang,masjid-image/6/104/7175/01.4.06.07.18.000004/masjid ku.jpeg
+364632,01.4.12.02.15.000035,AL - HAKIM,Kp. Karohek Ds. Sindangsari,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000035/MASJID AL HAKIM.jpeg
+364631,01.4.12.02.15.000034,AL - HIDAYAH,Kp. Kaduguling Rt. 006 Rw. 002 Ds. Sindangsari,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000034/MASJID AL HIDAYAH.jpeg
+364630,01.4.12.02.15.000033,AL - MUHAJIRIN,Kp. Sindang Sono Ds. Sindang Sari,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000033/MASJID AL MUHAJIRIN.jpeg
+364629,01.4.12.02.15.000032,AL - ITTIHAD,Kp. Cipeutey Rt. 010 Rw. 001 Ds. Baros,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000032/AL ITTIHAD CIPEUTEY.jpeg
+364627,01.4.13.01.02.000068,AR RAHMAN,CIBUBUR CITY BLOK A1,Masjid Jami,Jawa Barat,Kabupaten Bogor,Gunungputri,
+364625,01.4.02.07.08.000032,ISTIQLAL,DUSUN II TUNGKUSAN DESA TADUKAN RAGA,Masjid Jami,Sumatera Utara,Kabupaten Deli Serdang,Sinembah Tanjung Muda Hilir,
+364624,01.4.02.07.08.000031,BAITUSSALAM,PERUMAHAAN GRANIT RESIDENC INDAH DUSU II,Masjid Jami,Sumatera Utara,Kabupaten Deli Serdang,Sinembah Tanjung Muda Hilir,
+364623,01.4.06.06.14.000091,Masjid Al-hikmah,Jl. Palembang-Jambi KM 102 Dusun III Buma Desa Babat Ramba Jaya,Masjid Jami,Sumatera Selatan,Kabupaten Musi Banyuasin,Babat Supat,
+364622,01.4.13.27.04.000085,MIFTAHUL HUDA,Dsn. cigugur rt. 19 rw. 07 ds. campaka kec. cigugur kab. pangandaran provinsi jawa barat,Masjid Jami,Jawa Barat,Kabupaten Pangandaran,Cigugur,
+364621,01.4.13.22.03.000098,NURUL IMAN,Pondok Ungu Permai Blok CC RT. 007 RW. 010 Kelurahan Kaliabang Tengah Kecamatan Bekasi Utara Kota Bekasi,Masjid Jami,Jawa Barat,Kota Bekasi,Bekasi Utara,masjid-image/13/185/2599/01.4.13.22.03.000098/WhatsApp Image 2026-11-13 at 16.17.26.jpeg
+364620,01.4.13.22.08.000125,MIFTAHUL JANNAH,Jl. Jati Utama RT. 001 RW. 008 Jatibening II Kelurahan Jatibening Baru Kecamatan Pondok Gede,Masjid Jami,Jawa Barat,Kota Bekasi,Pondokgede,masjid-image/13/185/2604/01.4.13.22.08.000125/WhatsApp Image 2026-11-13 at 15.43.38.jpeg
+364619,01.4.14.19.01.000117,AL FAJR,Karangampel RT 01 RW 01 Kec. Kaliwungu Kab. Kudus,Masjid Jami,Jawa Tengah,Kabupaten Kudus,Kaliwungu,masjid-image/14/208/2993/01.4.14.19.01.000117/masjid alfajr kr.ampel.jpeg
+364618,01.4.14.22.04.000150,BAITURRAKHIM,Dukuh Barat Desa Plumbon Kecamatan Suruh,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.4.14.22.04.000150/BAITURRAKHIM DUKUH.jpeg
+364617,01.4.13.23.03.000068,BAITUL MU'MININ,"Perum. Diamond Lake Side, RT. 009/02 Kel. Pasir Putih Kec. Sawangan Kota Depok",Masjid Jami,Jawa Barat,Kota Depok,Sawangan,
+364615,01.4.14.22.04.000149,AL-IMAM,Dsn.Karang Salam Rt.07 Rw.02 Reksosari,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.4.14.22.04.000149/WhatsApp Image 2026-11-09 at 15.10.43(1).jpeg
+364613,01.4.16.06.13.000131,AL-HIDAYAH NURHASAN,Jln. Jambu 4 RT 024 RW 007  DUSUN SUGIHAN,Masjid Jami,Jawa Timur,Kabupaten Kediri,Grogol,masjid-image/35/3506/350613/01.5.35.06.13.000131/WhatsApp Image 2026-11-13 at 09.42.05.jpeg
+364612,01.4.14.22.04.000148,NURUSSALAM,Dsn.Karangsalam Rt.04/02 Reksosari,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Suruh,masjid-image/14/211/3035/01.4.14.22.04.000148/WhatsApp Image 2026-11-13 at 10.04.51.jpeg
+364609,01.4.13.01.15.000061,AL ITTIHAAD,"Jalan Kampung Sawah Rt 005/001 Desa Benteng ,Kecamatan Ciampea Kabupaten Bogor 16620",Masjid Jami,Jawa Barat,Kabupaten Bogor,Ciampea,
+364605,01.6.16.02.08.000107,NURUL ILMI,DKH. PURWOREJO DESA MLARAK KEC. MLARAK KAB. PONOROGO,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Ponorogo,Mlarak,masjid-image/16/231/3307/01.6.16.02.08.000107/WhatsApp Image 2026-11-12 at 15.35.20.jpeg
+364604,01.4.16.10.08.000170,BAITUNNAJAH,"Desa Parijatahwetan, Dsn. Bongkoran RT01/RW02",Masjid Jami,Jawa Timur,Kabupaten Banyuwangi,Srono,masjid-image/16/239/3494/01.4.16.10.08.000170/WhatsApp Image 2026-09-10 at 19.34.56.jpeg
+364602,01.4.12.04.24.000081,AL-HIDAYAH,KP. PANAUAN RT. 003 RW. 004 DS. TANJUNG MANIS KEC. ANYAR KAB. SERANG PROV. BANTEN,Masjid Jami,Banten,Kabupaten Serang,Anyar,masjid-image/12/159/1973/01.4.12.04.24.000081/WhatsApp Image 2026-11-12 at 13.52.34.jpeg
+364601,01.4.12.04.24.000080,AR RAHMAH,KP. PEGADUNGAN RT. 003 RW. 007 DS. ANYAR KEC. ANYAR KAB. SERANG PROV. BANTEN,Masjid Jami,Banten,Kabupaten Serang,Anyar,masjid-image/12/159/1973/01.4.12.04.24.000080/WhatsApp Image 2026-11-12 at 12.54.34.jpeg
+364600,01.3.20.05.03.000042,BAITUSSALAM,DUSUN KELINDANG DESA SUNGAI RAYA KEC. SEPAUK KAB. SINTANG,Masjid Besar,Kalimantan Barat,Kabupaten Sintang,Sepauk,
+364599,01.4.08.07.21.000101,AL HIDAYAH AL MA'SUMIYAH,Dusun Subing Putra II Desa Rajabasa Lama Kec. Labuhan Ratu,Masjid Jami,Lampung,Kabupaten Lampung Timur,Labuhan Ratu,masjid-image/8/128/1645/01.4.08.07.21.000101/MASJID AL MA'SUMIYAH.jpeg
+364598,01.4.13.11.03.000067,ASY-SYUKUR,Dusun Kebonbuah RT 03 RW 05 Desa Darmajaya,Masjid Jami,Jawa Barat,Kabupaten Sumedang,Darmaraja,masjid-image/13/174/2379/01.4.13.11.03.000067/ASY-SYUKUR.jpeg
+364597,01.6.14.06.07.000087,MASJID NU KH. HASYIM ASY'ARI PURWOREJO,Jl. Pahlawan No. 07,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Purworejo,Banyuurip,
+364596,01.4.02.21.05.000035,BABURROHMAH,"Jln Lintas Riau, Desa Sungai Korang Kecamatan Hutaraja Tinggi Kabupaten Padang Lawas",Masjid Jami,Sumatera Utara,Kabupaten Padang Lawas,Hutaraja Tinggi,
+364595,01.6.05.05.01.000113,AS-SA'ADAH,JALAN SUNGAI DAYUT RT. 13 RW. 01 DESA PEMATANG GAJAH KEC. JAMBI LUAR KOTA KAB. MUARO JAMBI,Masjid di Tempat Publik ,Jambi,Kabupaten Muaro Jambi,Jambi Luar Kota,masjid-image/5/91/1085/01.6.05.05.01.000113/Masjid As-sa'adah.jpeg
+364594,01.4.16.37.03.000061,AN NUR GREEN SEMANGGI MANGROVE,"Jl. Green Semanggi Mangrove, RT.06 RW.07 Kode Pos 60296",Masjid Jami,Jawa Timur,Kota Surabaya,Rungkut,
+364593,01.4.22.02.15.000014,AL- MUJAHIDIN,Jl. Propinsi Kal-Sel/Tim RT. 006 RW. 000,Masjid Jami,Kalimantan Selatan,Kabupaten Kotabaru,Sungai Durian,masjid-image/22/337/4747/01.4.22.02.15.000014/BBA10950-9830-41A8-9F5D-10D3BCC7298A.jpeg
+364591,01.4.16.17.09.000135,SYARIFAH YAHYA AL-GHOMADI,"Perumahan Griya Plandi Permai, Desa Plandi, Kec. Jombang, Kab. Jombang",Masjid Jami,Jawa Timur,Kabupaten Jombang,Jombang,
+364590,01.4.16.17.11.000125,BAITUR ROHIM,"Jln, KH. Abdurrohim Dsn Modo RT 003 RW 001 Ds. Mlaras kec. Sumobito kab. Jombang",Masjid Jami,Jawa Timur,Kabupaten Jombang,Sumobito,
+364589,01.4.16.17.04.000109,AL-MIFTAKHUL JANNAH,Dusun Jeruk Kuwik RT.001 RW.001 Desa Bareng Kec Bareng Kabupaten Jombang,Masjid Jami,Jawa Timur,Kabupaten Jombang,Bareng,
+364588,01.4.18.06.18.000017,BAITURRAHIM,"Jl. TGH. H. Abdurrahman Idris, RT 06 RW 02, desa Roi, Kecamatan Palibelo, Kabupaten  Bima",Masjid Jami,Nusa Tenggara Barat,Kabupaten Bima,Palibelo,masjid-image/18/282/4098/01.4.18.06.18.000017/WhatsApp Image 2026-11-12 at 10.25.29.jpeg
+364587,01.6.12.07.01.000165,SYUBBAN,Jl. Tb. Ma'mun No. 16 Kaujon Kelurahan Serang Kecamatan Serang Kota Serang 42111,Masjid di Tempat Publik ,Banten,Kota Serang,Serang,
+364586,01.4.12.05.12.000026,AL-MUHAJIRIN BARATA,Jl. Barata Raya RT.007/07 Kel. Karang Tengah kec. karang Tengah Kota Tangerang Prov. Banten,Masjid Jami,Banten,Kota Tangerang,Karang Tengah,masjid-image/12/160/1989/01.4.12.05.12.000026/IMG_20261112_092340_195_1@1712239631.jpg
+364585,01.4.08.06.04.000058,AL - AMIN,JL RAYA GUNUNG MEGANG PEKON GUNUNG MEGANG,Masjid Jami,Lampung,Kabupaten Tanggamus,Pulau Panggung,masjid-image/8/127/1608/01.4.08.06.04.000058/WhatsApp Image 2026-11-12 at 09.11.00.jpeg
+364584,01.4.08.07.06.000088,AL-MU'MIN,Desa Batangharjo,Masjid Jami,Lampung,Kabupaten Lampung Timur,Batanghari,
+364583,01.4.14.15.02.000124,AL-MU'ARIF,Dsn. Ngenden RT.01 RW.02 Ds. Gunungtumpeng Kec. Karangrayung Kab. Grobogan Jawa Tengah,Masjid Jami,Jawa Tengah,Kabupaten Grobogan,Karangrayung,masjid-image/14/204/2924/01.4.14.15.02.000124/masjid AL-MU'ARIF1.jpeg
+364582,01.4.25.06.07.000030,AD-DIIN,Desa moahino Kecamatan Wita Ponda Kabupaten Morowali,Masjid Jami,Sulawesi Tengah,Kabupaten Morowali,Wita Ponda,
+364581,01.4.08.06.04.000057,MANSURIN,DUSUN TALANG OGAN PEKON TALANG BERINGIN,Masjid Jami,Lampung,Kabupaten Tanggamus,Pulau Panggung,masjid-image/8/127/1608/01.4.08.06.04.000057/WhatsApp Image 2026-11-12 at 08.29.11.jpeg
+364580,01.4.12.08.01.000033,AL MADANI,"Jl. Widya Kencana, BSD Kencana Loka 12.5 Ciater",Masjid Jami,Banten,Kota Tangerang Selatan,Serpong,
+364579,01.4.14.10.26.000120,AR RAHMAN,Jetis Jetis Klaten Selatan,Masjid Jami,Jawa Tengah,Kabupaten Klaten,Klaten Selatan,
+364577,01.4.16.25.05.000067,NUR ROHMAH,Desa Duduksampeyan RT.007 RW.004,Masjid Jami,Jawa Timur,Kabupaten Gresik,Duduksampeyan,masjid-image/16/254/3806/01.4.16.25.05.000067/Cuplikan layar 2026-11-12 074314.png
+364574,01.4.13.01.09.000105,AL ISTIQOMAH,Kp. Tegal Panjang RT 001/006 Desa Sukamulya Kec. Sukamakmur Kab..Bogor,Masjid Jami,Jawa Barat,Kabupaten Bogor,Sukamakmur,
+364572,01.4.21.05.05.000128,DARUL MU'MININ,Jalan Parang Kampeng RT.22 RW.07 Kel. Lanjas Kec. Teweh Tengah Kab. Barito Utara Prov. Kalimantan Tengah,Masjid Jami,Kalimantan Tengah,Kabupaten Barito Utara,Teweh Tengah,masjid-image/21/326/4636/01.4.21.05.05.000128/WhatsApp Image 2026-11-10 at 08.34.14 (1).jpeg
+364571,01.4.13.01.29.000052,al-istiqomah,"Jl. Anggrek II RT01/RW10, Perumahan Bumi Panggugah, Desa Ciomas, Kecamatan Ciomas, Kabupaten Bogor",Masjid Jami,Jawa Barat,Kabupaten Bogor,Ciomas,
+364570,01.4.14.24.05.000074,BAITUL HASANAH,RT 004 RW 001 Dusun Glompong Ds. Kalirejo,Masjid Jami,Jawa Tengah,Kabupaten Kendal,Singorojo,masjid-image/14/213/3075/01.4.14.24.05.000074/WhatsApp Image 2026-11-11 at 09.40.27.jpeg
+364569,01.4.13.10.03.000137,MASJID AL BAROKAH,Blok Malongpong RT. 021 RW. 006 Desa Sukasari Kec. Cikijing Kab. Majalengka,Masjid Jami,Jawa Barat,Kabupaten Majalengka,Cikijing,masjid-image/13/173/2353/01.4.13.10.03.000137/Mesjid Al- Barokah.jpeg
+364568,01.4.16.21.14.000056,BAITUL MUCHLASIN,"Dusun Sumber 3, RT 007 RW 003 DESA SUMBER KECAMATAN PANGKUR",Masjid Jami,Jawa Timur,Kabupaten Ngawi,Pangkur,masjid-image/16/250/3722/01.4.16.21.14.000056/WhatsApp Image 2026-08-06 at 09.04.24.jpeg
+364567,01.4.14.07.09.000170,AL HAMDAN,Mirombo RT 05 RW 01 Rojoimo Wonosobo,Masjid Jami,Jawa Tengah,Kabupaten Wonosobo,Wonosobo,masjid-image/14/196/2776/01.4.14.07.09.000170/Tampak Depan.jpg
+364566,01.4.14.07.09.000169,AL HAMDAN,Mirombo RT 05 RW 01 Rojoimo Wonosobo,Masjid Jami,Jawa Tengah,Kabupaten Wonosobo,Wonosobo,masjid-image/14/196/2776/01.4.14.07.09.000169/Tampak Depan.jpg
+364565,01.6.16.29.18.000087,BAITURRAHMAN,Dusun Gunung Rt. 022 Rw. 008 Desa Bicabbi Kec. Dungkek Kab. Sumenep,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Sumenep,Dungkek,
+364564,01.6.26.10.06.000050,IMAM AHMAD,"Jl. Panaikang, Desa Bowong Cindea, Kecamatan Bungoro Pangkep",Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Pangkajene dan Kepulauan,Bungoro,masjid-image/26/393/5402/01.6.26.10.06.000050/WhatsApp Image 2026-11-11 at 14.07.44.jpeg
+364563,01.6.16.29.26.000032,NURUL KAROMAH,Dusun Peddu Rt. 004 Rw. 002 Desa Larangan Barma Kec. Batuputih Kab. Sumenep,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Sumenep,Batuputih,
+364562,01.4.02.10.06.000059,ARIFIN TANJUNG HARAPAN,TANJUNG HARAPAN,Masjid Jami,Sumatera Utara,Kabupaten Labuhanbatu,Pangkatan,masjid-image/2/33/468/01.4.02.10.06.000059/WhatsApp Image 2026-11-05 at 09.40.32.jpeg
+364561,01.4.05.08.10.000016,Masjid ja'mi an-nur,Kampung Baru RT 010 Sepunggur,Masjid Jami,Jambi,Kabupaten Bungo,Batin II Babeko,
+364560,01.6.03.10.09.000015,AL-MIFTAH SOPAN JAYA,"Jalan Poros Sopan Jaya Sungkai, nomor 187 Jorong SOpan Jaya",Masjid di Tempat Publik ,Sumatera Barat,Kabupaten Dharmasraya,Padang Laweh,
+364559,01.4.13.27.07.000139,AZABI,Dusun Kedungwuluh Rt 14 Rw 04 Desa Panyutran Kec Padaherang Kab Pangandran,Masjid Jami,Jawa Barat,Kabupaten Pangandaran,Padaherang,masjid-image/13/510/6962/01.4.13.27.07.000139/WhatsApp Image 2026-11-11 at 09.19.28.jpeg
+364558,01.4.02.27.07.000031,AL-BASYIR,Jl. Gurilla Gg. Pisang Raja,Masjid Jami,Sumatera Utara,Kota Pematangsiantar,Siantar Sitalasari,
+364557,01.4.13.02.05.000113,AL-FALLAH,Kp. Bantar kalapa RT 002 RW 010 Desa Pasirbaru Kecamatan Cisolok Kabupaten Sukabumi Jawa Barat,Masjid Jami,Jawa Barat,Kabupaten Sukabumi,Cisolok,masjid-image/13/165/2056/01.4.13.02.05.000113/WhatsApp Image 2026-11-11 at 10.36.18.jpeg
+364556,01.4.13.27.07.000138,AL PURQON,Dsn Kedungwuluh  Rt 17 Rw 04 Desa Panyutran Kec Padaherang Kab Pangandran Prop Jawa Barat,Masjid Jami,Jawa Barat,Kabupaten Pangandaran,Padaherang,masjid-image/13/510/6962/01.4.13.27.07.000138/WhatsApp Image 2026-11-11 at 09.19.48.jpeg
+364555,01.4.10.06.11.000161,AL IKHLAS GREEN VILLE,Perum Cipta Green Ville - Amalfi Kelurahan Tembesi Kecamatan Sagulung Kota Batam Provinsi Kepulauan Riau,Masjid Jami,Kepulauan Riau,Kota Batam,Sagulung,masjid-image/10/148/1808/01.4.10.06.11.000161/fhoto masjid_compressed.pdf
+364554,01.4.13.17.13.000218,AL-MUSYA'ADAH,Kp. Maruyung RT. 01/12,Masjid Jami,Jawa Barat,Kabupaten Bandung Barat,Rongga,masjid-image/13/180/2546/01.4.13.17.13.000218/WhatsApp Image 2026-11-08 at 15.54.16 (1).jpeg
+364553,01.4.27.04.07.000045,AL-HIJRAH,JL. POROS BAU-BAU PASARWAJO KELURAHAN WAKOKO KECAMATAN PASARWAJO KAB. BUTON SULAWESI TENGGARA,Masjid Jami,Sulawesi Tenggara,Kabupaten Buton,Pasarwajo,
+364552,01.6.23.07.05.000171,NURUL IKHLAS,Jl. Duatan B Sakai Gg. Merdeka RT. 65,Masjid di Tempat Publik ,Kalimantan Timur,Kota Balikpapan,Balikpapan Selatan,
+364551,01.4.16.22.20.000060,AL BAARI',JL. PANDE BESI RT. 003 RW. 001 DESA KEDATON KEC. KAPAS KAB. BOJONEGORO,Masjid Jami,Jawa Timur,Kabupaten Bojonegoro,Kapas,masjid-image/16/251/3747/01.4.16.22.20.000060/MASJID AL BARI'.jpeg
+364550,01.4.12.08.04.000101,AL MUSTHOFA,Jl. Taman Fasco No. 17 Blok A7 Serua Ciputat Kota Tangerang Selatan,Masjid Jami,Banten,Kota Tangerang Selatan,Ciputat,
+364549,01.6.08.13.11.000107,AL-MUKMIN,"JL. BUMI HARTA RT.06 LK.I , WAY KANDIS",Masjid di Tempat Publik ,Lampung,Kota Bandar Lampung,Tanjung Senang,masjid-image/18/1871/187111/01.7.18.71.11.000004/Musholla_al_mukmin_WK.jpg
+364548,01.4.15.02.12.000268,BAITUSSALAM,Tegal Tamanan,Masjid Jami,Daerah Istimewa Yogyakarta,Kabupaten Bantul,Banguntapan,
+364547,01.4.16.22.20.000059,SUNAN KALIJOGO,RT. 11 RW. 002 DESA KEDATON KEC. KAPAS KAB. BOJONEGORO,Masjid Jami,Jawa Timur,Kabupaten Bojonegoro,Kapas,masjid-image/16/251/3747/01.4.16.22.20.000059/MASJID SUNAN KALIJOGO.jpeg
+364546,01.4.08.09.01.000286,AL ZAKARIA,Kompleks Perumahan Grand Esha  Desa Kurungan Nyawa,Masjid Jami,Lampung,Kabupaten Pesawaran,Gedong Tataan,masjid-image/8/130/1663/01.4.08.09.01.000286/Fhoto 1.jpeg
+364545,01.6.32.29.03.000039,NUR AMIR,Jalan Hanurata Holtekamp,Masjid di Tempat Publik ,Papua,Kota Jayapura,Abepura,masjid-image/32/479/6494/01.6.32.29.03.000039/WhatsApp Image 2026-11-11 at 08.05.53.jpeg
+364544,01.4.16.10.16.000089,AL-IKHLAS,PERUMAHAN KEBALENAN BARU 2,Masjid Jami,Jawa Timur,Kabupaten Banyuwangi,Banyuwangi,
+364543,01.6.03.01.11.000038,AL-FIRDAUS,"AIR DINGIN, BUKIT BUAI",Masjid di Tempat Publik ,Sumatera Barat,Kabupaten Pesisir Selatan,Basa Ampek Balai Tapan,
+364542,01.6.21.01.02.000182,AL-KHOIR,Jl. A.Yani KM.09 Rt.32 Rw.01 Kel. Baru Kec. Arut Selatan Kab. Kotawaringin Barat Prov. Kalimantan Tengah,Masjid di Tempat Publik ,Kalimantan Tengah,Kabupaten Kotawaringin Barat,Arut Selatan,masjid-image/21/322/4592/01.6.21.01.02.000182/foto masjid al khoir_page-0001.jpg
+364541,01.4.04.06.03.000082,ISTIQOMATUDDIN,Jalan Batako Dusun Pasir Jambu RT 001/ RW 001,Masjid Jami,Riau,Kabupaten Rokan Hulu,Rambah,
+364540,01.4.13.16.09.000114,AR-RAHMAN,KP.CIBEUREUM RT 001 RW 004 DESA MEKARMUKTI,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Cikarang Utara,masjid-image/13/179/2519/01.4.13.16.09.000114/WhatsApp Image 2026-11-10 at 14.23.50.jpeg
+364539,01.6.14.10.21.000100,NUR HIDAYAH,DK. Dukuh Rt. 020 Rw. 005 Keputran Kemalang Klaten,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Klaten,Kemalang,masjid-image/14/199/2843/01.6.14.10.21.000100/WhatsApp Image 2026-11-10 at 14.00.27.jpeg
+364538,01.4.14.14.04.000260,THORIQON ILAL JANNAH,DK GANDIL RT/RW : 08/00,Masjid Jami,Jawa Tengah,Kabupaten Sragen,Kedawung,masjid-image/14/203/2906/01.4.14.14.04.000260/1_.jpeg
+364537,01.6.26.02.01.000150,"MASJID AG. PROF. DR. KH. M. RAFI'I YUNUS MARTAN, M.A",Dusun Galung Beru,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Bulukumba,Gantarang,
+364536,01.4.13.20.16.000148,Al-Mubarak,Jl.Sukapura Rt.05 Rw.01 Kelurahan Sukapura Kecamatan Kiaracondong,Masjid Jami,Jawa Barat,Kota Bandung,Kiaracondong,
+364535,01.4.02.03.04.000050,NURUL IMAN,JALAN .SIDIMPUAN-TARUTUNG,Masjid Jami,Sumatera Utara,Kabupaten Tapanuli Selatan,Sipirok,
+364534,01.4.16.17.02.000100,AL HASAN,DUSUN SIDOMULYO RT 05 RW 05 DESA PUCANGRO KECAMATAN GUDO KABUPATEN JOMBANG,Masjid Jami,Jawa Timur,Kabupaten Jombang,Gudo,
+364533,01.4.16.17.02.000099,AT-TAQWA,DUSUN PUCANGRO RT 01 RW 02 DESA PUCANGRO KECAMATAN GUDO KABUPATEN JOMBANG,Masjid Jami,Jawa Timur,Kabupaten Jombang,Gudo,
+364532,01.6.13.08.27.000014,MASJID RAUDLATUL MUTA'ALIMIN,Dusun Puhun Kampung Cikahuripan RT. 02 RW. 02 Desa Cipancur Kecamatan Kalimanggis Kab. Kuningan,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Kuningan,Kalimanggis,masjid-image/13/171/2305/01.6.13.08.27.000014/IMG-20261110-WA0004.jpg
+364531,01.4.16.17.02.000098,KH. MUCHSIN ACHMADI,DUSUN GAMONGAN RT 01 RW 01 DESA PUCANGRO KECAMATAN GUDO KABUPATEN JOMBANG,Masjid Jami,Jawa Timur,Kabupaten Jombang,Gudo,
+364530,01.4.16.17.02.000097,AL BAROKAH,DUSUN SIDOMULYO RT 07 RW 05 DESA PUCANGRO KECAMATAN GUDO KABUPATEN JOMBANG,Masjid Jami,Jawa Timur,Kabupaten Jombang,Gudo,
+364529,01.4.16.29.12.000130,ZAINUL MUTTAQIEN,Jl. KH. Ahmad Zaini Dusun Naikan RT 004 RW 002 Desa Tambaagung Timur Kec. Ambunten Kab. Sumenep,Masjid Jami,Jawa Timur,Kabupaten Sumenep,Ambunten,
+364528,01.4.13.17.01.000504,NURUL IMAN,KP. PAMECELAN RT 02 RW 05 DS. SUKAJAYA KEC. LEMBANG KAB. BANDUNG BARAT,Masjid Jami,Jawa Barat,Kabupaten Bandung Barat,Lembang,masjid-image/13/180/2534/01.4.13.17.01.000504/MJD NURUL IMAN SUKAJAYA.jpg
+364527,01.4.08.03.10.000137,NURUL IMAN MULANG MAYA,Desa Mulang Maya Kec. Kotabumi Selatan Kab. Lampung Utara,Masjid Jami,Lampung,Kabupaten Lampung Utara,Kotabumi Selatan,
+364526,01.4.14.13.15.000293,AL-IKHLAS,"Pentukrejo RT 03 RW 09 Desa Pojok, Kecamatan Mojogedang, Kabupaten Karanganyar 57752 Provinsi Jawa Tengah",Masjid Jami,Jawa Tengah,Kabupaten Karanganyar,Mojogedang,masjid-image/14/202/2900/01.4.14.13.15.000293/AL IKHLAS.jpeg
+364525,01.4.12.04.19.000062,BAITURRAHMAN,Kp. Masigit RT. 014 RW. 005 Desa Carenang Udik,Masjid Jami,Banten,Kabupaten Serang,Kopo,masjid-image/12/159/1968/01.4.12.04.19.000062/WhatsApp Image 2026-11-10 at 10.23.53.jpeg
+364524,01.6.10.07.03.000021,AS SALAM,Sungai Ladi RT 002 RW 003 Kampung Bugis Tanjungpinang Kota,Masjid di Tempat Publik ,Kepulauan Riau,Kota Tanjung Pinang,Tanjung Pinang Kota,masjid-image/10/149/1812/01.6.10.07.03.000021/masjid assalam.jpeg
+364523,01.4.13.15.25.000134,BAITTURROHMAH,Kp.Sukaseuri Barat Dusun II. RT.008 RW.003 Desa Sarimulya Kec.Kota Baru Kab. Karawang,Masjid Jami,Jawa Barat,Kabupaten Karawang,Kota Baru,masjid-image/13/178/2505/01.4.13.15.25.000134/WhatsApp Image 2026-11-10 at 09.39.09.jpeg
+364522,01.4.13.01.36.000081,AL-HIDAYAH,Kp. Tegal Asem Rt 022 Rw 11,Masjid Jami,Jawa Barat,Kabupaten Bogor,Tanjungsari,masjid-image/13/164/2047/01.4.13.01.36.000081/WhatsApp Image 2026-09-08 at 09.49.38.jpeg
+364521,01.4.20.12.01.000315,ANSHORUL MUSTHOFA,"DUSUN KERAMAT 1. GANG MANFAAT,RT.19,RW01.",Masjid Jami,Kalimantan Barat,Kabupaten Kubu Raya,Sungai Raya,masjid-image/20/319/4571/01.4.20.12.01.000315/1.jpeg
+364520,01.4.13.24.01.000222,AL-IKHLAS,"Jl. Bukit Pelangi Cibogo Rt. 07 Rw. 06 Kel. Leuwigajah Kec, Cimahi Selatan Kota Cimahi Prov. Jawa Barat",Masjid Jami,Jawa Barat,Kota Cimahi,Cimahi Selatan,masjid-image/32/3277/327701/01.5.32.77.01.000220/Al-Ikhlas Bukit Pelangi ft 1.jpeg
+364519,01.4.14.22.02.000130,DARUSSALAM,DSN KUNCEN RT 17 RW 03,Masjid Jami,Jawa Tengah,Kabupaten Semarang,Tengaran,
+364518,01.4.22.07.09.000026,ZAINAL MUHIBBIN,Desa Dusun Ruhuyan,Masjid Jami,Kalimantan Selatan,Kabupaten Hulu Sungai Tengah,Hantakan,
+364517,01.6.16.07.05.000145,AL MUTTAQIN,Dusun Wonorejo RT. 31 RW. 04,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Malang,Dampit,masjid-image/16/236/3406/01.6.16.07.05.000145/MASJID AL MUTAQIN 1.jpeg
+364516,01.6.03.18.02.000048,DARUSSALAM,Jln Bidadari RT/RW.004/001,Masjid di Tempat Publik ,Sumatera Barat,Kota Payakumbuh,Payakumbuh Utara,masjid-image/3/74/869/01.6.03.18.02.000048/Darussalam 2.png
+364515,01.4.23.05.02.000041,SAMSI NOOR,"Jl. Ahmad Yani, Desa Karya Bhakti kec. Muara Wahau kab. Kutai Timur",Masjid Jami,Kalimantan Timur,Kabupaten Kutai Timur,Muara Wahau,masjid-image/23/353/4936/01.4.23.05.02.000041/MASJID SAMSI NOOR.jpeg
+364514,01.4.30.01.03.000015,AL-IKHLAS,Desa Administratif Besi,Masjid Jami,Maluku,Kabupaten Maluku Tengah,Seram Utara,masjid-image/30/431/5929/01.4.30.01.03.000015/WhatsApp Image 2026-11-10 at 08.43.48.jpeg
+364513,01.4.18.03.17.000042,FATHUL JANNAH,Dusun Mungguk Desa Tirtanadi Kec. Labuhan Haji Kab. Lombok Timur,Masjid Jami,Nusa Tenggara Barat,Kabupaten Lombok Timur,Labuhan Haji,
+364512,01.4.31.04.29.000001,NURUL AMIN,Desa Susepe Kec. Obi Timur,Masjid Jami,Maluku Utara,Kabupaten Halmahera Selatan,Obi Timur,masjid-image/82/8204/820429/01.5.82.04.29.000001/Foto Masjid Obi Timur Ds Sosepe.jpeg
+364511,01.6.26.10.12.000030,NURUL YAQIN,"Kampung Passampakan, Desa Bantimurung, Kecamatan Tondong Tallasa, Pangkep",Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Pangkajene dan Kepulauan,Tondong Tallasa,masjid-image/26/393/5408/01.6.26.10.12.000030/WhatsApp Image 2026-11-09 at 12.15.38(1).jpeg
+364510,01.4.14.30.03.000074,AL HIDAYAH,Panjang Baru RW 07 Gelangan,Masjid Jami,Jawa Tengah,Kota Magelang,Magelang Tengah,
+364509,01.4.16.19.13.000115,MIFTAHUS SA'ADAH,JL. WINONG RT.015 RW.003 DS. KREBET,Masjid Jami,Jawa Timur,Kabupaten Madiun,Pilangkenceng,
+364508,01.6.13.15.26.000115,BAITUS SA'ID,Benggol RT 04 RW 01 Pondok Pesantren Hidayatullah Karawang,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Karawang,Karawang Timur,masjid-image/13/178/2506/01.6.13.15.26.000115/Screenshot 2026-11-09 133501.png
+364507,01.4.13.16.02.000111,AL IKHLAS,Jalan Babelan Pesona Casa Bella kp.Poncol Rt.004 Rw.004 Desa Babelan kota kecamatan Babelan kab.Bekasi Provinsi jawa barat,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Babelan,masjid-image/13/179/2512/01.4.13.16.02.000111/WhatsApp Image 2026-11-09 at 13.31.35.jpeg
+364506,01.4.20.06.03.000011,AL IKHLAS,DUSUN KIRIN NANGKA,Masjid Jami,Kalimantan Barat,Kabupaten Kapuas Hulu,Embaloh Hilir,
+364505,01.4.24.01.12.000013,RAHMATAN LIL ALAMIN,Desa Kolinganga'an,Masjid Jami,Sulawesi Utara,Kabupaten Bolaang Mongondow,Bilalang,
+364504,01.4.24.01.12.000012,AN-NUR,Desa Tudu Aog Baru,Masjid Jami,Sulawesi Utara,Kabupaten Bolaang Mongondow,Bilalang,
+364503,01.4.24.01.12.000011,NURUL HAQ,Desa Apado,Masjid Jami,Sulawesi Utara,Kabupaten Bolaang Mongondow,Bilalang,
+364502,01.4.24.01.12.000010,AT-TAQWA 1,Desa Bilalang Baru,Masjid Jami,Sulawesi Utara,Kabupaten Bolaang Mongondow,Bilalang,
+364501,01.4.06.10.01.000042,AL- HUSEIN,Desa Tanabang Ilir,Masjid Jami,Sumatera Selatan,Kabupaten Ogan Ilir,Muara Kuang,masjid-image/6/107/1323/01.4.06.10.01.000042/WhatsApp Image 2026-11-09 at 12.15.57.jpeg
+364500,01.4.04.07.05.000113,AL-HUDA,JL. LINTAS TANJUNG MEDAN DUSUN MURINI,Masjid Jami,Riau,Kabupaten Rokan Hilir,Bagansinembah,masjid-image/14/1407/140705/01.5.14.07.05.000108/WhatsApp Image 2026-11-09 at 13.44.54.jpeg
+364499,01.6.32.29.05.000013,AS-SALWA,Belakang Kantor PTUN Waena,Masjid di Tempat Publik ,Papua,Kota Jayapura,Heram,masjid-image/32/479/6496/01.6.32.29.05.000013/WhatsApp Image 2026-11-09 at 10.57.58.jpeg
+364498,01.4.25.06.01.000033,DARUL MUTTAQIN,Jln Lingkar KTM Fonuasingko Bente,Masjid Jami,Sulawesi Tengah,Kabupaten Morowali,Bungku Tengah,
+364497,01.4.08.07.07.000120,AL QOIRIYAH,Dusun IV Bangunrejo,Masjid Jami,Lampung,Kabupaten Lampung Timur,Way Jepara,
+364496,01.4.13.22.03.000097,AT TA'AWUN,Jalan Danau Toba Raya Perumahan SBS RT 012 RW 007 Kelurahan Harapan Jaya Kecamatan Bekasi Utara Kota Bekasi,Masjid Jami,Jawa Barat,Kota Bekasi,Bekasi Utara,masjid-image/13/185/2599/01.4.13.22.03.000097/Masjid Attaawun - Sekretariat Attaawun.jpg
+364495,01.4.16.10.23.000079,AL BAROKAH,Dusun Blokagung RT.05 RW.04,Masjid Jami,Jawa Timur,Kabupaten Banyuwangi,Tegalsari,masjid-image/16/239/3509/01.4.16.10.23.000079/albarokah.png
+364494,01.6.15.03.08.000150,AN NUR,"Ngebrak Barat, Semanu",Masjid di Tempat Publik ,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul,Semanu,masjid-image/34/3403/340308/01.7.34.03.08.000147/14a43ac426612e910cf9fd1a54a4a712.jpeg
+364493,01.4.20.12.04.000017,AL WATHONI,Dusun Banyu Manik RT 008 RW 004 Desa Sungai Radak Satu Kecamatan Terentang Kabupaten Kubu Raya Kalimantan Barat,Masjid Jami,Kalimantan Barat,Kabupaten Kubu Raya,Terentang,masjid-image/20/319/4574/01.4.20.12.04.000017/WhatsApp Image 2026-11-09 at 11.03.47.jpeg
+364491,01.4.14.14.10.000140,AL-IKHLAS,"Jl. Tidar No. 02, RT. 14 RW. 05,  Sragen Manggis, Sragen Wetan",Masjid Jami,Jawa Tengah,Kabupaten Sragen,Sragen,masjid-image/14/203/2912/01.4.14.14.10.000140/WhatsApp Image 2026-11-09 at 10.21.46.jpeg
+364490,01.4.24.01.12.000009,AL-IKHLAS,Desa Bilalang 3 Utara,Masjid Jami,Sulawesi Utara,Kabupaten Bolaang Mongondow,Bilalang,masjid-image/24/358/4986/01.4.24.01.12.000009/WhatsApp Image 2026-11-09 at 11.33.15.jpeg
+364489,01.4.13.11.15.000274,AT TIIN,Dsn. Sukanegla RT 03 RW 05 Desa Hegarmanah,Masjid Jami,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.4.13.11.15.000274/WhatsApp Image 2026-11-09 at 10.03.50.jpeg
+364488,01.4.14.14.09.000164,AL HIDAYAH,"Plosorejo Rt 18, Guworejo",Masjid Jami,Jawa Tengah,Kabupaten Sragen,Karangmalang,
+364487,01.6.07.10.01.000155,AL-MUKHLISIN,JL. Raden Fatah RT 52 RW 03,Masjid di Tempat Publik ,Bengkulu,Kota Bengkulu,Selebar,
+364486,01.4.24.01.12.000008,NURJANNAH,Desa Biloalang 3 utara,Masjid Jami,Sulawesi Utara,Kabupaten Bolaang Mongondow,Bilalang,masjid-image/24/358/4986/01.4.24.01.12.000008/WhatsApp Image 2026-11-09 at 10.50.38.jpeg
+364485,01.4.13.05.12.000175,AS-SYATIBI,Kp.Karyasari RT 02 RW 04 Desa Karyamukti Kec.Cibatu Kab.Garut,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Garut,Cibatu,
+364484,01.4.16.17.08.000107,AL ADNANI,DSN. KAYANGAN RT. 001 RW. 002 DESA KAYANGAN KECAMATAN DIWEK KABUPATEN JOMBANG,Masjid Jami,Jawa Timur,Kabupaten Jombang,Diwek,
+364483,01.4.12.05.08.000048,SULLAMUTTAUFIQ,Kp. Gebang RT.001/002 Kel. Gebang Raya Kec. Periuk Kota Tangerang Prov. Banten,Masjid Jami,Banten,Kota Tangerang,Periuk,
+364482,01.4.19.15.04.000019,AL - MUSYAWARAH,"Laba Watu Wangka, Desa Golo Ndaring",Masjid Jami,Nusa Tenggara Timur,Kabupaten Manggarai Barat,Sano Nggoang,
+364481,01.4.12.04.02.000091,GWI,PERUMAHAN GRIYA WARINGIN INDAH (GWI ESTATES) JL. RAYA WARINGINKURUNG DS. SUKADALEM KEC. WARINGINKURUNG KAB. SERANG PROV. BANTEN,Masjid Jami,Banten,Kabupaten Serang,Waringinkurung,masjid-image/12/159/1951/01.4.12.04.02.000091/WhatsApp Image 2026-11-09 at 08.58.04.jpeg
+364480,01.4.25.06.09.000010,NURUL IMAN,Jl. Trans sulawesi Desa Lahuafu,Masjid Jami,Sulawesi Tengah,Kabupaten Morowali,Bungku Timur,
+364479,01.6.23.06.04.000068,HUSNUL KHOTIMAH,RT. 01 BUKIT RAYA,Masjid di Tempat Publik ,Kalimantan Timur,Kabupaten Penajam Paser Utara,Sepaku,masjid-image/64/6409/640904/01.7.64.09.04.000061/WhatsApp Image 2026-10-01 at 10.20.15.jpeg
+364477,01.4.16.10.21.000107,NURUL MU'MININ,DSN. BULUPAYUNG RT 003 RW 003,Masjid Jami,Jawa Timur,Kabupaten Banyuwangi,Kalipuro,
+364476,01.4.26.13.10.000096,AL-MU'MINUN,Desa Tellesang Kec. Pitumpanua Kab. Wajo,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Wajo,Pitumpanua,
+364475,01.4.13.22.10.000093,ASY-SYAHID,Jl. H. Arsad RT 004/004 Kelurahan. Jati luhur Kec. Jatiasih Kota Bekasi,Masjid Jami,Jawa Barat,Kota Bekasi,Jatiasih,masjid-image/13/185/2606/01.4.13.22.10.000093/WhatsApp Image 2026-11-09 at 07.49.30.jpeg
+364474,01.4.18.10.04.000010,AL - HUDA,Jln. Gaja Mada Rt. 7 Rw. 03 Lingk. Karara Kel. Monggonao Kec. Mpunda Kota Bima,Masjid Jami,Nusa Tenggara Barat,Kota Bima,Mpunda,masjid-image/18/286/4121/01.4.18.10.04.000010/WhatsApp Image 2026-11-02 at 14.16.22.jpeg
+364473,01.4.12.02.15.000031,AT - TAIBIN,Kp. Munjul Tengah Rt. 07 Rw. 02 Ds. Baros,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000031/MASJID AT TAIBIN.jpeg
+364472,01.4.12.02.15.000030,AL - MUKMIN,Kp. Andihiang Tengah Rt. 11 Rw. 02 Ds. Baros,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000030/MASJID AL MUKMIN.jpeg
+364471,01.4.12.02.15.000029,HIDAYAH ISLAMIYAH,Kp. Pasir Kopo Rt. 14 Rw. 001 Ds. Baros,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000029/MASJID HIDAYAH ISLAMIAYAH.jpeg
+364470,01.4.12.02.15.000028,NURUL IMAN,Kp. Salakbala Rt. 04 Rw. 01 Ds. Pasir Tangkil,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000028/MASJID NURUL IMAN.jpeg
+364469,01.4.16.17.01.000047,AL HIKMAH,DUSUN TRONYOK DESA GLAGAHAN RT 01 RW 01 PERAK JOMBANG,Masjid Jami,Jawa Timur,Kabupaten Jombang,Perak,
+364468,01.4.14.33.07.000073,AT TAQWA PDM KOTA SEMARANG,JL. WONODRI BARU RAYA RT 04/02 SEMARANG SELATAN,Masjid Jami,Jawa Tengah,Kota Semarang,Semarang Selatan,masjid-image/14/222/3192/01.4.14.33.07.000073/MASJID ATTAQWA.jpeg
+364467,01.4.13.22.12.000056,MASJID BAITI JANNATI,"Jalan Al-Ikhlas IV RT.06/RW.03 No.73A, Jatimurni, Pondok Melati, Kota bekasi",Masjid Jami,Jawa Barat,Kota Bekasi,Pondokmelati,masjid-image/13/185/2608/01.4.13.22.12.000056/foto masjid 2.jpeg
+364466,01.4.16.22.20.000058,AT TAQWA,DESA SEMENPINGGIR RT. 021 RW. 001 KEC. KAPAS KAB. BOJONEGORO,Masjid Jami,Jawa Timur,Kabupaten Bojonegoro,Kapas,
+364465,01.4.16.25.04.000124,AL-FALAH,Dusun Paras Desa Sirnoboyo,Masjid Jami,Jawa Timur,Kabupaten Gresik,Benjeng,masjid-image/16/254/3805/01.4.16.25.04.000124/Cuplikan layar 2026-11-06 140746.png
+364464,01.6.14.30.01.000063,MASJID QUR'AN (MASJIDQU),Jl. Sunan Giri Jurangombo Selatan,Masjid di Tempat Publik ,Jawa Tengah,Kota Magelang,Magelang Selatan,masjid-image/14/219/3174/01.6.14.30.01.000063/WhatsApp Image 2026-10-29 at 14.04.39.jpeg
+364463,01.4.16.05.22.000024,DAARUSSALAM,DSN JERUK RT 01 RW 04 DESA MANDESAN,Masjid Jami,Jawa Timur,Kabupaten Blitar,Selopuro,masjid-image/16/234/3375/01.4.16.05.22.000024/WhatsApp Image 2026-11-06 at 11.41.18.jpeg
+364460,01.6.08.07.14.000034,AL ISTIQOMAH,Dusun II Repeng Desa Bumi Tinggi,Masjid di Tempat Publik ,Lampung,Kabupaten Lampung Timur,Bumi Agung,
+364459,01.4.14.14.03.000293,AT TAQWA,Ngasinan Kulon  RT.18 Gebang Masaran,Masjid Jami,Jawa Tengah,Kabupaten Sragen,Masaran,masjid-image/14/203/2905/01.4.14.14.03.000293/WhatsApp Image 2026-11-06 at 10.34.40.jpeg
+364458,01.6.12.07.05.000077,IRSYADUL MUSLIMIN,Jl. Raya Pandeglang RT/RW 005/001 Kelurahan Dalung Kecamatan Cipocok Jaya Kota Serang 42127,Masjid di Tempat Publik ,Banten,Kota Serang,Cipocok Jaya,
+364457,01.4.16.22.20.000057,BAITUR ROZIKIN,JL. RAJEKWESI GG KATES,Masjid Jami,Jawa Timur,Kabupaten Bojonegoro,Kapas,
+364456,01.4.16.22.20.000056,AT TAQWA,JALAN GROBOKAN 2 RT. 002 RW. 001 DESA TAPELAN KEC. KAPAS KAB. BOJONEGORO,Masjid Jami,Jawa Timur,Kabupaten Bojonegoro,Kapas,
+364455,01.4.12.02.15.000027,A -JARIYAH,Kp. Pasir Tangkil Rt. 03 Rw 01 Ds. Pasirtangkil,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000027/MASJID AL - JARIYAH.jpeg
+364454,01.4.08.10.07.000119,NURUL TAQWA,Desa Muara Tenang RT/RW 016/005 Kecamatan Tanjung Raya Kabupaten Mesuji,Masjid Jami,Lampung,Kabupaten Mesuji,Tanjung Raya,
+364453,01.4.16.17.08.000106,BAITUL MUTTAQIN,DUSUN PANDANWANGI RT. 17 RW. 05 DESA PANDANWANGI KECAMATAN DIWEK KABUPATEN JOMBANG,Masjid Jami,Jawa Timur,Kabupaten Jombang,Diwek,
+364452,01.6.13.11.15.000273,NURUL HIKMAH,Dusun Cipasir RW 03 Desa Cintamulya,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000273/WhatsApp Image 2026-11-05 at 15.50.55.jpeg
+364451,01.4.12.02.15.000026,AL - FALAH,Kp. Kolelet Turus Rt. 007 Rw. 002 Ds. Pasir Tangkil,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000026/MASJID AL - FALAH.jpeg
+364450,01.6.16.17.08.000105,BAITUL MUTTAQIN,RT. 17 RW. 05 Desa PANDANWANGI,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Jombang,Diwek,
+364449,01.6.12.03.03.000120,AR-RASYID,Grand Almas Residence Blok A6/05 Rt.004 Rw.002,Masjid di Tempat Publik ,Banten,Kabupaten Tangerang,Tigaraksa,masjid-image/36/3603/360303/01.7.36.03.03.000116/masjid arasyid.jpeg
+364448,01.4.12.02.15.000025,AL - ITTIHAD,Kp. Karees Masjid Rt. 12 Rw. 04 Ds. Pasir Tangkil,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000025/Masjid AL ITTIHAD.jpeg
+364447,01.4.16.17.08.000104,BAITUL MUTTAQIN,RT. 17 Rw. 05 dusun Pandanwangi desa Pandanwangi Kecamatan Diwek Kabupaten lombang,Masjid Jami,Jawa Timur,Kabupaten Jombang,Diwek,
+364446,01.4.15.03.17.000103,AL-MUTTAQIN,"Keruk I, 064/018, Banjarejo, Tanjungsari, Gunungkidul",Masjid Jami,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul,Tanjungsari,
+364445,01.4.26.09.14.000076,BAABUTTAUBAH,Jl. Garuda Maccopa No. 72,Masjid Jami,Sulawesi Selatan,Kabupaten Maros,Turikale,
+364444,01.4.16.27.03.000114,AT-TAUBAH,Jalan Bahagia RT. 01/RW. 06 Kelurahan Rongtengah Kecamatan sampang,Masjid Jami,Jawa Timur,Kabupaten Sampang,Sampang,
+364443,01.4.13.15.25.000133,AL KHLAS,Perum Pesona Cikampek 2 Dusun Cariu Kiara RT.009 RW.001 Desa Pangulah Utara Kecamatan Kota Baru Kabupaten Karawang Provinsi Jawa Barat,Masjid Jami,Jawa Barat,Kabupaten Karawang,Kota Baru,masjid-image/13/178/2505/01.4.13.15.25.000133/WhatsApp Image 2026-11-05 at 12.20.35.jpeg
+364442,01.4.14.02.21.000170,MASJID AR RAUDHAH,"Desa Banteran, RT 07/RW 05, Kecamatan Sumbang",Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Banyumas,Sumbang,masjid-image/14/191/2681/01.4.14.02.21.000170/WhatsApp Image 2026-11-05 at 12.11.41.jpeg
+364441,01.4.01.14.06.000010,BABUL MAGRFIRAH,Jl. Banda Aceh-Meulaboh dusun Teupin Asan Desa Mon mata Kec.Krueng sabee Kab. Aceh Jaya,Masjid Jami,Aceh,Kabupaten Aceh Jaya,Krueng Sabee,masjid-image/1/14/219/01.4.01.14.06.000010/38587.jpg
+364439,01.4.74.05.24.000001,NUR AL HAMID,"Dusun IV Rt/Rw 08, Desa Ulu Sabulakoa Kec. Sabulakoa Kab. konawe Selatan",Masjid Jami,Sulawesi Tenggara,Kabupaten Konawe Selatan,Sabulakoa,masjid-image/27/412/7437/01.4.74.05.24.000001/mesjid.jpg
+364438,01.4.08.14.02.000047,DARUN NADWAH,Jl. Flamboyan RW. 012 Kelurahan Banjarsari Metro Utara,Masjid Jami,Lampung,Kota Metro,Metro Utara,masjid-image/8/135/1707/01.4.08.14.02.000047/WhatsApp Image 2026-11-05 at 09.43.42.jpeg
+364437,01.4.12.01.24.000041,BAITURROHMAN,kp. kebon RT 007 RW 002,Masjid Jami,Banten,Kabupaten Pandeglang,Patia,
+364436,01.4.12.02.15.000024,NURUL HIDAYAH,Kp. Sumur Picung Masjid RT. 017 RW. 005 Ds. Pasir Tangkil,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000024/MASJID NURUL HIDAYAH.jpeg
+364435,01.6.10.03.04.000039,Babussalam,Air Batu,Masjid di Tempat Publik ,Kepulauan Riau,Kabupaten Natuna,Bunguran Timur,
+364434,01.6.06.03.07.000098,ANNUR ANUGRAH,DESA TEGAL REJO RT. 14 KEC. LAWANG KIDUL KAB. MUARA ENIM400,Masjid di Tempat Publik ,Sumatera Selatan,Kabupaten Muara Enim,Lawang Kidul,masjid-image/6/100/1195/01.6.06.03.07.000098/WhatsApp Image 2026-11-05 at 08.52.22.jpeg
+364433,01.4.14.10.08.000187,ASSALAM,Gatak,Masjid Jami,Jawa Tengah,Kabupaten Klaten,Jogonalan,
+364432,01.4.14.24.15.000042,AS SHOFIYAH,Jalan Raya Putat- Sukodono No. 12 RT 004 RW 001,Masjid Jami,Jawa Tengah,Kabupaten Kendal,Kendal,
+364431,01.4.29.02.01.000178,KHAERUL MUIS,"Jalan Poros Mamuju Kalukku Kalubibing,Kel.Mamunyu",Masjid Jami,Sulawesi Barat,Kabupaten Mamuju,Mamuju,
+364430,01.6.26.04.03.000117,AL WUD,Jl. Karya Lingukungan Bontosunggu,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Jeneponto,Binamu,masjid-image/26/387/5311/01.6.26.04.03.000117/WhatsApp Image 2026-11-05 at 07.27.28.jpeg
+364429,01.4.12.08.05.000055,HIDAYATUL ISLAMIYAH,Jl. Pluto Dalam 1 RT 01 RW 04 Kel. Pisangan,Masjid Jami,Banten,Kota Tangerang Selatan,Ciputat Timur,masjid-image/12/163/2009/01.4.12.08.05.000055/WhatsApp Image 2026-11-04 at 13.10.17.jpeg
+364428,01.4.12.02.08.000027,BAITUL MU'MININ,KP. SOLOK BARANG RT.004 RW.002,Masjid Jami,Banten,Kabupaten Lebak,Gunungkencana,masjid-image/12/157/1900/01.4.12.02.08.000027/WhatsApp Image 2026-11-04 at 13.06.06 (1).jpeg
+364427,01.6.06.05.12.000102,DARUL ULUM,DUSUN 6 MEGANG SAKTI II,Masjid di Tempat Publik ,Sumatera Selatan,Kabupaten Musi Rawas,Megang Sakti,masjid-image/6/102/1243/01.6.06.05.12.000102/DARUL ULUM (2).jpeg
+364426,01.4.16.06.03.000205,AL MASHLAHAH,DUSUN MOJOSARI RT. 04 RW. 01 DESA MOJOSARI KEC. KRAS KAB. KEDIRI,Masjid Jami,Jawa Timur,Kabupaten Kediri,Kras,masjid-image/16/235/3378/01.4.16.06.03.000205/WhatsApp Image 2026-11-02 at 09.28.01 (1).jpeg
+364425,01.4.18.01.07.000101,NURUL MI'RAJ,Dusun Karang Mas Desa Batu Kumbung,Masjid Jami,Nusa Tenggara Barat,Kabupaten Lombok Barat,Lingsar,
+364424,01.4.13.15.10.000051,NURUL FALAH,Dusun Bayur II RT. 002 RW. 010 Desa Payungsari Kecamatan Pedes Kabupaten Karawang 41353,Masjid Jami,Jawa Barat,Kabupaten Karawang,Pedes,masjid-image/13/178/2490/01.4.13.15.10.000051/WhatsApp Image 2026-11-04 at 09.18.37.jpeg
+364423,01.4.12.02.15.000023,NURUL IKHLAS,Kp. Karees barat Rt.10 Rw.03 Ds. Pasir tangkil,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000023/MASJID NURUL IKHLAS.jpeg
+364422,01.4.27.11.04.000057,AL- MANSHURAH,"Jl. Wuaeha, Lrg. Saramase 2",Masjid Jami,Sulawesi Tenggara,Kota Kendari,Poasia,masjid-image/27/418/5774/01.4.27.11.04.000057/WhatsApp Image 2026-11-04 at 12.54.25.jpeg
+364421,01.4.12.04.19.000061,JAMIUS SALAM,Kp. Konar RT. 007 RT. 002 Desa Rancasumur Kec. Kopo,Masjid Jami,Banten,Kabupaten Serang,Kopo,masjid-image/12/159/1968/01.4.12.04.19.000061/WhatsApp Image 2026-11-04 at 11.45.49 (1).jpeg
+364419,01.4.12.02.15.000021,AT TOHANI,Kp. kolelet inpres Rt. 006 Rw. 002 Ds. pasir tangkil,Masjid Jami,Banten,Kabupaten Lebak,Warunggunung,masjid-image/12/157/1907/01.4.12.02.15.000021/masjid attohani.jpeg
+364418,01.4.13.05.10.000212,AL-HIKMAH,Kp. Karamat Kaler RT 03 RW 06,Masjid Jami,Jawa Barat,Kabupaten Garut,Kadungora,masjid-image/13/168/2171/01.4.13.05.10.000212/WhatsApp Image 2026-11-04 at 11.09.56.jpeg
+364417,01.4.08.07.14.000033,MIFTAHUL JANNAH,Dusun II Batu Jajar Palis,Masjid Jami,Lampung,Kabupaten Lampung Timur,Bumi Agung,masjid-image/18/1807/180714/01.5.18.07.14.000032/WhatsApp Image 2026-11-04 at 11.47.22.jpeg
+364416,01.4.12.04.06.000118,NURUL HIDAYAH,KP. KAPUNDUNG SABRANG KALI RT. 004 RW. 004 DS. SILEBU KEC. KRAGILAN PROV. BANTEN,Masjid Jami,Banten,Kabupaten Serang,Kragilan,masjid-image/12/159/1955/01.4.12.04.06.000118/WhatsApp Image 2026-11-04 at 10.23.36.jpeg
+364415,01.6.02.10.02.000086,AR RAHMAN,KOMPLEK GRAHA PERTIWI MARISI URUNG KOMPAS,Masjid di Tempat Publik ,Sumatera Utara,Kabupaten Labuhanbatu,Rantau Selatan,masjid-image/2/33/464/01.6.02.10.02.000086/WhatsApp Image 2026-11-04 at 09.01.01.jpeg
+364414,01.6.28.02.06.000061,AL-KHAIR,Dusun III Pasir Putih Desa Tapadaa Kecamatan Botumoito,Masjid di Tempat Publik ,Gorontalo,Kabupaten Boalemo,Botumoito,
+364413,01.6.02.10.02.000085,AL MUBARAK,LINGKUNGAN DANAU BALE PERUMNAS,Masjid di Tempat Publik ,Sumatera Utara,Kabupaten Labuhanbatu,Rantau Selatan,masjid-image/2/33/464/01.6.02.10.02.000085/WhatsApp Image 2026-11-02 at 10.12.36.jpeg
+364412,01.4.28.01.12.000055,AL-FAJRI,"Dusun Tenga, Desa Haya-Haya",Masjid Jami,Gorontalo,Kabupaten Gorontalo,Limboto Barat,masjid-image/28/420/5799/01.4.28.01.12.000055/2.png
+364411,01.4.16.17.16.000061,NURUL HUDA,"Dsn. Colo, Ds.Sumberingin, RT/RW, 010/005",Masjid Jami,Jawa Timur,Kabupaten Jombang,Kabuh,
+364410,01.4.16.33.04.000068,BAITUL HIKMAH,Jl. Walokota Gatot no. 31 Kelurahan Kanigaran Kec. Kanigaran Kota Probilinggo,Masjid Jami,Jawa Timur,Kota Probolinggo,Kanigaran,masjid-image/16/262/3906/01.4.16.33.04.000068/Baitul H.jpeg
+364409,01.6.13.05.21.000130,TARBIYATUSSALIMIN,Kp Walahir Kidul Rt 01 Rw 01 Desa Cintadamai,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Garut,Sukaresmi,masjid-image/13/168/2182/01.6.13.05.21.000130/WhatsApp Image 2026-11-03 at 15.23.18.jpeg
+364408,01.4.16.17.08.000103,AL IKHLAS,DUSUN GROGOL RT. 02 RW. 05 DESA GROGOL KECAMATAN DIWEK KABUPATEN JOMBANG,Masjid Jami,Jawa Timur,Kabupaten Jombang,Diwek,
+364407,01.6.08.10.05.000120,NURUL IKHLAS ORNAMEN LAMPUNG,Wira Bangun RT 003 RW 006,Masjid di Tempat Publik ,Lampung,Kabupaten Mesuji,Simpang Pematang,masjid-image/8/132/1682/01.6.08.10.05.000120/WhatsApp Image 2026-11-03 at 14.23.42.jpeg
+364404,01.4.14.10.16.000096,JOGLO WALISONGO,PAJANGAN RT 03 RW 03 KEPANJEN DELANGGU KLATEN JAWA TENGAH,Masjid Jami,Jawa Tengah,Kabupaten Klaten,Delanggu,masjid-image/14/199/2838/01.4.14.10.16.000096/WhatsApp Image 2026-11-03 at 10.04.18.jpeg
+364403,01.4.13.04.02.000224,BABUSSALAM,"Kp.l Babakan RT.o1/RW.01,",Masjid Jami,Jawa Barat,Kabupaten Bandung,Cimenyan,masjid-image/13/167/2132/01.4.13.04.02.000224/WhatsApp Image 2026-11-03 at 13.55.12.jpeg
+364402,01.4.08.02.03.000077,Nurul Iman,Karangtanjung,Masjid Jami,Lampung,Kabupaten Lampung Tengah,Padang Ratu,
+364401,01.6.13.16.09.000113,BAITURRAHMAN,Kp.Pilar RT 04 RW 05 Desa Karang Asih Kecamatan Cikarang Utara Kab.Bekasi,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Bekasi,Cikarang Utara,masjid-image/13/179/2519/01.6.13.16.09.000113/WhatsApp Image 2026-11-03 at 11.09.18.jpeg
+364400,01.4.14.12.20.000104,AL AUSATH,Cobor Rt 04/01 Sumberejo Kec. Jatisrono Kab. Wonogiri,Masjid Jami,Jawa Tengah,Kabupaten Wonogiri,Jatisrono,masjid-image/14/201/2880/01.4.14.12.20.000104/4b635e47-698b-4f87-9510-13db784bdd56.jpg
+364399,01.4.24.02.14.000001,MARHAMAH,"Perumahan Kharisma Koka Blok BM, Kecamatan Tombulu, Kabupaten Minahasa",Masjid Jami,Sulawesi Utara,Kabupaten Minahasa,Tombulu,masjid-image/24/359/5000/01.4.24.02.14.000001/WhatsApp Image 2026-11-03 at 11.31.11.jpeg
+364398,01.4.08.08.06.000058,BAITUL MUBAROK,"Bakti Negara, Pakuan Ratu, Way Kanan Regency, Lampung 34769, Indonesia",Masjid Jami,Lampung,Kabupaten Way Kanan,Pakuan Ratu,masjid-image/8/129/1654/01.4.08.08.06.000058/WhatsApp Image 2026-11-03 at 10.12.11.jpeg
+364397,01.6.16.29.25.000080,AT-TAQWA,Dusun Bondak RT 09 RW 03 Desa Pagerungan Kecil kec. Sapeken Kab. Sumenep,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Sumenep,Sapeken,
+364396,01.4.16.15.18.000133,BAITUS SALAM,Delta Sari Indah RT 009 RW 009,Masjid Jami,Jawa Timur,Kabupaten Sidoarjo,Waru,masjid-image/16/244/3616/01.4.16.15.18.000133/WhatsApp Image 2026-11-03 at 09.14.18.jpeg
+364395,01.4.08.02.08.000073,AL-IKHLAS,Dusun 5 Rama Nirwana,Masjid Jami,Lampung,Kabupaten Lampung Tengah,Seputih Raman,masjid-image/18/1802/180208/01.5.18.02.08.000073/WhatsApp Image 2026-11-03 at 13.07.56.jpeg
+364394,01.6.28.01.13.000059,NURUL ILMI,Jln. Cempaka,Masjid di Tempat Publik ,Gorontalo,Kabupaten Gorontalo,Tilango,masjid-image/28/420/5800/01.6.28.01.13.000059/WhatsApp Image 2026-11-03 at 10.17.31 (1).jpeg
+364393,01.4.14.11.09.000254,HAFSAH BINTI UMAR,Plalan RT 02 RW 04 Kadokan,Masjid Jami,Jawa Tengah,Kabupaten Sukoharjo,Grogol,
+364392,01.6.15.04.16.000143,SIDRATUL MUNTAHA,"Jl. Kaliurang Km 22 Banteng, Hargobinangun Pakem Sleman Yogyakarta",Masjid di Tempat Publik ,Daerah Istimewa Yogyakarta,Kabupaten Sleman,Pakem,
+364391,01.4.07.04.05.000044,INSAN KAMIL,Jl. Desa Padang Petron SD IT Insan Kamil Kecamatan Kaur Selatan Kabupaten Kaur,Masjid Jami,Bengkulu,Kabupaten Kaur,Kaur Selatan,masjid-image/7/115/1426/01.4.07.04.05.000044/Titik Nol Masjid Insan Kamil.jpeg
+364390,01.6.13.04.15.000108,AN-NUR,Kp.Ciaro RT.01 RW.03 Desa Ciaro Kecamatan Nagreg Kabupaten Bandung,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Bandung,Nagreg,masjid-image/32/3204/320426/01.7.32.04.26.000103/WhatsApp Image 2026-11-03 at 10.33.59.jpeg
+364389,01.6.10.06.10.000120,AIMAN NUR,"SMK Negeri 7 Batam, Perumahan Sekawan Pemko, Kelurahan Belian",Masjid di Tempat Publik ,Kepulauan Riau,Kota Batam,Batam Kota,
+364384,01.6.14.24.15.000041,AL MUKMIN POLRES KENDAL,Jl. Sukarno Hatta No. 158 Kode Pos 51319,Masjid di Tempat Publik ,Jawa Tengah,Kabupaten Kendal,Kendal,
+364383,01.4.16.14.10.000070,BAITUL MUTTAQIN,Dusun Jagil RT.001/ RW. 010 Desa Gambiran Kecamatan Prigen,Masjid Jami,Jawa Timur,Kabupaten Pasuruan,Prigen,masjid-image/35/3514/351410/01.5.35.14.10.000067/WhatsApp Image 2026-11-03 at 07.50.07.jpeg
+364382,01.6.34.04.01.000013,AR-RIWAYATUL HASANAH,Jalan Padat Karya,Masjid di Tempat Publik ,Kalimantan Utara,Kabupaten Tana Tidung,Sesayap,masjid-image/65/6504/650401/01.7.65.04.01.000012/peresmian ar-riwayatul hasanah 1..jpg
+364381,01.4.13.15.06.000040,MASJID AL FURQON,Dusun Telukbunder Rt.001 RW.001 41352,Masjid Jami,Jawa Barat,Kabupaten Karawang,Rengasdengklok,masjid-image/32/3215/321506/01.5.32.15.06.000040/WhatsApp Image 2026-11-05 at 10.14.08 (1).jpeg
+364380,01.6.34.04.01.000012,NURUL ISLAM,Jalan Padat Karya gang Anggrek RT. 005/RW. 001,Masjid di Tempat Publik ,Kalimantan Utara,Kabupaten Tana Tidung,Sesayap,
+364379,01.6.16.21.01.000122,AL HIDAYAH,TEGARI RT 02 RW 03 KETANGGUNG,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Ngawi,Sine,masjid-image/16/250/3709/01.6.16.21.01.000122/WhatsApp Image 2026-11-02 at 14.42.13.jpeg
+364378,01.4.01.04.05.000018,ARAFAH,Kampung Kala Segi,Masjid Jami,Aceh,Kabupaten Aceh Tengah,Bintang,masjid-image/1/4/63/01.4.01.04.05.000018/MASJID ARAFAH KALA SEGI.jpeg
+364377,01.4.18.10.05.000019,BAITUL IKHLAS BAITI JAMAK ISLAMIYAH,Rt. 18  Rw. 07 Lingkuran Gindi Kel. Jatiwangi Kec. Asakota Kota Bima NTB,Masjid Jami,Nusa Tenggara Barat,Kota Bima,Asakota,masjid-image/18/286/4122/01.4.18.10.05.000019/WhatsApp Image 2026-11-02 at 14.16.22.jpeg
+364376,01.4.12.03.07.000070,BAITUL FUQORO,Kp. Kronjo Pontang RT. 003 RW. 002,Masjid Jami,Banten,Kabupaten Tangerang,Kronjo,
+364375,01.6.02.10.02.000084,AL-HIDAYAH,LINGKUNGAN DANAU BALE PERUMNAS,Masjid di Tempat Publik ,Sumatera Utara,Kabupaten Labuhanbatu,Rantau Selatan,masjid-image/2/33/464/01.6.02.10.02.000084/WhatsApp Image 2026-11-02 at 10.11.46.jpeg
+364374,01.4.13.16.18.000177,BUNYAN INDONESIA 02,KP.CIJENGKOL RT 001/004 DS.CIJENGKOL KEC.SETU-BEKASI,Masjid Jami,Jawa Barat,Kabupaten Bekasi,Setu,masjid-image/13/179/2528/01.4.13.16.18.000177/WhatsApp Image 2026-11-02 at 11.18.12.jpeg
+364373,01.6.02.10.02.000083,AL-HIDAYAH,LINGKUNGAN DANAU BALE C,Masjid di Tempat Publik ,Sumatera Utara,Kabupaten Labuhanbatu,Rantau Selatan,masjid-image/2/33/464/01.6.02.10.02.000083/WhatsApp Image 2026-11-02 at 10.04.30.jpeg
+364372,01.4.25.03.05.000030,DAAIYAH AL- FALAH,DESA TARIPA KEC. SINDUE,Masjid Jami,Sulawesi Tengah,Kabupaten Donggala,Sindue,
+364371,01.4.02.10.02.000082,BAITURRAHMAN,LINGKUNGAN KAMPUNG BARU DANAU BALE,Masjid Jami,Sumatera Utara,Kabupaten Labuhanbatu,Rantau Selatan,masjid-image/2/33/464/01.4.02.10.02.000082/WhatsApp Image 2026-11-02 at 10.05.56.jpeg
+364370,01.4.14.28.02.000117,BAITURROHIM,Dk. Ratna RT 007 RW 02 Desa Sigedong Kec. Bumijawa Kab. Tegal,Masjid Jami,Jawa Tengah,Kabupaten Tegal,Bumijawa,masjid-image/14/217/3140/01.4.14.28.02.000117/Masjid Jami Baiturrohim 2026-11-02.jpeg
+364369,01.4.02.10.02.000081,AL-FALAH,JALAN TUNTUNG LINGKUNGAN DANAU BALE B,Masjid Jami,Sumatera Utara,Kabupaten Labuhanbatu,Rantau Selatan,masjid-image/2/33/464/01.4.02.10.02.000081/WhatsApp Image 2026-11-02 at 09.59.07.jpeg
+364368,01.4.02.10.02.000080,AL IMAN,JALAN MURNI KELURAHAN DANAU BALE B,Masjid Jami,Sumatera Utara,Kabupaten Labuhanbatu,Rantau Selatan,masjid-image/2/33/464/01.4.02.10.02.000080/WhatsApp Image 2026-11-02 at 10.09.01.jpeg
+364366,01.4.14.11.07.000242,AL-HIDAYAH,"Dk. Ledok RT 03 RW 06, Kenokorejo, Polokarto, Sukoharjo",Masjid Jami,Jawa Tengah,Kabupaten Sukoharjo,Polokarto,masjid-image/14/200/2855/01.4.14.11.07.000242/WhatsApp Image 2026-10-29 at 08.30.13 (1).jpeg
+364365,01.4.16.30.03.000091,MUSTAJAB,jalan Jamsaren TR. 24 RW. 05 Kelurahan Jamaren Kec. Pesantren Kota Kediri,Masjid Jami,Jawa Timur,Kota Kediri,Pesantren,masjid-image/16/259/3894/01.4.16.30.03.000091/WhatsApp Image 2026-11-02 at 09.09.15.jpeg
+364358,01.4.16.17.13.000078,AL-FALAH,Dusun Medeleg RT 001 RW 008 Desa Tampingmojo Kecamatan Tembelang Kabupaten Jombang,Masjid Jami,Jawa Timur,Kabupaten Jombang,Tembelang,
+364354,01.6.13.05.12.000174,MIFTAHUSSA'ADAH,KP.CIKAREES RT 03 RW 10 DS.PADASUKA KEC.CIBATU KAB.GARUT,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Garut,Cibatu,
+364353,01.4.14.13.17.000083,AL-ISTIQOMAH,Demping Rt.004 Rw.005,Masjid Jami,Jawa Tengah,Kabupaten Karanganyar,Jenawi,masjid-image/33/3313/331317/01.5.33.13.17.000083/WhatsApp Image 2026-11-02 at 08.53.40.jpeg
+364352,01.4.13.20.12.000120,AS-SAKINAH,Jl. Maleer Indah II No. 7,Masjid Jami,Jawa Barat,Kota Bandung,Batununggal,
+364351,01.4.16.17.06.000072,MASJID MUNZALAN MUBARAKAN MOJANG,"Jl. Lingkar Mojoagung Km.66 Desa Mancilan, Kec. Mojoagung, Kab. Jombang",Masjid Jami,Jawa Timur,Kabupaten Jombang,Mojoagung,
+364350,01.4.14.18.19.000044,BAITUL HAZIN,Bendokaton kidul RT.03 RW. 03,Masjid Jami,Jawa Tengah,Kabupaten Pati,Tayu,masjid-image/33/3318/331819/01.5.33.18.19.000043/2e9696d9-b7df-4007-babf-0a6eccbeed9c.jpg
+364349,01.4.31.03.01.000011,IMAM AL MAKHDY,Jln Poros Bandar Udara Gamar Malamo Desa Towara,Masjid Jami,Maluku Utara,Kabupaten Halmahera Utara,Galela,masjid-image/31/444/6020/01.4.31.03.01.000011/FOTO-FOTO (1)_page-0001.jpg
+364347,01.6.26.01.02.000054,MERAH PUTIH,Tabang Dusun Bonto Jaya Kelurahan Putabangun,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Kepulauan Selayar,Bontoharu,
+364345,01.4.33.06.14.000024,BAITUL IHSAN,Jl. Klamono KM. 30 RT 004/003 Kampung Klaben,Masjid Jami,Papua Barat Daya,Kabupaten Sorong,Mariat,
+364341,01.4.13.15.01.000084,NURIL ANWAR,"Jl. RHS saca kusumah Gang Dukuh Kp. Lengo Rt. 004 Rw. 0114 , Tanjungpura, Kec. Karawang Barat . kabupaten Karawang, Jawa Barat 41316",Masjid Jami,Jawa Barat,Kabupaten Karawang,Karawang Barat,masjid-image/32/3215/321501/01.5.32.15.01.000084/Foto Fisik Bangunan Masjid dan Titik Koordinat Lokasi_page-0001.jpg
+364335,01.4.14.11.03.000189,AL MUNAWIROH,"Blerong Rt 02 Rw 04 Tambakboyo Tawangsari Sukoharjo, 62353",Masjid Jami,Jawa Tengah,Kabupaten Sukoharjo,Tawangsari,
+364332,01.4.02.10.02.000079,NURUL IMAN,JL. PRIMA SIMPANG III URUNG KOMPAS,Masjid Jami,Sumatera Utara,Kabupaten Labuhanbatu,Rantau Selatan,masjid-image/2/33/464/01.4.02.10.02.000079/WhatsApp Image 2026-10-30 at 15.10.13.jpeg
+364331,01.6.13.11.15.000272,AL-FURQON I,Dsn. Cipasir RW 08 Desa Cintamulya Kec. Jatinangor,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000272/WhatsApp Image 2026-10-30 at 16.07.10.jpeg
+364330,01.4.12.07.03.000064,AL-MUBAROK,Perumahan Green Walantaka Blok A RT/RW 036/003 Kelurahan Pipitan Kecamatan Walantaka Kota Serang 42183,Masjid Jami,Banten,Kota Serang,Walantaka,
+364329,01.4.02.05.08.000107,Al HuDA,Dusun I Bukit Karya desa kebun balok kec. Wampu kab. Langkat,Masjid Jami,Sumatera Utara,Kabupaten Langkat,Wampu,
+364328,01.6.02.10.02.000078,AL HIDAYAH,LINGKUNGAN KEBUN JAMBU GG. BECEK,Masjid di Tempat Publik ,Sumatera Utara,Kabupaten Labuhanbatu,Rantau Selatan,masjid-image/2/33/464/01.6.02.10.02.000078/WhatsApp Image 2026-10-30 at 15.10.46 (1).jpeg
+364327,01.6.13.11.15.000271,AL-INSAN,Dusun Cipasir RT 01 RW 01 Desa Cintamulya,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000271/WhatsApp Image 2026-10-30 at 15.20.15.jpeg
+364326,01.6.16.29.14.000082,RAUDATUL QUR AN,Dusun Maddungan RT 004 RW 004 Desa Dasuk Laok Kec. Dasuk Kab. Sumenep,Masjid di Tempat Publik ,Jawa Timur,Kabupaten Sumenep,Dasuk,
+364325,01.4.16.19.02.000105,AT TAQWA,RT 34 RW 11 SIDOREJP\O DOLOPO MADIUN,Masjid Jami,Jawa Timur,Kabupaten Madiun,Dolopo,
+364324,01.6.02.05.08.000106,MASJID AL-HUDA,DUSUN I BUKIT KARYA,Masjid di Tempat Publik ,Sumatera Utara,Kabupaten Langkat,Wampu,masjid-image/2/28/352/01.6.02.05.08.000106/FOTO MASJID.jpeg
+364323,01.4.30.10.03.000064,AL-MUHAJIRIN,"WAEHERU, NANIA ATAS RT,009 / RW,02 KEC, BAGUALA KOTA AMBON",Masjid Jami,Maluku,Kota Ambon,Baguala,
+364322,01.4.14.09.17.000074,as-sholihin,Dukuh Gagan Rt 02 Rw 04,Masjid Jami,Jawa Tengah,Kabupaten Boyolali,Kemusu,
+364321,01.6.26.20.03.000064,MASJID NURUL ILMI,Jl. K. H. M.Aa'ad Dusun Tirowali Desa. Timampu Kec. Towuti,Masjid di Tempat Publik ,Sulawesi Selatan,Kabupaten Luwu Timur,Towuti,masjid-image/26/403/5527/01.6.26.20.03.000064/WhatsApp Image 2026-10-30 at 13.56.58.jpeg
+364320,01.4.30.10.03.000063,ARRAHIM,"DESA WAIHERU, HUNUT RT,002 / RW,002 KEC.BAGUALA KOTA AMBON",Masjid Jami,Maluku,Kota Ambon,Baguala,
+364319,01.6.14.33.06.000235,AL BIRRU,KARANGANYAR RT 08 RW 13 MUKTIHARJOKIDUL PEDURUNGAN,Masjid di Tempat Publik ,Jawa Tengah,Kota Semarang,Pedurungan,
+364318,01.6.02.10.02.000077,AL-AKBAR,JL. SEMPURNA,Masjid di Tempat Publik ,Sumatera Utara,Kabupaten Labuhanbatu,Rantau Selatan,masjid-image/2/33/464/01.6.02.10.02.000077/WhatsApp Image 2026-10-28 at 11.33.45.jpeg
+364317,01.4.08.07.23.000100,AL IKHLAS,Dusun I RT 04 RW 02 Desa Taman Negeri Kecamatan Way Bungur,Masjid Jami,Lampung,Kabupaten Lampung Timur,Way Bungur,masjid-image/8/128/1647/01.4.08.07.23.000100/WhatsApp Image 2026-10-30 at 10.46.10.jpeg
+364316,01.6.02.10.02.000076,BAABURROZZAQ,JL. ALI NAPIAH LINGKUNGAN SEMPURNA,Masjid di Tempat Publik ,Sumatera Utara,Kabupaten Labuhanbatu,Rantau Selatan,masjid-image/2/33/464/01.6.02.10.02.000076/WhatsApp Image 2026-10-28 at 11.35.07.jpeg
+364312,01.4.13.22.03.000096,AL IKHLASH,Jl. PUP Blok C/23 No.20 RT.14 RW.10 Kel. Kaliabang Tengah Kec. Bekasi Utara,Masjid Jami,Jawa Barat,Kota Bekasi,Bekasi Utara,
+364311,01.6.08.13.11.000106,MIFTAHUL FALAH,Jalan Gama Gg. Arjuna RT.14 LK.1,Masjid di Tempat Publik ,Lampung,Kota Bandar Lampung,Tanjung Senang,masjid-image/8/134/1703/01.6.08.13.11.000106/DOK PHOTO M.MIFTAHUL FALAH.jpeg
+364310,01.4.26.05.07.000073,NURUL HUDA,Bone-bone 1 Kel. Maradekaya Kec. Pattallassang,Masjid Jami,Sulawesi Selatan,Kabupaten Takalar,Pattallassang,
+364309,01.4.14.14.12.000088,AL MANSHURIN,Patihan Rt. 10 Gabugan,Masjid Jami,Jawa Tengah,Kabupaten Sragen,Tanon,
+364308,01.6.13.11.15.000270,AR-RAHMAT,Dsn. Cibeusi RT 01 RW 02 Desa Cibeusi,Masjid di Tempat Publik ,Jawa Barat,Kabupaten Sumedang,Jatinangor,masjid-image/13/174/2391/01.6.13.11.15.000270/WhatsApp Image 2026-10-30 at 09.02.56.jpeg
+364307,01.4.22.09.03.000031,NURUL IMAN,Perumahan Harmoni Horizon Blok F Jl. Limau Manis Rt. 02 Desa Tanta Hulu,Masjid Jami,Kalimantan Selatan,Kabupaten Tabalong,Tanta,
+364306,01.4.20.12.04.000016,JAMI' AL MUHAJIRIN,JL. Dungun Rejo RT 07 RW 03 Desa Sungai Dungun,Masjid Jami,Kalimantan Barat,Kabupaten Kubu Raya,Terentang,
+364305,01.4.21.12.06.000006,DARUSSALAM,MAKUNJUNG RT 003 KECAMATAN BARITO TUHUP RAYA,Masjid Jami,Kalimantan Tengah,Kabupaten Murung Raya,Barito Tuhup Raya,
